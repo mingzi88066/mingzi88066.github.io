@@ -87,6 +87,27 @@ Icon: file:///var/mobile/Media/1ferver/web/xxtouch.png
 Name: XXTouch
 Sponsor: XXTouch Team <https://xxtouch.app>
 
+Package: app.xxtouch.ios
+Version: 1.3.8-20261129001129
+Architecture: iphoneos-arm64e
+Maintainer: XXTouch Team
+Installed-Size: 118296
+Depends: firmware (>= 9.0), mobilesubstrate (>=0.9.5000)
+Replaces: app.xxtouch.ios, com.1func.xxtouch.bigboss, com.1func.xxtouch, com.1func.xxtouch.ios, com.xxtouch.ios, ch.xxtou.ios
+Filename: pool/app.xxtouch.ios_1.3.8-20261129001129_iphoneos-arm64e.deb
+Size: 34596178
+MD5sum: f62ac3162eb28e7e9ae7dc3453f0954c
+SHA1: 3509c640e3348a867bcaf4f90c86b3889abcd59c
+SHA256: 812651680199c005233ce86413e94affe95c689028637d059f70ffa073455095
+Section: Development
+Homepage: https://xxtouch.app
+Description: 可能是 iOS 平台最强的模拟触摸工具。
+Author: XXTouch Team
+Depiction: https://xxtouch.app
+Icon: file:///usr/bin/1ferver/xxtouch.png
+Name: XXTouch
+Sponsor: XXTouch Team <https://xxtouch.app>
+
 Package: apt.cydiakk.autolockcc.rootless
 Version: 0.2
 Architecture: iphoneos-arm64e
@@ -1251,6 +1272,21 @@ Description: An awesome MobileSubstrate tweak!
 Author: mz
 Name: jdyl
 
+Package: com.mz.wb.test
+Version: 0.0.9
+Architecture: iphoneos-arm64e
+Maintainer: mz
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.wb.test_0.0.9_iphoneos-arm64e.deb
+Size: 8056
+MD5sum: c63231ebb4f2bde5f11821393a43547c
+SHA1: 821936c28f1a4ae95ebc1b3512f867c24bdfd839
+SHA256: b64e55c8bab3b332aaf616a552677991b0c997459e88a617c7c7f13b6b186b0d
+Section: Tweaks
+Description: 删除菜单文本编辑
+Author: mz
+Name: wb-test
+
 Package: com.mz.xfkey
 Version: 0.0.1-45+debug
 Architecture: iphoneos-arm64e
@@ -1569,6 +1605,23 @@ Description: Permanently hide elements with FLEXible.
 Author: shiftcmdk
 Depiction: https://shiftcmdk.github.io/repo/depictions/?p=com.shiftcmdk.permaflex
 Name: PermaFlex
+
+Package: com.tigisoftware.filza64bit
+Version: 4.0.1-4~roothide
+Architecture: iphoneos-arm64e
+Maintainer: TIGI Software
+Pre-Depends: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
+Recommends: zip, unzip, gzip, p7zip, unrar, xz-utils
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: pool/com.tigisoftware.filza64bit_4.0.1-4~roothide_iphoneos-arm64e.deb
+Size: 6972652
+MD5sum: 6391c39283f2cc45dcecf101228d4e28
+SHA1: 718d5c9bb34d0c749ca311e4917736804fe217ec
+SHA256: 35be3aa392b06cd7ed53dd3aa05bf5c3ddaa126ee692b33fba67321fc6cec28d
+Section: Utilities
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
+Author: TIGI Software
+Name: Filza File Manager 64-bit
 
 Package: com.xybp888.callassist17.roothide
 Version: 1.6.4

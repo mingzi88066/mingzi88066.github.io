@@ -279,6 +279,26 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: libCSPreferences
 Sponsor: 搬运工
 
+Package: com.creaturecoding.libcspreferences
+Version: 1.5.8
+Architecture: iphoneos-arm64
+Maintainer: CreatureSurvive <support@creaturecoding.com>
+Installed-Size: 2332
+Pre-Depends: firmware (>= 8.0), com.ex.libsubstitute | mobilesubstrate
+Filename: pool/com.creaturecoding.libcspreferences_1.5.8_iphoneos-arm64.deb
+Size: 333134
+MD5sum: bbb549941f13b83b158f0809e953214a
+SHA1: cefacbbd2ad0e7701c0708e919131c401cd50d8a
+SHA256: 1d86c58915f7d3b5943c1bc8b9866c384ab029e843dc3bf3af1b7bad9ee6791d
+Section: System
+Homepage: https://creaturecoding.com/
+Description: A Preference Library that doesn't suck!
+Tag: compatible_min::iOS9
+Author: CreatureSurvive <support@creaturecoding.com>
+Depiction: https://creaturecoding.com/?page=depiction&id=libcspreferences
+Name: libCSPreferences
+Sileodepiction: https://creaturecoding.com/sileo/depiction/?package_id=libcspreferences
+
 Package: com.dao.autoscroll
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -986,6 +1006,36 @@ Section: Tweaks
 Description: Control Center module that opens a panel listing every Shortcut and runs the one you tap. Rootless / roothide, CCSupport-based.
 Author: mingzi88066
 Name: Shortcut Dock CC
+
+Package: com.shortcutdock.cc
+Version: 1.3.26
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Depends: firmware (>= 15.0), com.opa334.ccsupport
+Filename: pool/com.shortcutdock.cc_1.3.26_iphoneos-arm64.deb
+Size: 64340
+MD5sum: f16f5069af40e0f1ca4bde20a3314a20
+SHA1: 7c6cb976df60d4a06ad9ca8d74c8b91109aa685c
+SHA256: 8ef2957bf591f9cfb7b9cf073f6fe81150dcfc94717ede2269b7a4dc2262c7dc
+Section: Tweaks
+Description: Control Center module that runs the Shortcut you pick, one tap. roothide / rootless, CCSupport.
+Author: mingzi88066
+Name: Shortcut Dock CC
+
+Package: com.shortcutdock.plus
+Version: 1.4.4
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Depends: firmware (>= 15.0), com.opa334.ccsupport
+Filename: pool/com.shortcutdock.plus_1.4.4_iphoneos-arm64.deb
+Size: 64396
+MD5sum: 74334219bc19a0852a7aeab8fdc0f637
+SHA1: d92443e2cf7de09907a8cd0bd9234f298ee9273b
+SHA256: dd98e8f008b7c59fd993070b58391ecb4101a8781dc6b8054ebcd78cdb419adc
+Section: Tweaks
+Description: Control Center module that runs the Shortcut you pick, one tap. roothide / rootless, CCSupport.
+Author: mingzi88066
+Name: 快捷指令面板 Plus
 
 Package: com.xybp888.callassist17.dopamine
 Version: 1.5.8
