@@ -1250,6 +1250,22 @@ Description: 自动点击系统首次通知权限弹窗里的“允许”，让 
 Author: mingzi88066
 Name: 自动允许通知
 
+Package: com.mingzi88066.nosplashad
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: mobilesubstrate
+Filename: pool/com.mingzi88066.nosplashad_1.0.0_iphoneos-arm64e.deb
+Size: 11500
+MD5sum: 2c67e816962395873362d76f1619e0b1
+SHA1: 6459ed9d483eaca378f5c993aff46ed8371cf82d
+SHA256: a6a56c4f5a2032dc9430b36ccaf42afeedf8439ffbe3f8162a71a193f94f781f
+Section: Tweaks
+Priority: optional
+Description: 拦截中国移动广东、驾校一点通、Xlife、携程旅行、一起作业、钉钉六个 App 的开屏启动广告。
+Author: mingzi88066
+Name: 去开屏广告
+
 Package: com.mz.jddh
 Version: 0.0.1-19+debug
 Architecture: iphoneos-arm64e
