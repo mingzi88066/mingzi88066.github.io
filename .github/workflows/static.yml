@@ -6,12 +6,6 @@ on:
   push:
     branches: ["main"]
 
-  # 索引工作流自动提交后，GitHub 不会再用 GITHUB_TOKEN 触发 push 事件，
-  # 所以在这里等它跑完再部署一次
-  workflow_run:
-    workflows: ["自动更新越狱源"]
-    types: [completed]
-
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
