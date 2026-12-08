@@ -1219,6 +1219,21 @@ Description: Rootless CCSupport Control Center module that switches the primary 
 Author: Local Build
 Name: 4G5G切换
 
+Package: com.mingzi.launchart
+Version: 0.3.2
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 15.0)
+Filename: pool/com.mingzi.launchart_0.3.2_iphoneos-arm64e.deb
+Size: 11156
+MD5sum: 36b3b360bd7ce57ffac2b312ed7bd974
+SHA1: 79a670870075e99cc6b5fdf9a309bfe1e3fb1e01
+SHA256: 6b194bcce741130b12afb141191b40033e0911983508346dc9486f3d7ab8fe42
+Section: Tweaks
+Description: 取消 App 启动图：直接改写 SplashBoard 启动快照文件，不依赖插件注入，装完即生效
+Author: mingzi88066
+Name: LaunchArt
+
 Package: com.mingzi88066.allownotification
 Version: 1.0.3
 Architecture: iphoneos-arm64e
