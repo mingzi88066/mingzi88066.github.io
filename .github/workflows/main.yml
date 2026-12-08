@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'pool/**'
+      - 'roothide/pool/**'
   workflow_dispatch:
 
 jobs:
@@ -23,7 +24,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y dpkg-dev xz-utils zstd
 
-      - name: 生成 Packages 文件（扁平布局，放根目录）
+      - name: 生成 rootless 索引（根目录，iphoneos-arm64）
         run: |
           dpkg-scanpackages -m pool /dev/null > Packages
           gzip  -9c -n Packages > Packages.gz
@@ -31,17 +32,48 @@ jobs:
           xz    -9c Packages > Packages.xz
           zstd  -q -19 -c Packages > Packages.zst
 
-      - name: 生成 Release 文件（根目录）
-        run: |
           {
-            echo "Origin: Mingzi Repo"
-            echo "Label: Mingzi Repo"
+            echo "Origin: Mingzi Repo (rootless)"
+            echo "Label: Mingzi Repo (rootless)"
             echo "Suite: stable"
             echo "Version: 1.0"
             echo "Codename: ios"
             echo "Architectures: iphoneos-arm64"
             echo "Components: main"
-            echo "Description: rooless专用源"
+            echo "Description: rootless 专用源"
+            echo "Date: $(date -R)"
+          } > Release
+
+          echo "MD5Sum:" >> Release
+          for f in Packages Packages.gz Packages.bz2 Packages.xz Packages.zst; do
+            [ -f "$f" ] || continue
+            echo " $(md5sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f" >> Release
+          done
+
+          echo "SHA256:" >> Release
+          for f in Packages Packages.gz Packages.bz2 Packages.xz Packages.zst; do
+            [ -f "$f" ] || continue
+            echo " $(sha256sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f" >> Release
+          done
+
+      - name: 生成 roothide 索引（roothide/，iphoneos-arm64e）
+        run: |
+          cd roothide
+          dpkg-scanpackages -m pool /dev/null > Packages
+          gzip  -9c -n Packages > Packages.gz
+          bzip2 -9c Packages > Packages.bz2
+          xz    -9c Packages > Packages.xz
+          zstd  -q -19 -c Packages > Packages.zst
+
+          {
+            echo "Origin: Mingzi Repo (roothide)"
+            echo "Label: Mingzi Repo (roothide)"
+            echo "Suite: stable"
+            echo "Version: 1.0"
+            echo "Codename: ios"
+            echo "Architectures: iphoneos-arm64e"
+            echo "Components: main"
+            echo "Description: roothide 专用源"
             echo "Date: $(date -R)"
           } > Release
 
@@ -61,6 +93,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add Release Packages Packages.gz Packages.bz2 Packages.xz Packages.zst
-          git diff --quiet && git diff --staged --quiet || git commit -m "自动更新源文件（扁平布局）"
+          git add Packages Packages.gz Packages.bz2 Packages.xz Packages.zst Release
+          git add roothide/Packages roothide/Packages.gz roothide/Packages.bz2 roothide/Packages.xz roothide/Packages.zst roothide/Release
+          git diff --quiet && git diff --staged --quiet || git commit -m "自动更新源文件"
           git push

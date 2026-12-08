@@ -1,21 +1,36 @@
-Origin: Mingzi Repo
-Label: Mingzi Repo
-Suite: stable
-Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm64
-Components: main
-Description: rooless专用源
-Date: Sat, 15 Aug 2026 12:37:31 +0000
-MD5Sum:
- 03606ff1eb5f06da4d002490cc1f2a27 45743 main/binary-iphoneos-arm64/Packages
- 4eede05a638b5bfbbe834cf6e08d939e 16292 main/binary-iphoneos-arm64/Packages.gz
- 6ef382a7e7ce272ec4d36b45469f8903 14507 main/binary-iphoneos-arm64/Packages.bz2
- 30cdbcfc193f5524929fb50555ead0ee 14460 main/binary-iphoneos-arm64/Packages.xz
- 19c7d4f5ab6b355a268b387c7a663db2 15608 main/binary-iphoneos-arm64/Packages.zst
-SHA256:
- b48481585bdfa2e6d0779758c67e3ee19413c9627b31be473cf721a8d9ff7ec2 45743 main/binary-iphoneos-arm64/Packages
- c6e3757e7a9b7c893dff80301c9d43902ace6cc7c376f2d966d2021efb39fd7e 16292 main/binary-iphoneos-arm64/Packages.gz
- 6ba81519a9655bfc50b818325dd3a740999adbf14806aa7644b04c819c8149bf 14507 main/binary-iphoneos-arm64/Packages.bz2
- 2cbacc643dca62cd97abd88a332959e0a6c31c7fde876c28fb9b985cd1fae084 14460 main/binary-iphoneos-arm64/Packages.xz
- a422cb2edd5e695396526000a99f9c87253358b4c6e0417cc67a1534a94d3cd6 15608 main/binary-iphoneos-arm64/Packages.zst
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mingzi Repo</title>
+<style>
+  body{font-family:-apple-system,sans-serif;margin:0;padding:24px;background:#f7f7f9;color:#111}
+  h1{font-size:22px;margin:0 0 4px}
+  p.sub{color:#666;margin:0 0 20px}
+  .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card h2{font-size:16px;margin:0 0 8px}
+  .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:8px;background:#eef;color:#336;margin-left:6px;vertical-align:middle}
+  code{display:block;word-break:break-all;background:#f2f2f6;border-radius:8px;padding:10px;font-size:13px;margin-top:8px}
+  small{color:#888}
+</style>
+</head>
+<body>
+<h1>Mingzi Repo</h1>
+<p class="sub">两台设备两套源，按架构分开，互不干扰。</p>
+
+<div class="card">
+  <h2>roothide 源<span class="tag">iphoneos-arm64e</span></h2>
+  <small>roothide 引导（arm64e）设备添加这个地址</small>
+  <code>https://mingzi88066.github.io/roothide/</code>
+</div>
+
+<div class="card">
+  <h2>rootless 源<span class="tag">iphoneos-arm64</span></h2>
+  <small>rootless（Dopamine 等 /var/jb）设备添加这个地址</small>
+  <code>https://mingzi88066.github.io/</code>
+</div>
+
+<p><small>包文件分别在 <code style="display:inline;padding:2px 6px">roothide/pool/</code> 与 <code style="display:inline;padding:2px 6px">pool/</code>，索引由 GitHub Actions 自动生成。</small></p>
+</body>
+</html>
