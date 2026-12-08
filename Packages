@@ -722,6 +722,22 @@ Description: 取消 App 启动图：直接改写 SplashBoard 启动快照文件�
 Author: mingzi88066
 Name: LaunchArt
 
+Package: com.mingzi88066.allownotification
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.mingzi88066.allownotification_1.0.3_iphoneos-arm64.deb
+Size: 8652
+MD5sum: eb55b4b4617bbab8798dae61b8f5d006
+SHA1: 3752dc01ce33bcf9647c3721009ecdbdbc7ffe72
+SHA256: 1f8146d12aefbcee98b7a86bcc4c3aeab5e1c394f598fd3b4cdf3ec2b9561fdb
+Section: Tweaks
+Priority: optional
+Description: 自动点击系统首次通知权限弹窗里的“允许”，让 App 第一次请求通知时就被允许。
+Author: mingzi88066
+Name: 自动允许通知
+
 Package: com.mz.jddh
 Version: 0.0.1-19+debug
 Architecture: iphoneos-arm64

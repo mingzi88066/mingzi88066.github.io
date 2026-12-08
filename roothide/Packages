@@ -1219,6 +1219,22 @@ Description: Rootless CCSupport Control Center module that switches the primary 
 Author: Local Build
 Name: 4G5G切换
 
+Package: com.mingzi88066.allownotification
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.mingzi88066.allownotification_1.0.3_iphoneos-arm64e.deb
+Size: 7236
+MD5sum: c92ab0377a602f9d59a8d39f7f91a9a9
+SHA1: 45574c5aa3ffc15df0b0cc1a485fbceb86b11a13
+SHA256: 377dc8deef500698070338af026953cc2de76bfd2787225171b58ad0e020377a
+Section: Tweaks
+Priority: optional
+Description: 自动点击系统首次通知权限弹窗里的“允许”，让 App 第一次请求通知时就被允许。
+Author: mingzi88066
+Name: 自动允许通知
+
 Package: com.mz.jddh
 Version: 0.0.1-19+debug
 Architecture: iphoneos-arm64e
