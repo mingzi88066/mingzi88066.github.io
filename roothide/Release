@@ -1,0 +1,21 @@
+Origin: Mingzi Repo (roothide)
+Label: Mingzi Repo (roothide)
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64e
+Components: main
+Description: roothide 专用源
+Date: Tue, 08 Dec 2026 07:31:02 +0000
+MD5Sum:
+ 714227e45ad84bd6caad7a889537bc21 77930 Packages
+ 2496a72bb8bc11d763078f0037a531f9 23070 Packages.gz
+ 54fd973051ebb6979923cc1b641a4e06 20839 Packages.bz2
+ cee6e6cc8dd86b35837a99cffab02b9c 20084 Packages.xz
+ 40ccb47b2daed04d481219dc294b73d5 21399 Packages.zst
+SHA256:
+ 34c07e60d59c3ee0288e9711c1d1186f08892c687a90dbc19786c1b0d6122deb 77930 Packages
+ 1c4fcb81248d69daebbef664476364082c857b1b76b893ec49f27492ebdb6123 23070 Packages.gz
+ c1750b9a4134c2f165a1ab09997a8ca31a4e5a230ea80cd970b5984391096bb6 20839 Packages.bz2
+ 1213972d4afc594d61ddb1af1ec710c49a07361c56ec86079183a081eac477f0 20084 Packages.xz
+ 81c12218f221820368f6fa135cd63ddd62713913b167395c73c1585cbeaa8076 21399 Packages.zst

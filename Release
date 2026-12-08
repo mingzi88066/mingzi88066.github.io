@@ -1,21 +1,21 @@
-Origin: Mingzi Repo
-Label: Mingzi Repo
+Origin: Mingzi Repo (rootless)
+Label: Mingzi Repo (rootless)
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
-Description: rooless专用源
-Date: Sat, 15 Aug 2026 15:29:57 +0000
+Description: rootless 专用源
+Date: Tue, 08 Dec 2026 07:31:01 +0000
 MD5Sum:
- 03606ff1eb5f06da4d002490cc1f2a27 45743 Packages
- 4eede05a638b5bfbbe834cf6e08d939e 16292 Packages.gz
- 6ef382a7e7ce272ec4d36b45469f8903 14507 Packages.bz2
- 30cdbcfc193f5524929fb50555ead0ee 14460 Packages.xz
- 19c7d4f5ab6b355a268b387c7a663db2 15608 Packages.zst
+ 0a3069cd6e8829efc6bd653dd9ad1f16 50413 Packages
+ 0457fe98f46dd25b7967e697d44d6314 17946 Packages.gz
+ e999aee2ff55530c15858d3aa62f52d4 15834 Packages.bz2
+ 96ec5848abb8e7d86a312e61a06c8cf5 15792 Packages.xz
+ 8e73b426a0a370b7a50bf25758123bec 17009 Packages.zst
 SHA256:
- b48481585bdfa2e6d0779758c67e3ee19413c9627b31be473cf721a8d9ff7ec2 45743 Packages
- c6e3757e7a9b7c893dff80301c9d43902ace6cc7c376f2d966d2021efb39fd7e 16292 Packages.gz
- 6ba81519a9655bfc50b818325dd3a740999adbf14806aa7644b04c819c8149bf 14507 Packages.bz2
- 2cbacc643dca62cd97abd88a332959e0a6c31c7fde876c28fb9b985cd1fae084 14460 Packages.xz
- a422cb2edd5e695396526000a99f9c87253358b4c6e0417cc67a1534a94d3cd6 15608 Packages.zst
+ 4e94d7eaaf6df5f979a9b7346776eee58249fe794e396da7a6b2ac2e1e78a891 50413 Packages
+ 8beb7123ef4c29c3e28df6b8841999d938b6cfd0e089d906821d03ff0e9b59d8 17946 Packages.gz
+ 0eda8c63a7b320c1d02699222c8308983821a6b542774570d6c434c6e8f4c15c 15834 Packages.bz2
+ 09aca56bc8f127179455a04d0cc7e2183f28526774632d41ded4bc59eddf07c5 15792 Packages.xz
+ 88443d75a1b5fa4425351816c0ece18c2417c6799ae57fb1500f86fcf7db904f 17009 Packages.zst

@@ -189,7 +189,7 @@ MD5sum: eb6ef300c84cd6c0b230f59926cf9b9c
 SHA1: de3a951281fcb98ba4a90c64c3cc79f3c308a3da
 SHA256: c1c55165ec836d3f1f4a0212664837b1ee313228d68268ec9234ec28e0998e92
 Section: rootless汉化补丁
-Description: Reddit界面、设置、功能汉化(rootless)简体中文包
+Description: Reddit界面、设置、功能汉化(rootless)简体中文�
 Author: 来了老弟
 Name: Reddit汉化-rootless
 
@@ -206,6 +206,28 @@ MD5sum: f9bd9da9a40157896778e8e82bd24f67
 SHA1: b683b74cf1353915b0f05a52f10e169d0e5d40c9
 SHA256: ae9abd82df9f2ecb934b2512d02483c554a06f666e2051922a29b6f245307521
 Section: Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello 120Hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz
+Version: 3.3.3-6
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 6188
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: pool/cn.zqbb.fix120hz_3.3.3-6_iphoneos-arm64.deb
+Size: 1812238
+MD5sum: c5fb0de22ec0e8710525038badfb6eed
+SHA1: f7739fb08742719183a775df312cc428515d760b
+SHA256: ebf696280203ceddb8c8db92b377c1644118387536af8a705cd3a8b4a596dffa
+Section: zqbb Tweaks
 Description:
  - Unlock dynamic refresh rate from 80hz to 120hz
  - .
@@ -664,6 +686,22 @@ Description: Rootless CCSupport Control Center module that switches the primary 
 Author: Local Build
 Name: 4G5G切换
 
+Package: com.mingzi.launchart
+Version: 0.3.1
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Installed-Size: 100
+Depends: firmware (>= 15.0)
+Filename: pool/com.mingzi.launchart_0.3.1_iphoneos-arm64.deb
+Size: 11184
+MD5sum: f95db8b3e572868a2ec79a346c572aea
+SHA1: 69c7718df4ad734d05e1018af8f1cf6f260f621e
+SHA256: 82f811e4b53b1eb1bb2ebc2c243853bde2abfd0f2b82e934ac3a6440bfdfbaa2
+Section: Tweaks
+Description: 取消 App 启动图：直接改写 SplashBoard 启动快照文件，不依赖插件注入，装完即生效
+Author: mingzi88066
+Name: LaunchArt
+
 Package: com.mz.jddh
 Version: 0.0.1-19+debug
 Architecture: iphoneos-arm64
@@ -696,6 +734,22 @@ Description: An awesome MobileSubstrate tweak!
 Author: mz
 Name: jdyl
 
+Package: com.mz.wb
+Version: 0.0.1-37+debug
+Architecture: iphoneos-arm64
+Maintainer: mz
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.wb_0.0.1-37+debug_iphoneos-arm64.deb
+Size: 3290
+MD5sum: 7d10de670bf0eec6bb4ededa9a512c6d
+SHA1: 86ee083ff85eb3820ad6cb2f667e90a94b192dda
+SHA256: d3d2c21b00c46b487bda427fa202c1495243e730ae0d50c26d9110e1a99aa8ce
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: mz
+Name: wb
+
 Package: com.mz.xfkey
 Version: 0.0.1-45+debug
 Architecture: iphoneos-arm64
@@ -711,6 +765,22 @@ Section: Tweaks
 Description: 修复键盘偏移
 Author: mz
 Name: xfkey
+
+Package: com.mz.zmzm
+Version: 0.0.1-129+debug
+Architecture: iphoneos-arm64
+Maintainer: mz
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.zmzm_0.0.1-129+debug_iphoneos-arm64.deb
+Size: 2852
+MD5sum: 8cf2c03eefb67911a8f9e3ef15e8eea0
+SHA1: 140b3ce1d279e89b93b23514195e3ed2b603fe84
+SHA256: a5d9f55b33d743c3bd95f2a6584436ca3daac3de751e42d6e528e7ca4f60ecde
+Section: Tweaks
+Description: 键盘增强修复
+Author: mz
+Name: zmzm
 
 Package: com.niceios.nicehelper-rootless
 Version: 6.9-4
@@ -902,6 +972,21 @@ Author: shiftcmdk
 Depiction: https://shiftcmdk.github.io/repo/depictions/?p=com.shiftcmdk.permaflex
 Name: PermaFlex
 
+Package: com.shortcutdock.cc
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Depends: firmware (>= 15.0), com.opa334.ccsupport
+Filename: pool/com.shortcutdock.cc_1.0.0_iphoneos-arm64.deb
+Size: 36296
+MD5sum: e3dd76d1dac74ad712e3688b4ba953a6
+SHA1: 591109c679d239db0f03c13c5c77179280398c9f
+SHA256: e892c1b52665f475db017e2da6b9fd047695084f7ba78491668500f0f4aa3282
+Section: Tweaks
+Description: Control Center module that opens a panel listing every Shortcut and runs the one you tap. Rootless / roothide, CCSupport-based.
+Author: mingzi88066
+Name: Shortcut Dock CC
+
 Package: com.xybp888.callassist17.dopamine
 Version: 1.5.8
 Architecture: iphoneos-arm64
@@ -1011,6 +1096,50 @@ Description: Adds a 5x zoom button to the Camera app zoom platter, matching the 
 Author: zeroxjf
 Name: Zoom5x
 Sileodepiction: https://zeroxjf.github.io/depictions/com.zeroxjf.zoom5x.json
+
+Package: me.lau.atria
+Version: 1.4.1
+Architecture: iphoneos-arm64
+Maintainer: ren7995 <lau7995ren@gmail.com>
+Installed-Size: 886
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro
+Filename: pool/me.lau.atria_1.4.1_iphoneos-arm64.deb
+Size: 236990
+MD5sum: 0ddd2bd09fe99cdbfbc14ef11c03f463
+SHA1: 6ac4631697e08a7bd4a24475dc80027f5cd5966c
+SHA256: 43b8515cda84b44d6cabea98704c1dda155d38a3235c9048795fb19b5381571f
+Section: Tweaks
+Description: A proper homescreen layout editor for iOS 13-16
+Tag: compatible_min::ios13.0
+Author: ren7995 <lau7995ren@gmail.com>
+Depiction: https://chariz.com/get/atria
+Icon: https://img.chariz.cloud/icon/atria/icon@3x.png
+Name: Atria
+
+Package: me.lau.atria
+Version: 1.4.2-cn2
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Installed-Size: 920
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro
+Filename: pool/me.lau.atria_1.4.2-cn2_iphoneos-arm64.deb
+Size: 247016
+MD5sum: 6da800e0e985e6618c8022b778fc7f95
+SHA1: a2208b92d888745ac9b13a4a63ecc0d557ccbf07
+SHA256: 2ff6fc36a5f53847808c10ad9fecfae07136d8ca04ec7f2ea007822135a864db
+Section: Tweaks
+Description: Atria 简体中文汉化版（基于 s-gdn 的 iOS 17 修复分支）。
+ 桌面布局编辑器：行列数、图标缩放、间距、内边距、程序坞、页面标签、背景模糊等。
+ .
+ 已完整汉化：设置面板、编辑器快捷菜单、引导页、弹窗提示。
+ 基于 s-gdn/Atria-iOS17 构建，适配 Dopamine 3 rootless 越狱。
+ 仅确认支持 iOS 17.1.1 - 17.3.1，iOS 18 及以上会进入安全模式。
+ .
+ 原作者 ren7995，iOS 17 修复与维护 s-gdn，汉化 mingzi88066。
+Author: ren7995, s-gdn
+Name: Atria 中文版
 
 Package: org.coolstar.sileo
 Version: 2.5.1
