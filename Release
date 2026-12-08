@@ -6,7 +6,7 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: rootless 专用源
-Date: Tue, 08 Dec 2026 08:10:07 +0000
+Date: Tue, 08 Dec 2026 08:19:18 +0000
 MD5Sum:
  2a07312838748fed0774f32ad3aedecf 52384 Packages
  495f2aa04e10bcefadac7c6a93405219 18412 Packages.gz
