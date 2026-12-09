@@ -237,6 +237,21 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
 Name: Hello 120Hz
 Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 
+Package: com.apelin.foldergrid
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066 <mingzi88066@users.noreply.github.com>
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0)
+Filename: pool/com.apelin.foldergrid_0.1.0_iphoneos-arm64.deb
+Size: 11688
+MD5sum: 704aa7d02dabbb4cb0a0761b4b7272e2
+SHA1: 7521ef8d6724fce0ce40557738fa88b1ef534450
+SHA256: 92e30da52ee3078c0d816e97351ca7950c2553e9897ae4eba75d57f0626dd137
+Section: Tweaks
+Description: Custom Home Screen folder icon grid, N x N (Hello Folder layout replica).
+Author: mingzi88066
+Name: Folder Grid
+
 Package: com.axs.floating-view
 Version: 1.6.0-6
 Architecture: iphoneos-arm64

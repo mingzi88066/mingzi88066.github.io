@@ -712,6 +712,21 @@ Icon: https://axs66.github.io/repo/icon/wechat.png
 Name: 微信消息直达
 Sileodepiction: https://axs66.github.io/repo/sileodepiction/wechat-push-msg-page/js.json
 
+Package: com.apelin.foldergrid
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066 <mingzi88066@users.noreply.github.com>
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 16.0)
+Filename: pool/com.apelin.foldergrid_0.1.0_iphoneos-arm64e.deb
+Size: 9628
+MD5sum: cf62f10e5225df309826107e023f91c2
+SHA1: a9cee422a868fb6eb7a4a327d2f00e96396dc791
+SHA256: f6d2ea2ad2b81d16edf340287fe12a2161401842ee6670bc29d4d0aa3afd984d
+Section: Tweaks
+Description: Custom Home Screen folder icon grid, N x N (Hello Folder layout replica).
+Author: mingzi88066
+Name: Folder Grid
+
 Package: com.axs.floating-view
 Version: 1.6.0-6
 Architecture: iphoneos-arm64e
