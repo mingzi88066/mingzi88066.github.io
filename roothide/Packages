@@ -1413,22 +1413,6 @@ Description: 修复键盘偏移
 Author: mz
 Name: xfkey
 
-Package: com.nicedock.nicedock
-Version: 1.0.2
-Architecture: iphoneos-arm64e
-Maintainer: nicedock
-Installed-Size: 532
-Depends: firmware (>= 15.0), preferenceloader, oldabi (>= 2.0.1)
-Filename: pool/com.nicedock.nicedock_1.0.2_iphoneos-arm64e.deb
-Size: 108204
-MD5sum: 81e2ccbad2a25f0b56581af70966f4b3
-SHA1: 560fb927e1075e2c3458cc0b14b0004318ce4c4c
-SHA256: ac23f9b493720e0463c675893fdab5f9b25091816cdb369abf44ca69937a36de
-Section: Tweaks
-Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历史 —— NiceLogX 同名功能的 roothide 复刻版
-Author: nicedock
-Name: NiceDock
-
 Package: com.niceios.nicehelper-roothide
 Version: 6.9-9
 Architecture: iphoneos-arm64e
@@ -2089,3 +2073,18 @@ Author: Lakr233 <git@qaq.wiki>
 Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
 Name: DeviceHubEnabler
 
+Package: com.nicedock.nicedock
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: nicedock
+Installed-Size: 532
+Depends: firmware (>= 15.0), preferenceloader, oldabi (>= 2.0.1)
+Filename: pool/com.nicedock.nicedock_1.0.3_iphoneos-arm64e.deb
+Size: 108240
+MD5sum: 757f9c35c85592b2e32d4611522eb286
+SHA1: efa88e1e70a8c899dd7a80f921eeb750f70a1b0c
+SHA256: 9675369db9d3f5c310a238324194c9096b74111cc14a5a55a8de98c3e97c13bd
+Section: Tweaks
+Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历史 —— NiceLogX 同名功能的 roothide 复刻版
+Author: nicedock
+Name: NiceDock
