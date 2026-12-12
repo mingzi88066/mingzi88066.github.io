@@ -243,13 +243,13 @@ Version: 1.5.5
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 92
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: pool/byg.iosios.net.baidunetdiskoutput-rootless_1.5.5_iphoneos-arm64e.deb
-Size: 14156
-MD5sum: a76b075b64c3751d87dcdf514e19d9ee
-SHA1: bd55b54a8e3af783d8f636b5ccf60e9bb8e2c7a7
-SHA256: 956d985b46aadac76e5ddb809c3f80dd862e994867aa2ce8427d9e49e841abc4
+Filename: pool/百度网盘去开屏及文件导出_1.5.5_iphoneos-arm64e.deb
+Size: 11680
+MD5sum: 9464be63704e5d6bf902f78048c022e9
+SHA1: 49a01d35134dfb5c5db80d4b5405f112c6d4d859
+SHA256: 6ff81cb91acb8b22401302d3ebddf2f4010e4b06a5376d0ed60326bff2d467d2
 Section: 软件破解
 Description: 百度网盘去除开屏广告，并增加缓存文件添加导出按钮，免去每次进入路径寻找文件的繁琐方式。感谢网友ylr制作分享！
 Author: ylr
@@ -262,13 +262,13 @@ Version: 1.5.5
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 92
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: pool/百度网盘去开屏及文件导出_1.5.5_iphoneos-arm64e.deb
-Size: 11680
-MD5sum: 9464be63704e5d6bf902f78048c022e9
-SHA1: 49a01d35134dfb5c5db80d4b5405f112c6d4d859
-SHA256: 6ff81cb91acb8b22401302d3ebddf2f4010e4b06a5376d0ed60326bff2d467d2
+Filename: pool/byg.iosios.net.baidunetdiskoutput-rootless_1.5.5_iphoneos-arm64e.deb
+Size: 14156
+MD5sum: a76b075b64c3751d87dcdf514e19d9ee
+SHA1: bd55b54a8e3af783d8f636b5ccf60e9bb8e2c7a7
+SHA256: 956d985b46aadac76e5ddb809c3f80dd862e994867aa2ce8427d9e49e841abc4
 Section: 软件破解
 Description: 百度网盘去除开屏广告，并增加缓存文件添加导出按钮，免去每次进入路径寻找文件的繁琐方式。感谢网友ylr制作分享！
 Author: ylr
@@ -549,23 +549,6 @@ Version: 0.0.4
 Architecture: iphoneos-arm64e
 Maintainer: 来了老弟
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/Flexlist，Flexing汉化-rootless_0.0.4_iphoneos-arm64e.deb
-Size: 13008
-MD5sum: d3144d4a3d5d4254fdb9a60028798e1c
-SHA1: f8e3b2fc571edd1e69a2ea10b0fe7e5c3304b77f
-SHA256: 7d5fa882e32b34a4c0f639c491f3d7d66ef78ef635b202db145b6c3d0ba4e066
-Section: rootless汉化补丁
-Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
-Author: 来了老弟 h_h_x_t
-Name: Flexlist，Flexing汉化-rootless
-
-Package: cn.llld.flexlist
-Version: 0.0.4
-Architecture: iphoneos-arm64e
-Maintainer: 来了老弟
-Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: pool/cn.llld.flexlist_0.0.4_iphoneos-arm64e.deb
@@ -578,24 +561,22 @@ Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简�
 Author: 来了老弟 h_h_x_t
 Name: Flexlist，Flexing汉化-rootless
 
-Package: cn.llld.qsyy
-Version: 2.3.1-3
+Package: cn.llld.flexlist
+Version: 0.0.4
 Architecture: iphoneos-arm64e
 Maintainer: 来了老弟
-Installed-Size: 4980
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, com.opa334.altlist
-Filename: pool/cn.llld.qsyy_2.3.1-3_iphoneos-arm64e.deb
-Size: 4707748
-MD5sum: 34865eb0f349e18f301262516826f35a
-SHA1: 1a814658af00137aa675f1c9d9683ed5a46ec907
-SHA256: 70a87f634be412b0b978d27686570bb5fbd8a079394c2c5f90d19482f3d901a0
-Section: rootless应用插件
-Description: ***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，自定义文字替换，自定义文字大小，自定义文字视图宽度，高度，自定义文字视图横向纵向的坐标，自定义文字颜色，自定义文字字体，自定义文字透明度，隐藏设备实际信息，靓仔装逼等，这只是应用类插件，不会影响到系统全局或桌面。
-Author: 来了老弟
-Icon: file:///var/jb/Library/PreferenceBundles/fyllldprefs.bundle/icons-llld/fyxf.png
-Name: FT悬浮文本增强替换翻译汉化
-Sileodepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.qsyy/fy.json
+Installed-Size: 168
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/Flexlist，Flexing汉化-rootless_0.0.4_iphoneos-arm64e.deb
+Size: 13008
+MD5sum: d3144d4a3d5d4254fdb9a60028798e1c
+SHA1: f8e3b2fc571edd1e69a2ea10b0fe7e5c3304b77f
+SHA256: 7d5fa882e32b34a4c0f639c491f3d7d66ef78ef635b202db145b6c3d0ba4e066
+Section: rootless汉化补丁
+Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
+Author: 来了老弟 h_h_x_t
+Name: Flexlist，Flexing汉化-rootless
 
 Package: cn.llld.qsyy
 Version: 2.3.1-3
@@ -609,6 +590,25 @@ Size: 1924680
 MD5sum: cb37663f1d469dad297032beb6ac0332
 SHA1: 74f26fa76c983d9d839b65931c80a873a64aee39
 SHA256: 5c274892eee0a2aa4d109d183a9d740e9a29dec9d484aeb02d55982d8fb0dd29
+Section: rootless应用插件
+Description: ***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，自定义文字替换，自定义文字大小，自定义文字视图宽度，高度，自定义文字视图横向纵向的坐标，自定义文字颜色，自定义文字字体，自定义文字透明度，隐藏设备实际信息，靓仔装逼等，这只是应用类插件，不会影响到系统全局或桌面。
+Author: 来了老弟
+Icon: file:///var/jb/Library/PreferenceBundles/fyllldprefs.bundle/icons-llld/fyxf.png
+Name: FT悬浮文本增强替换翻译汉化
+Sileodepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.qsyy/fy.json
+
+Package: cn.llld.qsyy
+Version: 2.3.1-3
+Architecture: iphoneos-arm64e
+Maintainer: 来了老弟
+Installed-Size: 4980
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, com.opa334.altlist
+Filename: pool/cn.llld.qsyy_2.3.1-3_iphoneos-arm64e.deb
+Size: 4707748
+MD5sum: 34865eb0f349e18f301262516826f35a
+SHA1: 1a814658af00137aa675f1c9d9683ed5a46ec907
+SHA256: 70a87f634be412b0b978d27686570bb5fbd8a079394c2c5f90d19482f3d901a0
 Section: rootless应用插件
 Description: ***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，自定义文字替换，自定义文字大小，自定义文字视图宽度，高度，自定义文字视图横向纵向的坐标，自定义文字颜色，自定义文字字体，自定义文字透明度，隐藏设备实际信息，靓仔装逼等，这只是应用类插件，不会影响到系统全局或桌面。
 Author: 来了老弟
@@ -836,14 +836,14 @@ Package: com.dao.autoscroll
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: pxcex
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate
 Conflicts: com.pxcex.autoscroll, com.axs.autoscroll, xyz.cypwn.autoscroll15, byg.iosios.net.autoscroll, com.autoscroll.jb
-Filename: pool/com.dao.autoscroll_1.0.0_iphoneos-arm64e.deb
-Size: 7240
-MD5sum: 604500ab649ff5821148492ecb1c3c5a
-SHA1: 8ab2701495f217985de142e81533d1dadfa38d1b
-SHA256: 6d981e794aa287902579d3cb09a3b0c23bbc6ea8b46f09dd04044d80117e89b5
+Filename: pool/AutoScroll 自动滚动(rootless)_1.0.0_iphoneos-arm64e.deb
+Size: 6408
+MD5sum: 2b2787cbe240f126c56188bbdb96783d
+SHA1: 0a7ed3d2ca22ccc27f2bf19b52f376e67cdfb453
+SHA256: c4bea3e8add6a4981b0303ea9b58eab2314b522ce402a90ab307a74b0f4b393c
 Section: 嗨-工具
 Description: 防止手指疲劳，跟随手指自动滚动页面，直到再次触摸屏幕停止滚动，无设置。
 Author: pxcex
@@ -853,14 +853,14 @@ Package: com.dao.autoscroll
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: pxcex
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
 Conflicts: com.pxcex.autoscroll, com.axs.autoscroll, xyz.cypwn.autoscroll15, byg.iosios.net.autoscroll, com.autoscroll.jb
-Filename: pool/AutoScroll 自动滚动(rootless)_1.0.0_iphoneos-arm64e.deb
-Size: 6408
-MD5sum: 2b2787cbe240f126c56188bbdb96783d
-SHA1: 0a7ed3d2ca22ccc27f2bf19b52f376e67cdfb453
-SHA256: c4bea3e8add6a4981b0303ea9b58eab2314b522ce402a90ab307a74b0f4b393c
+Filename: pool/com.dao.autoscroll_1.0.0_iphoneos-arm64e.deb
+Size: 7240
+MD5sum: 604500ab649ff5821148492ecb1c3c5a
+SHA1: 8ab2701495f217985de142e81533d1dadfa38d1b
+SHA256: 6d981e794aa287902579d3cb09a3b0c23bbc6ea8b46f09dd04044d80117e89b5
 Section: 嗨-工具
 Description: 防止手指疲劳，跟随手指自动滚动页面，直到再次触摸屏幕停止滚动，无设置。
 Author: pxcex
@@ -911,13 +911,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 868
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), com.opa334.ccsupport
-Filename: pool/com.example.ccall.roothide_1.0.0_iphoneos-arm64e.deb
-Size: 43958
-MD5sum: 117eedf7416cdf6985b100d59962ddd6
-SHA1: 12e61ad497fe20448fc21f0e74c45255cd461291
-SHA256: e379fe437154daf7bada286461b3d24ad3d8ca38682ec0c18a598f8f89b2cea7
+Filename: pool/CC All-in-One (Rootless)_1.0.0_iphoneos-arm64e.deb
+Size: 38088
+MD5sum: c6aa3267d59957652da3ef41630d2b0b
+SHA1: af0a504762a7680a1159119861678a2cc7168b66
+SHA256: 83104823b35a10e4c9f9b808ef265e9d1e8f7bda0d9c7edcb873ac969ef2b353
 Section: Tweaks
 Description: Rootless CCSupport Control Center bundle: Quantumult X and Shadowrocket launchers, screenshot cleanup, personal hotspot toggle, and 4G/5G network mode switch.
 Author: Local Build
@@ -928,13 +928,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 868
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), com.opa334.ccsupport
-Filename: pool/CC All-in-One (Rootless)_1.0.0_iphoneos-arm64e.deb
-Size: 38088
-MD5sum: c6aa3267d59957652da3ef41630d2b0b
-SHA1: af0a504762a7680a1159119861678a2cc7168b66
-SHA256: 83104823b35a10e4c9f9b808ef265e9d1e8f7bda0d9c7edcb873ac969ef2b353
+Filename: pool/com.example.ccall.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 43958
+MD5sum: 117eedf7416cdf6985b100d59962ddd6
+SHA1: 12e61ad497fe20448fc21f0e74c45255cd461291
+SHA256: e379fe437154daf7bada286461b3d24ad3d8ca38682ec0c18a598f8f89b2cea7
 Section: Tweaks
 Description: Rootless CCSupport Control Center bundle: Quantumult X and Shadowrocket launchers, screenshot cleanup, personal hotspot toggle, and 4G/5G network mode switch.
 Author: Local Build
@@ -1009,13 +1009,13 @@ Version: 0.0-3
 Architecture: iphoneos-arm64e
 Maintainer: huami
 Installed-Size: 268
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: ellekit, firmware (>= 17.0)
-Filename: pool/ActionGesture_0.0-3_iphoneos-arm64e.deb
-Size: 33324
-MD5sum: 09c34c9239d5969b9386507afed4c3b2
-SHA1: 3471cce9aad1a0e0f2cfe571a5fcc814f22f4f5d
-SHA256: ff29487e69079cf345cc951d17caac7689b4c95ded54b67fcf182b8e5f932c6c
+Filename: pool/com.huami.actiongesture_0.0-3_iphoneos-arm64e.deb
+Size: 44006
+MD5sum: dbb5a8d7dbf954c2f7a0b20d6e0ad64e
+SHA1: 6ffd2e91bf97542c5feb4be2a5588e1c022d88b5
+SHA256: b78ec3cdf766212e39a2b92f7686aa46c77f63b9413a0ab284ae77ebc6bee222
 Section: Tweaks
 Description: Custom gesture actions for the iPhone Action Button
 Author: huami
@@ -1026,13 +1026,13 @@ Version: 0.0-3
 Architecture: iphoneos-arm64e
 Maintainer: huami
 Installed-Size: 268
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: ellekit, firmware (>= 17.0)
-Filename: pool/com.huami.actiongesture_0.0-3_iphoneos-arm64e.deb
-Size: 44006
-MD5sum: dbb5a8d7dbf954c2f7a0b20d6e0ad64e
-SHA1: 6ffd2e91bf97542c5feb4be2a5588e1c022d88b5
-SHA256: b78ec3cdf766212e39a2b92f7686aa46c77f63b9413a0ab284ae77ebc6bee222
+Filename: pool/ActionGesture_0.0-3_iphoneos-arm64e.deb
+Size: 33324
+MD5sum: 09c34c9239d5969b9386507afed4c3b2
+SHA1: 3471cce9aad1a0e0f2cfe571a5fcc814f22f4f5d
+SHA256: ff29487e69079cf345cc951d17caac7689b4c95ded54b67fcf182b8e5f932c6c
 Section: Tweaks
 Description: Custom gesture actions for the iPhone Action Button
 Author: huami
@@ -1188,13 +1188,13 @@ Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), ellekit
-Filename: pool/com.local.dadastaffbuttonbarmove.roothide_1.0.2_iphoneos-arm64e.deb
-Size: 6814
-MD5sum: cc9acc43ba5c858f2c6580afddfcc196
-SHA1: 644ca12afbf04052bf99f6d5688c1dfb12e5c7f7
-SHA256: 3359b535f27b57e5d5feab536e2cf32ba62f151ca7d4a13a7a58a3eab7ce6db8
+Filename: pool/Dada Staff Button Bar Move_1.0.2_iphoneos-arm64e.deb
+Size: 6104
+MD5sum: dc34d97e15966eb8718585c1976645d2
+SHA1: 1215713b7657125e75492ca0d6ad3f94f39204ea
+SHA256: dc687683b51693fc312475c19912f5807b165f5ce8b879de30eb338282acd1fe
 Section: Tweaks
 Description: 在com.dada.staff中将匹配的_UIButtonBarStackView向下移动10点。支持两套几何尺寸的按钮栏。（无根rootless）
 Author: Local Build
@@ -1205,13 +1205,13 @@ Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), ellekit
-Filename: pool/Dada Staff Button Bar Move_1.0.2_iphoneos-arm64e.deb
-Size: 6104
-MD5sum: dc34d97e15966eb8718585c1976645d2
-SHA1: 1215713b7657125e75492ca0d6ad3f94f39204ea
-SHA256: dc687683b51693fc312475c19912f5807b165f5ce8b879de30eb338282acd1fe
+Filename: pool/com.local.dadastaffbuttonbarmove.roothide_1.0.2_iphoneos-arm64e.deb
+Size: 6814
+MD5sum: cc9acc43ba5c858f2c6580afddfcc196
+SHA1: 644ca12afbf04052bf99f6d5688c1dfb12e5c7f7
+SHA256: 3359b535f27b57e5d5feab536e2cf32ba62f151ca7d4a13a7a58a3eab7ce6db8
 Section: Tweaks
 Description: 在com.dada.staff中将匹配的_UIButtonBarStackView向下移动10点。支持两套几何尺寸的按钮栏。（无根rootless）
 Author: Local Build
@@ -1320,13 +1320,13 @@ Version: 0.0.1-8+debug
 Architecture: iphoneos-arm64e
 Maintainer: mz
 Installed-Size: 172
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/jdyl_0.0.1-8+debug_iphoneos-arm64e.deb
-Size: 5876
-MD5sum: f4bd2459f6bb1629c541a248f0973d99
-SHA1: eecf4983fecf4ec2f36c08247f4fa0b41b4e38ba
-SHA256: 57907fa68e30de82856102ab940f1212f2ed562536fbaf4e296871e54830d84e
+Filename: pool/com.mz.jdyl_0.0.1-8+debug_iphoneos-arm64e.deb
+Size: 6632
+MD5sum: 44c26aba162f4a347de567d703313ff5
+SHA1: d0f18dcfaafa729bea15ac85eb1ad74bdca7bfb4
+SHA256: 6d1a0662e2955401f069ca49058fab2f1f90fec6c1e64fe216c8bbbe69ec39bc
 Section: Tweaks
 Description: An awesome MobileSubstrate tweak!
 Author: mz
@@ -1337,13 +1337,13 @@ Version: 0.0.1-8+debug
 Architecture: iphoneos-arm64e
 Maintainer: mz
 Installed-Size: 172
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/com.mz.jdyl_0.0.1-8+debug_iphoneos-arm64e.deb
-Size: 6632
-MD5sum: 44c26aba162f4a347de567d703313ff5
-SHA1: d0f18dcfaafa729bea15ac85eb1ad74bdca7bfb4
-SHA256: 6d1a0662e2955401f069ca49058fab2f1f90fec6c1e64fe216c8bbbe69ec39bc
+Filename: pool/jdyl_0.0.1-8+debug_iphoneos-arm64e.deb
+Size: 5876
+MD5sum: f4bd2459f6bb1629c541a248f0973d99
+SHA1: eecf4983fecf4ec2f36c08247f4fa0b41b4e38ba
+SHA256: 57907fa68e30de82856102ab940f1212f2ed562536fbaf4e296871e54830d84e
 Section: Tweaks
 Description: An awesome MobileSubstrate tweak!
 Author: mz
@@ -1414,16 +1414,16 @@ Author: mz
 Name: xfkey
 
 Package: com.nicedock.nicedock
-Version: 1.0.3
+Version: 1.0.4
 Architecture: iphoneos-arm64e
 Maintainer: nicedock
 Installed-Size: 532
-Depends: firmware (>= 15.0), preferenceloader, oldabi (>= 2.0.1)
-Filename: pool/com.nicedock.nicedock_1.0.3_iphoneos-arm64e.deb
-Size: 108240
-MD5sum: 757f9c35c85592b2e32d4611522eb286
-SHA1: efa88e1e70a8c899dd7a80f921eeb750f70a1b0c
-SHA256: 9675369db9d3f5c310a238324194c9096b74111cc14a5a55a8de98c3e97c13bd
+Depends: firmware (>= 15.0), preferenceloader
+Filename: pool/com.nicedock.nicedock_1.0.4_iphoneos-arm64e.deb
+Size: 108796
+MD5sum: bda81c0b7b4d3c2b3c2c2e57375f260a
+SHA1: 80c9b318cf162eaad940c6581d4fff9e5d1d6f83
+SHA256: e14db303d3a0361af4b52f1e710d9715d993e87e5173195b46582bb840b7e921
 Section: Tweaks
 Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历史 —— NiceLogX 同名功能的 roothide 复刻版
 Author: nicedock
@@ -1683,13 +1683,13 @@ Version: 1.0.4-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: bgli100
 Installed-Size: 768
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: pool/com.shiftcmdk.permaflex_1.0.4-1+debug_iphoneos-arm64e.deb
-Size: 87784
-MD5sum: 1fd9d077202954f07d49390e68157866
-SHA1: b76789ad9e499838561e37178687533858707f46
-SHA256: 0cc4df3def355e12424e060691b50d4af0dd54d9ea1257dad57da25597157cd1
+Filename: pool/PermaFlex_1.0.4-1+debug_iphoneos-arm64e.deb
+Size: 62192
+MD5sum: c601bc5119ee58f11b3442a81a85acf8
+SHA1: f896217d7d7de73d55759d42cc7d0eb052451dd9
+SHA256: f914e1582d470294b4cd9cb2fdf4a2ed2e76d95793f6a0c0aa047a9a98667d1b
 Section: Tweaks
 Description: Permanently hide elements with FLEXible.
 Author: shiftcmdk
@@ -1701,13 +1701,13 @@ Version: 1.0.4-1+debug
 Architecture: iphoneos-arm64e
 Maintainer: bgli100
 Installed-Size: 768
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: pool/PermaFlex_1.0.4-1+debug_iphoneos-arm64e.deb
-Size: 62192
-MD5sum: c601bc5119ee58f11b3442a81a85acf8
-SHA1: f896217d7d7de73d55759d42cc7d0eb052451dd9
-SHA256: f914e1582d470294b4cd9cb2fdf4a2ed2e76d95793f6a0c0aa047a9a98667d1b
+Filename: pool/com.shiftcmdk.permaflex_1.0.4-1+debug_iphoneos-arm64e.deb
+Size: 87784
+MD5sum: 1fd9d077202954f07d49390e68157866
+SHA1: b76789ad9e499838561e37178687533858707f46
+SHA256: 0cc4df3def355e12424e060691b50d4af0dd54d9ea1257dad57da25597157cd1
 Section: Tweaks
 Description: Permanently hide elements with FLEXible.
 Author: shiftcmdk
@@ -1841,13 +1841,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: yourname
 Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), ellekit
-Filename: pool/com.yourname.nddautorefresh_1.0.0_iphoneos-arm64e.deb
-Size: 8224
-MD5sum: 412115f046fa75cb3fa6e7897458ade4
-SHA1: 3ccd02a15ba30491a452d9a90406aec6545245be
-SHA256: b7dd25266034e09187cf259a836bd997871e6e3d9242d4f828b6b0ee9d375f9e
+Filename: pool/NDDAutoRefresh_1.0.0_iphoneos-arm64e.deb
+Size: 7264
+MD5sum: b7fdb0990dbc1ffb73dc39297685ed24
+SHA1: 8168101e57cc84e37b62296a93c8787744efd907
+SHA256: bac12f63bbff2f8d2f72850a6e84e2fad6946e30ff5f2fc719e425b3b8285244
 Section: Tweaks
 Description: Auto refresh NDDNormalViewController every 1-3s
 Author: yourname
@@ -1858,13 +1858,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: yourname
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), ellekit
-Filename: pool/NDDAutoRefresh_1.0.0_iphoneos-arm64e.deb
-Size: 7264
-MD5sum: b7fdb0990dbc1ffb73dc39297685ed24
-SHA1: 8168101e57cc84e37b62296a93c8787744efd907
-SHA256: bac12f63bbff2f8d2f72850a6e84e2fad6946e30ff5f2fc719e425b3b8285244
+Filename: pool/com.yourname.nddautorefresh_1.0.0_iphoneos-arm64e.deb
+Size: 8224
+MD5sum: 412115f046fa75cb3fa6e7897458ade4
+SHA1: 3ccd02a15ba30491a452d9a90406aec6545245be
+SHA256: b7dd25266034e09187cf259a836bd997871e6e3d9242d4f828b6b0ee9d375f9e
 Section: Tweaks
 Description: Auto refresh NDDNormalViewController every 1-3s
 Author: yourname
