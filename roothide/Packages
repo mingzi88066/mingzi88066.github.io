@@ -1414,16 +1414,16 @@ Author: mz
 Name: xfkey
 
 Package: com.nicedock.nicedock
-Version: 1.0.10
+Version: 1.0.12
 Architecture: iphoneos-arm64e
 Maintainer: nicedock
 Installed-Size: 548
 Depends: firmware (>= 15.0), preferenceloader
-Filename: pool/com.nicedock.nicedock_1.0.10_iphoneos-arm64e.deb
-Size: 115422
-MD5sum: b891cad9cb45c4e627b710e15e961b2e
-SHA1: 7d3fe96a12d9756550744f36243626c48d2627fe
-SHA256: 6441fe9fb37b4a81ce1a1c8dd04a38dcb7586602377a4bd2435fa2726c193737
+Filename: pool/com.nicedock.nicedock_1.0.12_iphoneos-arm64e.deb
+Size: 115888
+MD5sum: 15d5ec4052cde20154699a61c0e32918
+SHA1: 0dd755b28ca45f4b8dc6345a8e57264cc212cb5d
+SHA256: f1d5486fec9ebb4a2be1b0b29047675af3a8a2ca780b06664b27cb5a3a13e9e6
 Section: Tweaks
 Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历史 —— NiceLogX 同名功能的 roothide 复刻版
 Author: nicedock
