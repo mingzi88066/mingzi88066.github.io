@@ -1,0 +1,21 @@
+Origin: Mingzi Repo (mz)
+Label: Mingzi Repo (mz)
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: 混合架构插件备份源
+Date: Sun, 13 Dec 2026 02:42:35 +0000
+MD5Sum:
+ de143071c7654453efdaa46ca5f69423 278422 Packages
+ 53a0f01de420d63440138486a253c418 73477 Packages.gz
+ acdfa0f97920ce5c3b382d4309fd3dda 62741 Packages.bz2
+ 916dbf412c09eda5f217ab21870464ac 60152 Packages.xz
+ 0c87e97817d02d6233f28452124dbb70 63927 Packages.zst
+SHA256:
+ f9a0265c7b9f176f7df9520ceb19c1b284eab179424c96d1099c11833510c67e 278422 Packages
+ cd5e70ab46ae85360b9dbe93e4f54a5aabb07735a48bf926187d0de38f3a9ff2 73477 Packages.gz
+ 5e213febbd2475c017fc8efcac678da47ddcba93629edceab95cb00b8b0b7372 62741 Packages.bz2
+ 3693f7d2a47b75ef4e74769844a29b43f7f5519a654dfae8cbd83021bbf0d8b1 60152 Packages.xz
+ f577b95c8f6e6a9be761e120719cf595c40866af203c68c6fca5c051785e1ed0 63927 Packages.zst
