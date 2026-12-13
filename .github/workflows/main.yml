@@ -5,6 +5,7 @@ on:
     paths:
       - 'pool/**'
       - 'roothide/pool/**'
+      - 'mz/pool/**'
   workflow_dispatch:
 
 jobs:
@@ -97,12 +98,49 @@ jobs:
             echo " $(sha256sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f" >> Release
           done
 
+      - name: 生成 mz 混合源索引（mz/，多架构）
+        run: |
+          cd mz
+          dpkg-scanpackages -m pool /dev/null > Packages
+          gzip  -9c -n Packages > Packages.gz
+          bzip2 -9c Packages > Packages.bz2
+          xz    -9c Packages > Packages.xz
+          zstd  -q -19 -c Packages > Packages.zst
+
+          ARCHS=$(dpkg-scanpackages -m pool /dev/null 2>/dev/null | awk -F': ' '/^Architecture:/{print $2}' | sort -u | paste -sd' ' -)
+          [ -z "$ARCHS" ] && ARCHS="iphoneos-arm64 iphoneos-arm64e"
+
+          {
+            echo "Origin: Mingzi Repo (mz)"
+            echo "Label: Mingzi Repo (mz)"
+            echo "Suite: stable"
+            echo "Version: 1.0"
+            echo "Codename: ios"
+            echo "Architectures: $ARCHS"
+            echo "Components: main"
+            echo "Description: 混合架构插件备份源"
+            echo "Date: $(date -R)"
+          } > Release
+
+          echo "MD5Sum:" >> Release
+          for f in Packages Packages.gz Packages.bz2 Packages.xz Packages.zst; do
+            [ -f "$f" ] || continue
+            echo " $(md5sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f" >> Release
+          done
+
+          echo "SHA256:" >> Release
+          for f in Packages Packages.gz Packages.bz2 Packages.xz Packages.zst; do
+            [ -f "$f" ] || continue
+            echo " $(sha256sum "$f" | cut -d' ' -f1) $(stat -c %s "$f") $f" >> Release
+          done
+
       - name: 提交自动生成的更改
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add Packages Packages.gz Packages.bz2 Packages.xz Packages.zst Release
           git add roothide/Packages roothide/Packages.gz roothide/Packages.bz2 roothide/Packages.xz roothide/Packages.zst roothide/Release
+          git add mz/Packages mz/Packages.gz mz/Packages.bz2 mz/Packages.xz mz/Packages.zst mz/Release
           git diff --quiet && git diff --staged --quiet || git commit -m "自动更新源文件"
           git push
 
