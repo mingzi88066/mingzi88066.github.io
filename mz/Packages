@@ -2063,6 +2063,41 @@ Icon: https://axs66.github.io/pro/icon/keyboardcat.png
 Name: KeyboardCat
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardcat/js.json
 
+Package: com.Doki.wxkeyboarduihook
+Version: 1.8
+Architecture: iphoneos-arm64
+Maintainer: Doki
+Installed-Size: 416
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: pool/com.Doki.wxkeyboarduihook-1.8-rootless.deb
+Size: 77280
+MD5sum: 901825b65fd3a8506b202b66b9547db8
+SHA1: 97792fa7abe160e24afa3d3789ca8c4ad43284c1
+SHA256: 6aa96374462949f845fc5ba9491203ffed2000b56aae1f9865d841e70e9e2421
+Section: Tweaks
+Description: 微信输入法自定义
+Author: Doki
+Icon: https://huayuarc.github.io/icon/WXKeyboardUIHook.png
+Name: 微信输入法自定义
+
+Package: com.Doki.wxkeyboarduihook
+Version: 1.8
+Architecture: iphoneos-arm64e
+Maintainer: Doki
+Installed-Size: 416
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: pool/com.Doki.wxkeyboarduihook-1.8-roothide.deb
+Size: 77524
+MD5sum: 9eafcf35f2d649a67d874153e8405129
+SHA1: f6a788d4d24c00954296a16246a305f70020c9d6
+SHA256: c1b6bff62897baadc374e3579fce775d86bedd28613f27a9ba51f993ec96df96
+Section: Tweaks
+Description: 微信输入法自定义
+Author: Doki
+Icon: https://huayuarc.github.io/icon/WXKeyboardUIHook.png
+Name: 微信输入法自定义
+
 Package: com.a0.resumerecafterflip
 Version: 0.8.0
 Architecture: iphoneos-arm64e
@@ -6086,6 +6121,26 @@ Name: Disable Dynamic Island
 
 Package: com.crctdd.filzarename
 Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 208
+Depends: firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.filzadebname
+Replaces: com.crctdd.filzadebname
+Filename: pool/com.crctdd.filzarename-0.0.1-rootless.deb
+Size: 23028
+MD5sum: 88313b8ea7a08d00a0c9ccaa96de7c25
+SHA1: 164cb10abb0fc261aa2b13a4af887645dec8dec2
+SHA256: 8368020c7a84c869ca49fdd40f0b35fe65d07c7432d5242ace8e57e1363dc0cb
+Section: Tweaks
+Priority: optional
+Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/Filza.jpg
+Name: Filza Rename
+
+Package: com.crctdd.filzarename
+Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 96
@@ -6103,6 +6158,2738 @@ Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
 Author: crctdd
 Icon: https://huayuarc.github.io/icon/Filza.jpg
 Name: Filza Rename
+
+Package: com.crctdd.frida-switch
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 484
+Depends: preferenceloader, firmware (>= 15.0)
+Filename: pool/com.crctdd.frida-switch-0.0.1-rootless.deb
+Size: 56852
+MD5sum: 1eef330329827a031a072f01602bd802
+SHA1: f9dd6873df580bf11f747773be26c03f34bd31a1
+SHA256: 08750988664780aaeafcb9af5b82fb06fe456d1e89dbecfa1fc5e4e185e9b53d
+Section: Tweaks
+Description: 为 Frida 增加启用开关，支持快捷添加 IPv4 / IPv6 网络监听地址。选择“默认”恢复监听 127.0.0.1:27042，每次切换地址后，点击右上角“应用”即可生效。
+Author: crctdd
+Name: Frida Switch
+
+Package: com.crctdd.frida-switch
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 484
+Depends: preferenceloader, firmware (>= 15.0)
+Filename: pool/com.crctdd.frida-switch-0.0.1-roothide.deb
+Size: 56964
+MD5sum: 4777570a75baac87d5af0bba450bf749
+SHA1: 89236bd17f584a9d5992f659d3be873382d94b45
+SHA256: 5cbbd29b1cfc7257c84e8c238838732bcbcff9cfad7261c865cb551f1b153788
+Section: Tweaks
+Description: 为 Frida 增加启用开关，支持快捷添加 IPv4 / IPv6 网络监听地址。选择“默认”恢复监听 127.0.0.1:27042，每次切换地址后，点击右上角“应用”即可生效。
+Author: crctdd
+Name: Frida Switch
+
+Package: com.crctdd.invisinotif
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.invisinotif-0.0.1-roothide.deb
+Size: 4276
+MD5sum: 1800c90dbada6a6634470031e3cf174c
+SHA1: 038c02d915d6a0e1c99845b579096d0a85c0e17d
+SHA256: b8d78a930059cf5c7074b137c41e79926c9bd75fd133e21ec20ba6280900d645
+Section: Tweaks
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Invisinotif
+
+Package: com.crctdd.invisinotif
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.invisinotif-0.0.1-rootless.deb
+Size: 4356
+MD5sum: b60196f7f0d1cc35f643952f481912be
+SHA1: ed44b05938f996b73c6a39525ee02d7bfef78d7a
+SHA256: a7cfa3f3ce1156e020c68a3314171987c7ee290eb8f39259bf27fdaf874112b0
+Section: Tweaks
+Description: 半透明通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Invisinotif
+
+Package: com.crctdd.ios27animation
+Version: 0.0.9
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.0.9-roothide.deb
+Size: 39532
+MD5sum: 8f236c8ee64cc3820c27c83fa15995bf
+SHA1: 3a618dd0caf65a2a4fe5f5811033bf53f843ea2c
+SHA256: 6fb1fb653ba4e96d02f6457c8a00536570776bc13ed9341751777d22b36a6646
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.0.9
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.0.9-rootless.deb
+Size: 39888
+MD5sum: f8ea88b2ee2f0493427707e3027a7b36
+SHA1: ddceb7454cc99ad192d310555c49dfe4032612a6
+SHA256: 71832e6e4f4b8f53e1fe848308f89148ec6472aebd7e71f0ab345203b98c421f
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.1.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.1.2-rootless.deb
+Size: 40276
+MD5sum: 1fb5addfa4e7399f2ec736553f8270fc
+SHA1: a5d066b21c5be59854e2d28c81c73f7a3d0cd3d0
+SHA256: 71b8f1c37f1ef131dd19b24de85b4fe7dbf0bd7e78e139221bc3228e563d40a3
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.1.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.1.2-roothide.deb
+Size: 40316
+MD5sum: afec52377e249920d1817e1168f3686c
+SHA1: 9cf298330819ef1029026551a6b69eab1513a3d0
+SHA256: 6ecf04f05ee46325eed3e9a11398cfac7ff2aba4c6ee298646901c96f831aa6d
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.1.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.1.3-roothide.deb
+Size: 40340
+MD5sum: e1e0506b5ea8af2ce182d25ca671df8a
+SHA1: 5a4836b678b194f34f1c58eb0396a6e01d8094b6
+SHA256: 6ea7e3ee73b9751463053581f27f26f7c06a7ef82b12505d94ef2c3cf4090dca
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.1.3-rootless.deb
+Size: 40552
+MD5sum: e5df0a1250b8cc8dbd8d1c62376e8c7d
+SHA1: b364bd8108604872904c0823ec5ad480cb493619
+SHA256: 184e46046053d33d8013df195218ddc57f23a9de9665df4b378d747c7c6daff2
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.1.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.1.5-rootless.deb
+Size: 21616
+MD5sum: 4a9495088f22d079a6b74fb9103f028e
+SHA1: 0f4691ef94dfaa85022d499ab6c8446ee84a9acc
+SHA256: d00bf0317585c0f06df90a0ad07d954fe069e1751d5e3ab56e007e841a27f4a8
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.1.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: pool/com.crctdd.ios27animation-0.1.5-roothide.deb
+Size: 21440
+MD5sum: 23313127934101599b2b844cb8a36caf
+SHA1: 014baab03345b399278ab0002a2b375e8bfdf8da
+SHA256: 8bb8b232c1895976e29c9cdacf08a2448763b11fcb5a5775f79a7caa99a356a3
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.memtrim
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.0.3-rootless.deb
+Size: 69404
+MD5sum: a3434f345f6e61ec137f7b4f28a68a1b
+SHA1: c4a27f61211da6f09597b4fec94e05c0ad6638de
+SHA256: d662888ec2903588ee7f4cbb3f4581e5ebaae3a87ce2931aedf46bb551c1136c
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/memtrim.png
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 464
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.0.3-roothide.deb
+Size: 54516
+MD5sum: 98c93b8f7480366ea2e9b4bfc334fdae
+SHA1: 6edf75e16c44e781456047b0435b5dfc2f862019
+SHA256: d5f16776c58e49cbdca0f3c4077b262be39e0ad5f6b4cb0854ac3f44f2438106
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/memtrim.png
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.0.8
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1204
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.0.8-rootless.deb
+Size: 89036
+MD5sum: 369e886617276ecc3baa61dde2bfae3f
+SHA1: 1248101d55417532b9dd4db108a5f1f776e17c53
+SHA256: 4cd2b8ac9a38d7145fb10bfdac79aa214fa0473f0221aaa5fec64f1e5bbfeb79
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.0.8
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1184
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.0.8-roothide.deb
+Size: 86796
+MD5sum: db53452c1f67f80d02990cf66ab14317
+SHA1: 2894e71cd9fb3c7065bc4aae5df3200b81aae296
+SHA256: 5111119c8d7c6cd6ff8b059d263568284ada13d8242091b8725c0bbdcd0d648f
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.1.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1204
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.1.2-rootless.deb
+Size: 90692
+MD5sum: 4f01ffe237c0c5dc884a58089001ee3a
+SHA1: b4eb17a697ed999a5b1f5be74149dd1c514d665d
+SHA256: 081cf03b36797cb51fca3485d96927e209a9c70855b10fac2cb66ea21c97f333
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.1.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1188
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.1.2-roothide.deb
+Size: 88532
+MD5sum: 31f488e501599fc18acf90973eb073ba
+SHA1: 6bd17dd53a15c08ba4a989c8b4d1c2f656fd8834
+SHA256: a875771cb85a44d1fbfbed501493e356d647de8d08ffc190c2570fa4d3fb2f51
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.1.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1208
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.1.3-roothide.deb
+Size: 91440
+MD5sum: 9519e143696f1442d9e906a048cdd23c
+SHA1: d681731842e78d9ca99cdb9fa361f6986ff4287a
+SHA256: 3ee70b464e1891ba9fddce10ff93bca987084e72959fbdc57f78c662cca1b1f2
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1224
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.memtrim-0.1.3-rootless.deb
+Size: 93596
+MD5sum: 4f1ee54f70711ffed8f1ff52c3ac45e8
+SHA1: 58cae3143709530c0145dcb21f869fa3a041dca9
+SHA256: 73ac1ac3d4f7cdf9bc839b922cbe21a88f3994531c66eb196dd8d9ea47a23f83
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.mobileslideshowhook
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.mobileslideshowhook-0.0.5-rootless.deb
+Size: 32084
+MD5sum: 41b4b85f13b65feb687b6d42330c609c
+SHA1: 0d50bb25ae153d9fb5f304006eac6e684bc017d6
+SHA256: adda645d10c71b1b4fe8947a99ee9f3717e888c76e075ed14cf8f7206a2d28bc
+Section: Tweaks
+Description: 系统相册增加视频进度条 (支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/xc.jpg
+Name: 系统相册视频进度条
+
+Package: com.crctdd.mobileslideshowhook
+Version: 0.0.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.mobileslideshowhook-0.0.5-roothide.deb
+Size: 31984
+MD5sum: 9f395501d03a6cb6e1ad3548c24463b9
+SHA1: a09760ddd3e645ce2ef0b3db3e7fde5d95c0ccf3
+SHA256: fb13fd11b6ecb23263969a382afc53807166ffa8491a9003626b5537af3b4ebc
+Section: Tweaks
+Description: 系统相册增加视频进度条 (支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/xc.jpg
+Name: 系统相册视频进度条
+
+Package: com.crctdd.nctapclear
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.nctapclear-0.0.1-roothide.deb
+Size: 7744
+MD5sum: b3445490d1c1d420e9a449b1ad21b95c
+SHA1: a4a115807d2791e45fc5f237dd6297402d51c24c
+SHA256: 5c72ad2c46c9fd5904b23bbd4404dd5010e98de5fb1fae7b2429e9541f04c534
+Section: Tweaks
+Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: NCTapClear
+
+Package: com.crctdd.nctapclear
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.nctapclear-0.0.1-rootless.deb
+Size: 7796
+MD5sum: 8f91606b2dc596b8628a4aa108454006
+SHA1: 7b970a501f87342c6c1bbe2d72a7c73d295c53d6
+SHA256: 92cb3da93c79716cd416af2d15c1eca4d34b339beb5c74904150f27f5d44883c
+Section: Tweaks
+Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: NCTapClear
+
+Package: com.crctdd.pyvideo
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 5848
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Filename: pool/com.crctdd.pyvideo-0.0.3-rootless.deb
+Size: 1556780
+MD5sum: 8a072f0b7d3be383ea757374013d312c
+SHA1: 37d996f85b45e0186844bf27130b1ca7b027ff1a
+SHA256: b7b7b1e8acaa45dd26ae17de44fc1c8caa1d5d94cdeea45863cc7f82de97e27b
+Section: Tweaks
+Description: 获取当前页面的视频并下载，仅Safari浏览器可用；无设置项。（支持iOS 15-17）\
+ \
+ 长按Safari右下角菜单键 或者\
+ ↓使用以下URL Scheme触发↓\
+ \
+ pyvideo://video-downloader
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/pyvideo.jpg
+Name: Safari PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 2968
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Filename: pool/com.crctdd.pyvideo-0.0.3-roothide.deb
+Size: 995680
+MD5sum: 1a366fda9e369d3e798974ebae6490f7
+SHA1: bcb88fb7d696275dc75759172d37242b5159aa3e
+SHA256: 6bdb5fb72bfd9e27ba6903d47bdf9f1e063d43221f4aaeb3541cf2fb85ecc0e3
+Section: Tweaks
+Description: 获取当前页面的视频并下载，仅Safari浏览器可用；无设置项。（支持iOS 15-17）\
+ \
+ 长按Safari右下角菜单键 或者\
+ ↓使用以下URL Scheme触发↓\
+ \
+ pyvideo://video-downloader
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/pyvideo.jpg
+Name: Safari PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.6
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 6528
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: pool/com.crctdd.pyvideo-0.0.6-roothide.deb
+Size: 1668460
+MD5sum: a54f731fdf57480f2970555f49303b35
+SHA1: 1b900c263e07c5627aeebbe578b0ac0f6ef63d5b
+SHA256: 8b93f722a9472b044f97154407da75e92da46b0e6bd93c414432ca3bf3881117
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.6
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 6532
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: pool/com.crctdd.pyvideo-0.0.6-rootless.deb
+Size: 1667368
+MD5sum: 23ff371ce28b7536a543cf79a7012170
+SHA1: 06c846e1dcff5953b28c10f11a08c4d857dc8734
+SHA256: 360ef6d70c44ae79692fa2a456f51d275c962758b90f58c2bd706419ef73fdc0
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.sharingx
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 92
+Depends: mobilesubstrate, firmware (>= 17.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.sharingx-0.0.3-roothide.deb
+Size: 9112
+MD5sum: 03d4da4c10e156dd8daa93dc77ac9f4a
+SHA1: a1be2b22df3afbad1d29b99b301c00c538328d97
+SHA256: 7817a0a3b6fd0987e96eff48e5e6fdde8a3e555c056e4ce0c217327752b33cf3
+Section: Tweaks
+Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/sharingx.jpg
+Name: SharingX
+
+Package: com.crctdd.sharingx
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 17.0), firmware (<< 18.0)
+Filename: pool/com.crctdd.sharingx-0.0.3-rootless.deb
+Size: 11992
+MD5sum: 961cdddce71bca50587fc73b51057bf0
+SHA1: acabfb0a4ab5b60003a734b412d8c16b33c06e22
+SHA256: 737732469f5f78ce872b36175be8f85caddeadfe7f24e3821af0db573e3825c6
+Section: Tweaks
+Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/sharingx.jpg
+Name: SharingX
+
+Package: com.crctdd.shorbar
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 560
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/com.crctdd.shorbar-1.0.2-rootless.deb
+Size: 88544
+MD5sum: 64962d3bc1cd4f978bee3bfc7d109fdb
+SHA1: c47dd0ec6192224fe8981e04a748c7195acf93e3
+SHA256: 0986736808df21d1b4619be11945c6dbcb4f953148d9c4e875d7892e5270f596
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/shorbar.png
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 560
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/com.crctdd.shorbar-1.0.2-roothide.deb
+Size: 88264
+MD5sum: 84822d92de4b344ae0fe3c676acb96e2
+SHA1: d8c1dadbd79d99e9a0c7b6e3c6a3e99da06345a7
+SHA256: bbbe440a5a00822b7138f21b102878da98a0dfc6283d8e2a635f6554291a58bc
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/shorbar.png
+Name: ShortBar
+
+Package: com.crctdd.stayalivelite
+Version: 0.4.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 2640
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
+Filename: pool/com.crctdd.stayalivelite-0.4.3-rootless.deb
+Size: 306948
+MD5sum: ec464a401bd699a09fe125d0c556eed5
+SHA1: 0096ff141cf60b9c620bd08e6b5f6ac8cd1d301c
+SHA256: 266d8b8b60001c943daadbcf490299ffef166902fe6644088ce4282c9d69317f
+Section: Tweaks
+Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/StayAliveLite.png
+Name: StayAlive Lite
+
+Package: com.crctdd.stayalivelite
+Version: 0.4.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1328
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
+Filename: pool/com.crctdd.stayalivelite-0.4.3-roothide.deb
+Size: 203272
+MD5sum: a3f55929c8cbed7921c1c3977205f984
+SHA1: cf1b5fc4093ff25f0e118c29734a76e017515ea1
+SHA256: 9bc5a43f0e0170c2effcaf42236c628e363ea41c0b956070e8ca7dd68ea408a4
+Section: Tweaks
+Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/StayAliveLite.png
+Name: StayAlive Lite
+
+Package: com.crctdd.surgeactive
+Version: 0.0.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 108
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: pool/com.crctdd.surgeactive-0.0.5-roothide.deb
+Size: 11632
+MD5sum: 72ec5e3291bcba9ca73f44aa628a5f45
+SHA1: 7febe1e25d99df8c212777e39176e6c3b739fd34
+SHA256: 90a4c6761264a2cae181e77fea59e72edfae7dc003b1d1f979f984013cf1bb74
+Section: Tweaks
+Description: 锁屏时保持 Surge-iOS-NE 的活跃性。(支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/surgeactive.jpg
+Name: SurgeActive
+
+Package: com.crctdd.surgeactive
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 236
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: pool/com.crctdd.surgeactive-0.0.5-rootless.deb
+Size: 16128
+MD5sum: f47291b7b8026579dc398e9ca988b88c
+SHA1: b07695bac97356e5f49141bebfb60310c1aaf728
+SHA256: 6d65056663050dfe9e96a68b06a1287f9029656c2116b89c34203155ae79ab7a
+Section: Tweaks
+Description: 锁屏时保持 Surge-iOS-NE 的活跃性。(支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/surgeactive.jpg
+Name: SurgeActive
+
+Package: com.crctdd.surgectl
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: RrrankkK
+Installed-Size: 720
+Depends: firmware (>= 14.0), com.opa334.ccsupport
+Filename: pool/com.crctdd.surgectl_0.0.1_iphoneos-arm64e.deb
+Size: 20744
+MD5sum: 33cb4129b9ed2504000ce10eb237bbe5
+SHA1: bd15ee4ea7344d4dacb78cb2e2c140e32d6108b1
+SHA256: 33590030a353510a54bba4eb406ea52cac55a73a327d56fe821435d8290f7172
+Section: Tweaks
+Priority: optional
+Description: 终端切换Surge流量模式并附带控制中心组件。终端使用: surgectl [direct|rule|proxy|status]。控制中心: 在设置中添加对应按钮。
+Author: RrrankkK
+Icon: https://huayuarc.github.io/icon/surgectl.png
+Name: SurgeCTL
+
+Package: com.crctdd.surgectl
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: RrrankkK
+Installed-Size: 720
+Depends: firmware (>= 14.0), com.opa334.ccsupport
+Filename: pool/com.crctdd.surgectl_0.0.1_iphoneos-arm64.deb
+Size: 22156
+MD5sum: b2ec3f5450ff0d5741dbecdb996e160c
+SHA1: 551e1d10bf9b54de171a59ee82285deaf52117db
+SHA256: 5d07ce002733b03eeb0114a9ac922c0c645d7e5e25eb861bce64d7a14c4640e0
+Section: Tweaks
+Priority: optional
+Description: 终端切换Surge流量模式并附带控制中心组件。终端使用: surgectl [direct|rule|proxy|status]。控制中心: 在设置中添加对应按钮。
+Author: RrrankkK
+Icon: https://huayuarc.github.io/icon/surgectl.png
+Name: SurgeCTL
+
+Package: com.crctdd.tailscale-zh
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.crctdd.tailscale-zh-0.0.1-roothide.deb
+Size: 34520
+MD5sum: 9e134202f45bd92969805979f3099bc9
+SHA1: c032825811f57fac2d2e385759c3b640a36ee831
+SHA256: f86e63cc2b331d8427d50eebd8c8f5d68386f9df00e77639a54929fc103bca45
+Section: Tweaks
+Description: Tailscale简体中文补丁
+Author: crctdd
+Name: Tailscale-zh
+
+Package: com.crctdd.tailscale-zh
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.crctdd.tailscale-zh-0.0.1-rootless.deb
+Size: 34504
+MD5sum: b6de5762f59c687701738955c01f359f
+SHA1: d9236b8362a18f804018cbde4ef0b906ba3d5a92
+SHA256: 27be7dbe9b6b7170b16bd5b99e034ec049ef4a6f32924c3cfe07fef95b18565c
+Section: Tweaks
+Description: Tailscale简体中文补丁
+Author: crctdd
+Name: Tailscale-zh
+
+Package: com.crctdd.taplink
+Version: 0.0.6
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 960
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/com.crctdd.taplink-0.0.6-roothide.deb
+Size: 147084
+MD5sum: e0e7f97e0d92793937a1ab1dcc044a6b
+SHA1: 0d5e3052c2e54046230a2bb1dcb97e91506e7cca
+SHA256: d66814370ebed0dbe10369a67f307a6ff082b845c98856d0a14a3b67bb911ce2
+Section: Tweaks
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/taplink.png
+Name: TapLink
+
+Package: com.crctdd.taplink
+Version: 0.0.6
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 960
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/com.crctdd.taplink-0.0.6-rootless.deb
+Size: 146540
+MD5sum: 049c3d9a1d45f48e0fafb12d5f514534
+SHA1: 0ae84530be64626ee5172ed1ab0735f6f7f029fb
+SHA256: 463a85e55b202828e092c6d355fb92f941dda2f35ae0cfd7392cd3d4ef421f67
+Section: Tweaks
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Author: crctdd
+Icon: https://huayuarc.github.io/icon/taplink.png
+Name: TapLink
+
+Package: com.creaturecoding.libcspreferences
+Version: 1.5.8
+Architecture: iphoneos-arm64
+Maintainer: CreatureSurvive <support@creaturecoding.com>
+Pre-Depends: firmware (>= 8.0), com.ex.libsubstitute | mobilesubstrate
+Filename: pool/com.creaturecoding.libcspreferences_1.5.8_iphoneos-arm64.deb
+Size: 334700
+MD5sum: 3f75dd6260f7bb7d997ccf731a2a1c8b
+SHA1: 4f0505e614dc1d3c648db31669de0a1d637e811c
+SHA256: d1377e473bc689829b65ef4ac9ea39b1a5539b6a65a37547af807d96bac9001d
+Section: Tweaks
+Description: 有些插件需要这个依赖
+Author: CreatureSurvive <support@creaturecoding.com>
+Icon: https://sini921.github.io/repo/sileodepiction/icon/yilai.png
+Name: libCSPreferences
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/libcspreferences/js.json
+
+Package: com.curtin.pkc.rootless
+Version: 0.9-8
+Architecture: iphoneos-arm64e
+Maintainer: curtinlv@126.com
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0)
+Filename: pool/com.curtin.pkc.rootless_0.9-8_iphoneos-arm64e.deb
+Size: 1887008
+MD5sum: 96ab8bf96058e41aa7647099132b0325
+SHA1: dbedddc6531eac64d67cc5edc7879a0af55cba2a
+SHA256: ffa5f4f97dac88e0223dadbe751b44292c6cc9dffb34b04b82f7388106cef4ec
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/curtinlv
+Description: AI对话、AI聊天分析、AI朋友圈分析、AI图像生成、AI视频生成、群管理Pro、标签Pro、显示群友真名字、群管标识、艾特提醒、动态群昵称、自定义API(图、文本、视频)、消息统计、加密对话、Bark消息推送、定时问候、JD自动签到、好友分析、会话分析、每天60s新闻快报、防撤回、退群监控、步数定时修改、朋友圈特别关注、自动更新微信状态、长头像、消息二次确认、拍一拍二次确认、艾特列表置顶群管理、按群员查找列表置顶群管理、群性别统计、关键词自动回复、转账自动收款、收款自动回复、批量退群、批量修改群昵称、自动通过好友请求、自动互删好友、id加好友、匿名艾特等 【提示: 本项目旨在学习 iOS 逆向的一点实践，不可使用于商业和个人其他意图。若使用不当，均由个人承担。如有侵权，请联系本人删除。】
+Author: Curtin
+Icon: https://raw.githubusercontent.com/curtinlv/PKCUpdateLog/main/img/pkc_4_135x135.png
+Name: PKC
+
+Package: com.curtin.pkc.rootless
+Version: 0.9-8
+Architecture: iphoneos-arm64
+Maintainer: curtinlv@126.com
+Depends: firmware (>= 5.0)
+Filename: pool/com.curtin.pkc.rootless-0.9-8-rootless.deb
+Size: 1378976
+MD5sum: 831c9f672150c9e47d7e94c817aafe73
+SHA1: 4134b2c09a4cd813115b8acab349b0c4f4854848
+SHA256: bee0676350eab4ded371435b52d9c7ec65c72b46e37c33b391a9c98d85b76e3b
+Section: Tweaks
+Priority: optional
+Homepage: https://github.com/curtinlv
+Description: AI对话、AI聊天分析、AI朋友圈分析、AI图像生成、AI视频生成、群管理Pro、标签Pro、显示群友真名字、群管标识、艾特提醒、动态群昵称、自定义API(图、文本、视频)、消息统计、加密对话、Bark消息推送、定时问候、JD自动签到、好友分析、会话分析、每天60s新闻快报、防撤回、退群监控、步数定时修改、朋友圈特别关注、自动更新微信状态、长头像、消息二次确认、拍一拍二次确认、艾特列表置顶群管理、按群员查找列表置顶群管理、群性别统计、关键词自动回复、转账自动收款、收款自动回复、批量退群、批量修改群昵称、自动通过好友请求、自动互删好友、id加好友、匿名艾特等 【提示: 本项目旨在学习 iOS 逆向的一点实践，不可使用于商业和个人其他意图。若使用不当，均由个人承担。如有侵权，请联系本人删除。】
+Author: Curtin
+Icon: https://raw.githubusercontent.com/curtinlv/PKCUpdateLog/main/img/pkc_4_135x135.png
+Name: PKC
+
+Package: com.custom.mobilebusiness.donk
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: donk
+Installed-Size: 716
+Filename: pool/com.custom.mobilebusiness.donk-1.0-rootless.deb
+Size: 214456
+MD5sum: 99b785149815757367ef3a5201bf394e
+SHA1: 189ceba3b7e62a1e0b3a64a6d6cee0ec87ba7d37
+SHA256: c38287407ecf937519422943f2511a436de7698eaee7880f70e60c6560aca017
+Section: Tweaks
+Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
+ - 话费流量：点卡直达余量与账单详�
+ - 常用入口：搜索、服务大厅、充话费一键直达
+ - 在线客服：通通助手秒开，图标指纹自学认人
+ - 开屏广告：冷启动与切回前台一并屏蔽
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 联通优化
+
+Package: com.custom.mobilebusiness.donk
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: donk
+Filename: pool/com.custom.mobilebusiness.donk-1.0-roothide.deb
+Size: 214640
+MD5sum: a426b583350ed77aad7ae2dcdea7fc6c
+SHA1: ff7472cfee940dc172df7ae80f0f5348a94f5c56
+SHA256: 73bb5713f5220706ca58c445619ebf7b5d1c5ac60acdbceca7625ee211200363
+Section: Tweaks
+Description: 联通首页整页重构，粉红新版面只留话费、流量、语音和常用入口，清爽直达。
+ - 话费流量：点卡直达余量与账单详�
+ - 常用入口：搜索、服务大厅、充话费一键直达
+ - 在线客服：通通助手秒开，图标指纹自学认人
+ - 开屏广告：冷启动与切回前台一并屏蔽
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: donk
+Name: 联通优化
+
+Package: com.cydiageek.hapticsleep
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: moss <moss@local>
+Installed-Size: 515
+Depends: mobilesubstrate, firmware (>= 10.0), preferenceloader
+Filename: pool/com.cydiageek.hapticsleep-1.0.2-rootless.deb
+Size: 54744
+MD5sum: 999579d1108b49c495f1472a7b9c15d9
+SHA1: 5c40ab4fe0b5fbebcdac5885d248ee451fbfda3c
+SHA256: 821004e7fb19c008864d24ec5833ca8f47eb9a5f925c243a43f272ee1d95ec28
+Section: Tweaks
+Priority: optional
+Description: HapticSleep是一个整洁的调整，在锁屏/解锁设备时为您提供流畅的触覺反馈！Haptics When Locking the Device!
+Tag: purpose::extension
+Author: CydiaGeek
+Dev: lucaluca86
+Icon: https://huayuarc.github.io/icon/HapticSleep@2x.png
+Name: HapticSleep
+Sponsor: CydiaGeek
+
+Package: com.cydiageek.hapticsleep
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: moss <moss@local>
+Installed-Size: 515
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 10.0), preferenceloader
+Filename: pool/com.cydiageek.hapticsleep-1.0.2-roothide.deb
+Size: 54068
+MD5sum: 7abc20dd75ee9e9a8e25cae162a1c67e
+SHA1: 1889f96d5bc0d28e2c3fec36037cbe6483916658
+SHA256: 44dec337ed79bbe6346ea85a00b9015f865eb6e37f512a09dfd90be84fe0db55
+Section: Tweaks
+Priority: optional
+Description: HapticSleep是一个整洁的调整，在锁屏/解锁设备时为您提供流畅的触覺反馈！Haptics When Locking the Device!
+Tag: purpose::extension
+Author: CydiaGeek
+Dev: lucaluca86
+Icon: https://huayuarc.github.io/icon/HapticSleep@2x.png
+Name: HapticSleep
+Sponsor: CydiaGeek
+
+Package: com.cydiageek.morelinesnotifications
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 178
+Depends: mobilesubstrate, firmware (>= 8.0)
+Filename: pool/com.cydiageek.morelinesnotifications_1.0.5_iphoneos-arm64.deb
+Size: 4944
+MD5sum: 02e0fe414ecd462f0069c3f027a65c81
+SHA1: c5471a2d39b4c560b1359e4336846fafee5c7913
+SHA256: 772c5f465541bdf3d26f112234dc97bad37b11f28e938daf03776f5addfcb5be
+Section: Tweaks
+Priority: optional
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
+Description: Increase the Lines for the Notifications!为通知增加更多的行，显示更多的通知！
+Tag: purpose::extension
+Author: CydiaGeek <lucaluca86@aol.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
+Dev: lucaluca86
+Icon: https://huayuarc.github.io/icon/huayuarc.jpg
+Name: MoreLinesNotifications
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.cydiageek.morelinesnotifications
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 179
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 8.0)
+Filename: pool/com.cydiageek.morelinesnotifications_1.0.5_iphoneos-arm64e.deb
+Size: 4660
+MD5sum: fe8caade2db1c73653f92191f2474098
+SHA1: 742ea8412b40bc43742f49932f29a223858ff930
+SHA256: 44777d90061c435fd1c98d25214c636e6bec97e5a4a149c839e234b981ed7acd
+Section: Tweaks
+Priority: optional
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
+Description: Increase the Lines for the Notifications!为通知增加更多的行，显示更多的通知！
+Tag: purpose::extension
+Author: CydiaGeek <lucaluca86@aol.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=morelinesnotificationDp
+Dev: lucaluca86
+Icon: https://huayuarc.github.io/icon/huayuarc.jpg
+Name: MoreLinesNotifications
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.dada.hidedoubaopip
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: dada
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: pool/com.dada.hidedoubaopip_1.0.0-1+debug_iphoneos-arm64.deb
+Size: 8408
+MD5sum: 6bd62eabe70997c6c0f30440e570a18a
+SHA1: a60721af46a8dd044913185a73c01ae3d184b433
+SHA256: ae6890974205bae5e630f0d89c760ee64e93cd0ef3ff467c6289781e2939c8e7
+Section: Tweaks
+Description: Hide Doubao PiP edge stash indicator and residual floating window on iOS 16+ 在iOS 16+上隐藏Doubao PiP边缘藏匿指示器和剩余浮动窗口
+Author: dada
+Icon: https://huayuarc.github.io/icon/doubao.jpg
+Name: HideDoubaoPiP
+
+Package: com.dafei.terminal
+Version: 2.0.0
+Architecture: iphoneos-arm64e
+Maintainer: DaFei
+Installed-Size: 596
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
+Filename: pool/com.dafei.terminal-2.0.0-roothide.deb
+Size: 181428
+MD5sum: 05abee030818d2d10de99184adcff1a7
+SHA1: 9b85837580647302466dc51ae11c512e74414770
+SHA256: 33bd9888508799abfa04c7e526a78949405d9edbcb5afbfba83d27e8e8e1ae78
+Section: Terminal Support
+Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。更新了一些功能
+ A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
+ copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
+Author: DaFei
+Icon: https://huayuarc.github.io/icon/mterminal.jpg
+Name: DFTerminal
+
+Package: com.dafei.terminal
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: DaFei
+Installed-Size: 596
+Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
+Filename: pool/com.dafei.terminal-2.0.0-rootless.deb
+Size: 181492
+MD5sum: 4aed4d40af146f768410c5f24759c92e
+SHA1: cc1aa85756e139748e350d0f4810937b89f6d1c4
+SHA256: 5f50fdf7fb9dfffa4cad6963baa644cce9ae2e60dc378d57f1b7910937c586eb
+Section: Terminal Support
+Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。更新了一些功能
+ A modern iOS terminal emulator with tabs, themes, CJK/emoji rendering,
+ copy/paste, pinch-to-zoom, scrollback, and local AI context helpers.
+Author: DaFei
+Icon: https://huayuarc.github.io/icon/mterminal.jpg
+Name: DFTerminal
+
+Package: com.dafeiyu.homebackring
+Version: 3.19
+Architecture: iphoneos-arm64e
+Maintainer: 大飞鱼
+Installed-Size: 408
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.dafeiyu.homebackring-3.19-roothide.deb
+Size: 21436
+MD5sum: 7b988b8840299f9f736f1b2aae9b5f2e
+SHA1: 8a58544e69e669ebcaec1a85aa5c0705f5b4b013
+SHA256: 561637658041e52e3cc18bb8f8d83b559520cb54f2ed14fbfcfd9c16108d4cb5
+Section: Tweaks
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
+Author: 大飞鱼
+Name: HomeBackRing
+
+Package: com.dafeiyu.homebackring
+Version: 3.19
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 408
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.dafeiyu.homebackring-3.19-rootless.deb
+Size: 21464
+MD5sum: bc5c00a160ddfed9512ff4128a16da19
+SHA1: 65b16b695212e0c4e16f3c5c6279f8ad67f99b8e
+SHA256: 1bdf0c8a0cb592a9c7809216b4b267b4b8893786cbe65cfb87a7ca94c8adaa3c
+Section: Tweaks
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
+Author: 大飞鱼
+Name: HomeBackRing
+
+Package: com.dafeiyu.homebackring
+Version: 4.5
+Architecture: iphoneos-arm64e
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: pool/com.dafeiyu.homebackring-4.5-roothide.deb
+Size: 461948
+MD5sum: 450b4592882b86d1cee404552a26f5eb
+SHA1: 2fce03dd14f47fbf0ec473b6981babab80c3b128
+SHA256: e77131d0da2e5b4d45a629637b46d6a50e0fee32980a7d123bbc29a1d5061235
+Section: Tweaks
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Author: 大飞鱼
+Name: HomeBackRing Home 键
+
+Package: com.dafeiyu.homebackring
+Version: 4.5
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: pool/com.dafeiyu.homebackring-4.5-rootless.deb
+Size: 462180
+MD5sum: 7a22d09123b4532788dfa8d600d1d43d
+SHA1: d8e16c9a8503c238dbfa518a1c4e11e678c940a1
+SHA256: 1f1bc75f8698d7b65a79ef71f2e84a8a08c5f4046a782739c346286fc5a9d69e
+Section: Tweaks
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Author: 大飞鱼
+Name: HomeBackRing Home 键
+
+Package: com.dafeiyu.keybar
+Version: 2.0.24
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.dafeiyu.keybar-2.0.24-rootless.deb
+Size: 113360
+MD5sum: ef2ea2b62eb18ab1d5ec8c2b73e6a2e4
+SHA1: 173d65d50608c98d65c9902b9a6fe54518cf4ebc
+SHA256: 7c71abba1c7905ac079b00d4aed43e3552ab4c8fa3f78df19dbae1e5cbf53165
+Section: Tweaks
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Author: 大飞鱼
+Name: KeyBar 键盘栏
+
+Package: com.dafeiyu.keybar
+Version: 2.0.24
+Architecture: iphoneos-arm64e
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.dafeiyu.keybar-2.0.24-roothide.deb
+Size: 113588
+MD5sum: fce66192e18abda5bedc4f656cd6ea37
+SHA1: ca871a3a9db01fbfeead8928add5642b5d46dc65
+SHA256: 731cd7795470584ab922c4639df6e54276306f13c4b02355da40cfdbe2e77e07
+Section: Tweaks
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Author: 大飞鱼
+Name: KeyBar 键盘栏
+
+Package: com.dafeiyu.keybar
+Version: 2.0.29
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.dafeiyu.keybar-2.0.29-rootless.deb
+Size: 113828
+MD5sum: 11a88a641aa01e9a686f5fedf38a667f
+SHA1: 7c49c46d291dce3aa3a9a19c5f82b6346e6b1ca6
+SHA256: 674f34555d489c65f083b73c00845463163164366e0d3d9ea6a68c2c5fdd4058
+Section: Tweaks
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Author: 大飞鱼
+Name: KeyBar 键盘栏
+
+Package: com.dafeiyu.keybar
+Version: 2.0.29
+Architecture: iphoneos-arm64e
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/com.dafeiyu.keybar-2.0.29-roothide.deb
+Size: 113704
+MD5sum: 5d5b4eff296bafa45256961f3c8805fe
+SHA1: 62d1fde242c1f737fa310c12e121621c06ff39d4
+SHA256: 2eca0e2eed5a6d5c7da341b3b5a83c9e6113f0c27614befb1187ca0aec415659
+Section: Tweaks
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Author: 大飞鱼
+Name: KeyBar 键盘栏
+
+Package: com.dafeiyu.tapbackm
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 大飞鱼
+Installed-Size: 1500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: pool/com.dafeiyu.tapbackm-1.0-roothide.deb
+Size: 447708
+MD5sum: 4ab0ff93485c25cfc243b015323f63e8
+SHA1: d6aba9f4ee72f2ddb485e92867448a6bfb1a00a1
+SHA256: 492d27f87f73c87de7e0e91609fee3183a2ff7f09dcaab375af73b465b26ff76
+Section: Tweaks
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Author: 大飞鱼
+Name: Tapback-M
+
+Package: com.dafeiyu.tapbackm
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 大飞鱼
+Installed-Size: 1500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: pool/com.dafeiyu.tapbackm-1.0-rootless.deb
+Size: 447832
+MD5sum: a4be9cb71af60eb814f878cc3a9287e0
+SHA1: c8b0191c844b0d6a4a13e3d10496c32ebb883389
+SHA256: cce4d45bf46b18e8813775e65f2fb0e1108c97f4fd85ec78b496c6c2c578cc5c
+Section: Tweaks
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Author: 大飞鱼
+Name: Tapback-M
+
+Package: com.dangkhoa.hotspotpro
+Version: 0.7.0
+Architecture: iphoneos-arm64
+Maintainer: DangKhoa <dangkhoa116@gmail.com>
+Installed-Size: 1064
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: pool/com.dangkhoa.hotspotpro-0.7.0-rootless.deb
+Size: 106760
+MD5sum: 8c8f6dfceb4d2ee79b8372c654cca089
+SHA1: 7267fafdaae8ce2787468d9dcfab64cd4c245cbd
+SHA256: 73c55fa6613a2b334fe2e6dd6c2281bc293dd85b3d137510410cdb2f9f18ae55
+Section: Tweaks
+Description: See how much data your Personal Hotspot has shared, who is using it, and cap them. 查看个人热点已共享的数据用量、接入设备，并可为设备设置流量上限。
+Tag: purpose::extension, role::enduser
+Author: DangKhoa <dangkhoa116@gmail.com>
+Icon: https://huayuarc.github.io/icon/HotspotPro.jpg
+Name: HotspotPro
+
+Package: com.dangkhoa.hotspotpro
+Version: 0.7.0
+Architecture: iphoneos-arm64e
+Maintainer: DangKhoa <dangkhoa116@gmail.com>
+Installed-Size: 1064
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: pool/com.dangkhoa.hotspotpro-0.7.0-roothide.deb
+Size: 103548
+MD5sum: 28c8e8bbd4501031b1309c3d1b7fe789
+SHA1: ad22892dffc5895aa04494a6c0294f39e995b9be
+SHA256: 1d6976e83615470436f7f90957663cbe5ed79dc20b244fb2c9e932d8aa64a9eb
+Section: Tweaks
+Description: See how much data your Personal Hotspot has shared, who is using it, and cap them. 查看个人热点已共享的数据用量、接入设备，并可为设备设置流量上限。
+Tag: purpose::extension, role::enduser
+Author: DangKhoa <dangkhoa116@gmail.com>
+Icon: https://huayuarc.github.io/icon/HotspotPro.jpg
+Name: HotspotPro
+
+Package: com.dao.axon
+Version: 2.6
+Architecture: iphoneos-arm64
+Maintainer: 刀刀
+Installed-Size: 720
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
+Filename: pool/com.dao.axon-2.6-rootless.deb
+Size: 163420
+MD5sum: a0e38da9532bbbd1916cfbe639648ff8
+SHA1: 89077adbe853372d88daff50ce8f040a5c0fa4f1
+SHA256: b0fcc509262cf153a82606b50f053f3a3c73b19a905568f5a1e9f54d5cae8a1c
+Section: Tweaks
+Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
+Author: Nepeta & daodao
+Icon: https://huayuarc.github.io/icon/axon.png
+Name: Axon
+
+Package: com.dao.axon
+Version: 2.6
+Architecture: iphoneos-arm
+Maintainer: 刀刀
+Installed-Size: 720
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
+Filename: pool/com.dao.axon-2.6-rootful.deb
+Size: 163056
+MD5sum: 9df720f7e05fd0ca00a8847df8948489
+SHA1: 5a913a3382709fbb05a9c4f0c6920503f8865102
+SHA256: 046174c8e0210e9b11e574092f66b1c41cb759e7950f44ecb8de1f7375be7320
+Section: Tweaks
+Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
+Author: Nepeta & daodao
+Icon: https://huayuarc.github.io/icon/axon.png
+Name: Axon
+
+Package: com.dao.axon
+Version: 2.6
+Architecture: iphoneos-arm64e
+Maintainer: 刀刀
+Installed-Size: 720
+Depends: mobilesubstrate, firmware (>= 14.0)
+Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
+Filename: pool/com.dao.axon-2.6-roothide.deb
+Size: 163204
+MD5sum: 8ed84380f735ab32ade31f3e584dbbd1
+SHA1: 2e8d9a4ce443a3aff5b4f45c464662c7c0995224
+SHA256: a9d192dfc6804005cf0d0b819cd879ee3b53ce6a944283ca1441287959b16d29
+Section: Tweaks
+Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
+Author: Nepeta & daodao
+Icon: https://huayuarc.github.io/icon/axon.png
+Name: Axon
+
+Package: com.dao.cchide
+Version: 2.1
+Architecture: iphoneos-arm64e
+Maintainer: 妖刀
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 17.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration, com.hk.roothide.cc, com.hk.rootless.cc
+Filename: pool/com.dao.cchide-2.1-roothide.deb
+Size: 493180
+MD5sum: 3e8e7e966715d2614040cd47247fbb4a
+SHA1: 7d22fede3279bbf639416c014b222036ddb9aa3f
+SHA256: 7bd73f47e701c2dbdfb82c58c09b93c5d066bc625856eec0876f66751843d837
+Section: Tweaks
+Description: 📱控制中心模块集合：定位、注销、设置、VPN、自动亮度、截屏、锁屏、一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动 QX/推特/油管/Filza/Sileo/Tg 等、静音、实时 CPU 使用率、系统运行时间、Snapper2、微信/支付宝付款码等。适合iOS17(Bootstrap)
+Author: 妖刀
+Icon: https://huayuarc.github.io/icon/CCLess.jpg
+Name: CCLess++(bootstrap)
+
+Package: com.dao.ccless
+Version: 2.1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 妖刀
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration, com.hk.roothide.cc, com.hk.rootless.cc
+Filename: pool/com.dao.ccless-2.1.0.1-roothide.deb
+Size: 499128
+MD5sum: 75db2705236a5d23f7746ce952a81ca8
+SHA1: 11a9d011f1dcff669a659d5b4e83f74fdd37cb44
+SHA256: f56f380b78daf1edd926717488d2b5baf06efa5c121d15b9e2f3555ca75d4fca
+Section: Tweaks
+Description: 📱控制中心模块集合：定位、注销、设置、VPN、自动亮度、截屏、锁屏、一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动 QX/推特/油管/Filza/Sileo/Tg 等、静音、实时 CPU 使用率、系统运行时间、Snapper2、微信/支付宝付款码等。
+Author: 妖刀
+Icon: https://huayuarc.github.io/icon/CCLess.jpg
+Name: CCLess++(roothide)
+
+Package: com.dao.ccless
+Version: 2.1.0.1
+Architecture: iphoneos-arm64
+Maintainer: 妖刀
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration, com.hk.rootless.cc
+Filename: pool/com.dao.ccless-2.1.0.1-rootless.deb
+Size: 513092
+MD5sum: 7d36fb5b4a4c32d004bd690550a793e0
+SHA1: e926ae787d5e7fb3f71fc7a8acd27083a444516f
+SHA256: a28c03dfdbdeef07c5988e95933083036a76eb9e0d135d240003ff5ec276f331
+Section: Tweaks
+Description: 📱控制中心模块集合：定位、注销、设置、VPN、自动亮度、截屏、锁屏、一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动 QX/推特/油管/Filza/Sileo/Tg 等、静音、实时 CPU 使用率、系统运行时间、Snapper2、微信/支付宝付款码等。
+Author: 妖刀
+Icon: https://huayuarc.github.io/icon/CCLess.jpg
+Name: CCLess++(rootless)
+
+Package: com.dao.donut
+Version: 2.0.2
+Architecture: iphoneos-arm64e
+Maintainer: daodao
+Installed-Size: 380
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.noisyflake.cozybadges, com.yourepo.b4db1r3r3p0.ocd, com.b4db1r3.ocd, com.dao.ocd, com.dao.ocd5lite, com.dao.ocd5, com.sini921.donut
+Filename: pool/com.dao.donut_2.0.2_iphoneos-arm64e.deb
+Size: 44924
+MD5sum: 4f3ba98ef34aba90fcee19d83b3c96bd
+SHA1: d39fa68449b52e74909899859292f1ec178cb844
+SHA256: 23aaa3e5687b61cf7b256e07a4a46483535cf6e8a90c3b5fa4c17b8eb5ea1c58
+Section: Tweaks
+Description: 桌面图标通知角标变成空心小圆圈，自适应颜色。
+Author: daodao
+Icon: https://huayuarc.github.io/icon/Donut.png
+Name: Donut 图标通知角标
+
+Package: com.dao.donut
+Version: 2.0.2
+Architecture: iphoneos-arm64
+Maintainer: daodao
+Installed-Size: 412
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.noisyflake.cozybadges, com.yourepo.b4db1r3r3p0.ocd, com.b4db1r3.ocd, com.dao.ocd, com.dao.ocd5lite, com.dao.ocd5, com.sini921.donut
+Filename: pool/com.dao.donut_2.0.2_iphoneos-arm64.deb
+Size: 46104
+MD5sum: c4642e97c20bda75718fce77b2857d0a
+SHA1: 2678a37e1f56a1cfb7577bebc0c9e8e51065a2a7
+SHA256: 9ab2ac2c1aaae6bf00633bf779e8d69283b7c8d329f0042b9095dd5f7e21e395
+Section: Tweaks
+Description: 桌面图标通知角标变成空心小圆圈，自适应颜色。
+Author: daodao
+Icon: https://huayuarc.github.io/icon/Donut.png
+Name: Donut 图标通知角标
+
+Package: com.dao.keybar
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: daodao
+Installed-Size: 428
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.dao.keybar-1.1-roothide.deb
+Size: 48808
+MD5sum: 129415f4c616f5e5f4dc9d1d2bcad8a2
+SHA1: 16b8cde5fd6708d61d74edba1e39d26681e3ba12
+SHA256: 6fdbf5cf353c37fbf89821f555f7352e7fc01acbc193efcc421d3ef746991c87
+Section: Tweaks
+Description: 键盘增强插件，支持调整键盘底部间距及地球键、听写键的垂直位置，并在键盘下方添加全选、复制、剪切和粘贴快捷按钮，长按即可快速收起键盘，让输入操作更加便捷。
+Author: daodao
+Icon: https://huayuarc.github.io/icon/kb.jpg
+Name: KeyBar
+
+Package: com.dao.keybar
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: daodao
+Installed-Size: 432
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.dao.keybar-1.1-rootless.deb
+Size: 50700
+MD5sum: cfae1ea1cc7cba355149a4262f45c976
+SHA1: e80ba9beba847a96efe4964c90a366d198630ebc
+SHA256: bc5ad1b700eeb857aba190f24ded442fd34e32cbf2ef2077aef15a5b6f4b12fb
+Section: Tweaks
+Description: 键盘增强插件，支持调整键盘底部间距及地球键、听写键的垂直位置，并在键盘下方添加全选、复制、剪切和粘贴快捷按钮，长按即可快速收起键盘，让输入操作更加便捷。
+Author: daodao
+Icon: https://huayuarc.github.io/icon/kb.jpg
+Name: KeyBar
+
+Package: com.dao.liqlite
+Version: 0.2
+Architecture: iphoneos-arm64e
+Maintainer: daodao
+Installed-Size: 520
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0), firmware (<< 26.0)
+Filename: pool/com.dao.liqlite-0.2-roothide.deb
+Size: 74864
+MD5sum: 25ba2446a387a546218cea6d3b011681
+SHA1: e78fec097907241187c183e81097e9fe840ec128
+SHA256: 84f3410fee11afd822b726c9986f466ad12a355b99539511df8903fc2a3c74aa
+Section: Tweaks
+Description: 基于dylv/liquidass项目，程序坞和文件夹图标启用液态玻璃效果。
+Author: daodao
+Icon: https://huayuarc.github.io/icon/liqlite.png
+Name: LiqLite
+
+Package: com.dao.liqlite
+Version: 0.2
+Architecture: iphoneos-arm64
+Maintainer: daodao
+Installed-Size: 524
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0), firmware (<< 26.0)
+Filename: pool/com.dao.liqlite-0.2-rootless.deb
+Size: 76524
+MD5sum: 169fcb4d20b94ef5d26f15c49b8ccdab
+SHA1: 21fd3cdaf5ee09fd72f77dbebf398ac5fa1b1999
+SHA256: bbcb017888551bc356eaf8098a0e490d586ce22e6d25caa6fd2713c1b4899a42
+Section: Tweaks
+Description: 基于dylv/liquidass项目，程序坞和文件夹图标启用液态玻璃效果。
+Author: daodao
+Icon: https://huayuarc.github.io/icon/liqlite.png
+Name: LiqLite
+
+Package: com.dao.little16
+Version: 0.0.12
+Architecture: iphoneos-arm64
+Maintainer: daodao
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.michaelmelita1.little16
+Filename: pool/com.dao.little16-0.0.12-rootless.deb
+Size: 12980
+MD5sum: b00f021b5a5ecccb10327084f45b11f8
+SHA1: 330989e5762df571ad7ac764caa2379a26934230
+SHA256: 0314f1212e0d9887ae0b95d88b56d2e6581942ef963fc50b91d485d1465fd4a4
+Section: Tweaks
+Description: 为直屏设备（iPhone7/8/SE2 等）带来 iPhone X 手势，并支持 iPad 风格状态栏、Dock 和锁屏快捷按钮（手电筒/相机），无需设置。
+Author: michaelmelita1 & daodao
+Icon: https://huayuarc.github.io/icon/little16.jpg
+Name: Little16
+
+Package: com.dao.little16
+Version: 0.0.12
+Architecture: iphoneos-arm64e
+Maintainer: daodao
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.michaelmelita1.little16
+Filename: pool/com.dao.little16-0.0.12-roothide.deb
+Size: 12912
+MD5sum: cebcece41a465629ef9720052b86e7ed
+SHA1: b54881650908903c3391ce34180e25c30fa53bea
+SHA256: 8042e88cf842824d3b571322bb1851c9b4d5cb15650a18ef68e9b93856cd3401
+Section: Tweaks
+Description: 为直屏设备（iPhone7/8/SE2 等）带来 iPhone X 手势，并支持 iPad 风格状态栏、Dock 和锁屏快捷按钮（手电筒/相机），无需设置。
+Author: michaelmelita1 & daodao
+Icon: https://huayuarc.github.io/icon/little16.jpg
+Name: Little16
+
+Package: com.dao.pogr
+Version: 0.5.5
+Architecture: iphoneos-arm
+Maintainer: Ruphane
+Installed-Size: 624
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.lns.pogr
+Filename: pool/com.dao.pogr-0.5.5-rootful.deb
+Size: 82532
+MD5sum: c58b0b26f8b578dab25a317ae2e8f2a6
+SHA1: 01daf8c7f1265e67d8f0a94ad21b6ab3fa3db2ee
+SHA256: cce8203eefcc9dbfc9ec324546d80efe021c12a932c355b4c7cf10b2cbf644d8
+Section: Tweaks
+Description: 将AirPodsPro2伪装成AirPodsPro，让其在旧iOS系统上更好地运行；支持 iOS16和USB-C版AirPodsPro2；支持AirPods4；自行实测！
+Author: Ruphane
+Icon: https://huayuarc.github.io/icon/PodsGrant.png
+Name: PodsGrant
+
+Package: com.dao.pogr
+Version: 0.5.5
+Architecture: iphoneos-arm64e
+Maintainer: Ruphane
+Installed-Size: 620
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.lns.pogr
+Filename: pool/com.dao.pogr-0.5.5-roothide.deb
+Size: 79784
+MD5sum: 119a75d3d3ab2e7ca0620767fdfcb9cf
+SHA1: 4b38629ac1348e267e992003bdeee1dd36dd1b13
+SHA256: 532b1c77e4d18be242bfa137d7a914d88319b1ef5aa144830b772038397d4f2e
+Section: Tweaks
+Description: 将AirPodsPro2伪装成AirPodsPro，让其在旧iOS系统上更好地运行；支持 iOS16和USB-C版AirPodsPro2；支持AirPods4；自行实测！
+Author: Ruphane
+Icon: https://huayuarc.github.io/icon/PodsGrant.png
+Name: PodsGrant
+
+Package: com.dao.pogr
+Version: 0.5.5
+Architecture: iphoneos-arm64
+Maintainer: Ruphane
+Installed-Size: 452
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.lns.pogr
+Filename: pool/com.dao.pogr-0.5.5-rootless.deb
+Size: 76140
+MD5sum: c07edd50ba338b3efe1ef44a4cc3231c
+SHA1: 3587d97342230a66d020315520865c8b87096896
+SHA256: bdceb083948bf610c86c91bca014e8c970bd5061db26e199442380897f657f3d
+Section: Tweaks
+Description: 将AirPodsPro2伪装成AirPodsPro，让其在旧iOS系统上更好地运行；支持 iOS16和USB-C版AirPodsPro2；支持AirPods4；自行实测！
+Author: Ruphane
+Icon: https://huayuarc.github.io/icon/PodsGrant.png
+Name: PodsGrant
+
+Package: com.dao.pulloverx
+Version: 2.2.9
+Architecture: iphoneos-arm64
+Maintainer: daodao
+Installed-Size: 812
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.c1d3r.pulloverpro, com.dao.pulloverpro
+Replaces: com.mlgm.pulloverx, com.mlgm.pulloverx.preferences, com.c1d3r.pulloverpro, com.dao.pulloverpro
+Filename: pool/com.dao.pulloverx-2.2.9-rootless.deb
+Size: 180260
+MD5sum: 54b838dd571b632e172f27fac09915ec
+SHA1: e3554ae1450551dc0ac5924eabcfea17308eaead
+SHA256: 20dab2fa5c8dd20dfde3ef4dc4928f60ac7477ba6073cb8226b27b82ad99629b
+Section: Tweaks
+Description: 悬浮多任务窗口工具，基于 mlgm 的 PullOver X 打造的客制化版本。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOverX 分屏
+
+Package: com.dao.pulloverx
+Version: 2.2.9
+Architecture: iphoneos-arm64e
+Maintainer: daodao
+Installed-Size: 796
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.c1d3r.pulloverpro, com.dao.pulloverpro
+Replaces: com.mlgm.pulloverx, com.mlgm.pulloverx.preferences, com.c1d3r.pulloverpro, com.dao.pulloverpro
+Filename: pool/com.dao.pulloverx-2.2.9-roothide.deb
+Size: 177368
+MD5sum: a74430318b46cf29ce412b829702c00d
+SHA1: e8290a2569b14cdd2ce04c14f02547b70313886d
+SHA256: 3c3fa1be0ef371f7a21e06abb7fb36870df8a265b282a40d24f002e48a133327
+Section: Tweaks
+Description: 悬浮多任务窗口工具，基于 mlgm 的 PullOver X 打造的客制化版本。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOverX 分屏
+
+Package: com.daodao.goodwifi
+Version: 1.6.2
+Architecture: iphoneos-arm64
+Maintainer: 妖刀
+Installed-Size: 424
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Conflicts: com.julioverne.goodwifi, com.qms.goodwifi, com.hk.goodwifi, com.daodao.goodwifi16
+Filename: pool/com.daodao.goodwifi-1.6.2-rootless.deb
+Size: 68492
+MD5sum: 09d80a93c85194b1a64e48d7f6b075de
+SHA1: 077394d38afe015a5066d1cf04a67bff3f4c8943
+SHA256: 3569dd966b62e8013d867152cbad0ea1133e8d54b958d028cf14f0a042af6814
+Section: Tweaks
+Description: 更好的 WiFi 配置，可自动适配不同 iOS 版本，查看 WiFi 信道、加密方式和密码、信号值，去除 RSSI 限制，显示 MAC 地址等；简体中文版。
+Author: julioverne & 妖刀
+Icon: https://huayuarc.github.io/icon/goodwifi.png
+Name: GoodWiFi
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/goodwifi/js.json
+
+Package: com.daodao.goodwifi
+Version: 1.6.2
+Architecture: iphoneos-arm64e
+Maintainer: 妖刀
+Installed-Size: 424
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Conflicts: com.julioverne.goodwifi, com.qms.goodwifi, com.hk.goodwifi, com.daodao.goodwifi16
+Filename: pool/com.daodao.goodwifi-1.6.2-roothide.deb
+Size: 66096
+MD5sum: d69d4d4ed12ea367beff36285495038f
+SHA1: d9c794bcfb34a4307da29d617a34500a59c2d65f
+SHA256: 3fa26f97f1af7b3272ec1125af540f1e2ee18cfba7b1ce7127a704bb2bd2f240
+Section: Tweaks
+Description: 更好的 WiFi 配置，可自动适配不同 iOS 版本，查看 WiFi 信道、加密方式和密码、信号值，去除 RSSI 限制，显示 MAC 地址等；简体中文版。
+Author: julioverne & 妖刀
+Icon: https://huayuarc.github.io/icon/goodwifi.png
+Name: GoodWiFi
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/goodwifi/js.json
+
+Package: com.dcsyhi.airaw
+Version: 1.6.7
+Architecture: iphoneos-arm64
+Maintainer: Dcsyhi
+Installed-Size: 13502
+Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), ws.hbang.common,com.opa334.ccsupport
+Filename: pool/com.dcsyhi.airaw-1.6.7-rootless.deb
+Size: 10357836
+MD5sum: f6469e7dd4af71a06d69ae6473c8bf42
+SHA1: b07b90f0e800a8db31fb717d56d38abaec3ba7ab
+SHA256: 78cdd164e7d2e1c0db73462dd0f2e44c8e79514b3d194d0ad1a948f5b415a8b9
+Section: Tweaks
+Description: 一款Carplay拓展插件，可以改壁纸，让不是全屏显示的软件变成全屏，配合carbrige插件使用，改图标个数比例，有汽车的人会用的到，原价4美元，小组件好像不行！大家可以下载体验一下这个功能菜单，有经济能力的购买正版，支持作者！
+Author: Dcsyhi
+Icon: https://huayuarc.github.io/icon/airaw.png
+Name: Airaw（CarPlay）
+Sponsor: Dcsyhi
+
+Package: com.dcsyhi.airaw
+Version: 1.6.7
+Architecture: iphoneos-arm64e
+Maintainer: Dcsyhi
+Installed-Size: 13502
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>=14.0), ws.hbang.common,com.opa334.ccsupport
+Filename: pool/com.dcsyhi.airaw-1.6.7-roothide.deb
+Size: 10348684
+MD5sum: 5f8806c61322f6b95c4d3593187d5f48
+SHA1: e1ac57697052089f3fb6a08b9837c4a568592153
+SHA256: ee2ed960988cde0651d87a26469bbf6119d75eba0627c31282237dd6289bdf27
+Section: Tweaks
+Description: 一款Carplay拓展插件，可以改壁纸，让不是全屏显示的软件变成全屏，配合carbrige插件使用，改图标个数比例，有汽车的人会用的到，原价4美元，小组件好像不行！大家可以下载体验一下这个功能菜单，有经济能力的购买正版，支持作者！
+Author: Dcsyhi
+Icon: https://huayuarc.github.io/icon/airaw.png
+Name: Airaw（CarPlay）
+Sponsor: Dcsyhi
+
+Package: com.deepseek.dualguard
+Version: 3.24.0
+Architecture: iphoneos-arm64e
+Maintainer: QQ 2836226951
+Installed-Size: 596
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: pool/com.deepseek.dualguard-3.24.0-roothide.deb
+Size: 141204
+MD5sum: 960ffafaa158a9f9be55402f787c63ae
+SHA1: f43443ff9f2a1521fdd8cfebc4e6d02b537188d9
+SHA256: 70acffd8f448be087f48ff3562eaeee74a9b7b00d5763a03db59bea4bdc2fb69
+Section: Tweaks
+Description: 隐私自定义助手 —— 广告拦截 / 跳转拦截 / 传感器屏蔽 / 权限伪�
+ 为每个 App 单独控制隐私权限，不改系统文件，可随时还原。
+ 功能包括：DNS 层广告拦截、广告自动跳过、摇一摇拦截、
+ 传感器（加速度计/陀螺仪/磁力计/姿态/指南针）屏蔽、
+ 跳转拦截（App Store / Safari / 其他 App / 网页）、
+ 权限伪装（相册/通讯录/日历/提醒/麦克风/相机/定位/蓝牙/健康/通知）。
+ 自带独立设置 App，支持按 App 单独配置。
+ 作者 QQ：2836226951   交流群：724179606
+ 本软件仅供学习交流使用。
+Author: QQ 2836226951
+Name: 隐私自定义助手
+
+Package: com.deepseek.dualguard
+Version: 3.24.0
+Architecture: iphoneos-arm64
+Maintainer: QQ 2836226951
+Installed-Size: 596
+Filename: pool/com.deepseek.dualguard-3.24.0-rootless.deb
+Size: 141144
+MD5sum: ef708e4fda87251df80d1c8565fb4feb
+SHA1: c53672bcd3ad90660dd3c002cfa8a40dffc34224
+SHA256: d46255f30e22c3f82ade1f75ce5b424d55b326459bd083b992319f5cb75e39af
+Section: Tweaks
+Description: 隐私自定义助手 —— 广告拦截 / 跳转拦截 / 传感器屏蔽 / 权限伪�
+ 为每个 App 单独控制隐私权限，不改系统文件，可随时还原。
+ 功能包括：DNS 层广告拦截、广告自动跳过、摇一摇拦截、
+ 传感器（加速度计/陀螺仪/磁力计/姿态/指南针）屏蔽、
+ 跳转拦截（App Store / Safari / 其他 App / 网页）、
+ 权限伪装（相册/通讯录/日历/提醒/麦克风/相机/定位/蓝牙/健康/通知）。
+ 自带独立设置 App，支持按 App 单独配置。
+ 作者 QQ：2836226951   交流群：724179606
+ 本软件仅供学习交流使用。
+Author: QQ 2836226951
+Name: 隐私自定义助手
+
+Package: com.dgr.fipad
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: dgr
+Installed-Size: 352
+Depends: firmware (>= 16.0), mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.dgr.fipad-1.3.0-rootless.deb
+Size: 11864
+MD5sum: af271e8e3474906a021bdbc741188fb5
+SHA1: 7df4bb31fef0c56a906e023be13969262427ff35
+SHA256: 8ba157e65a3f99c16fd2cbedbacf88a08ff39d266b96d3b08e9a68325107ec00
+Section: Tweaks
+Description: 仿ipad可调节后台！
+Author: dgr
+Icon: https://huayuarc.github.io/icon/fipad.png
+Name: Fipad 仿IPAD可调节后台
+
+Package: com.dgr.fipad
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Maintainer: dgr
+Installed-Size: 352
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 16.0), mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.dgr.fipad-1.3.0-roothide.deb
+Size: 11332
+MD5sum: 952dcc263661ed23a315229cd189a841
+SHA1: dc52a0a3aa0ad1a209dfd3d6e8853415357dbb4e
+SHA256: 24171515585784d3ea4509f1c97149ae2b9a8f1ad11b08ae31ca0052380b9986
+Section: Tweaks
+Description: 仿ipad可调节后台！
+Author: dgr
+Icon: https://huayuarc.github.io/icon/fipad.png
+Name: Fipad 仿IPAD可调节后台
+
+Package: com.doimty.fiona
+Version: 0.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: pool/com.doimty.fiona-0.3-rootless.deb
+Size: 5076
+MD5sum: e1480f97a88fc2a40db7c1e93dcb6763
+SHA1: c0426308232a9f5c4e2e07c919ad4aad382512fc
+SHA256: 2dfeafcc6cc0e9828d4a4ed6598b0f355f6cefa3446c4e661e620b5d89a9998b
+Section: Tweaks
+Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
+Author: doimty
+Icon: https://huayuarc.github.io/icon/fiona.png
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: pool/com.doimty.fiona-0.3-roothide.deb
+Size: 5020
+MD5sum: 2a4b32f222a1de655b7a69ddc78d4d8b
+SHA1: e51c0c61b4b8f38277389923cb21b0f9effce378
+SHA256: bbf2e0a737a761266f63cc89124977505c51374f505ef0e30d1c8778f26ec94f
+Section: Tweaks
+Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
+Author: doimty
+Icon: https://huayuarc.github.io/icon/fiona.png
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-4
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: pool/com.doimty.fiona-0.4-4-rootless.deb
+Size: 5268
+MD5sum: 0c5e8cb11145c5f3f52185cd435bc884
+SHA1: 6357e67e8b23a43c573fde67c72ae7f5e1930fb8
+SHA256: 4323ed900695c07cf0782269a082399929ce3481e7eb6f5306541eab24344cf2
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-4
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: pool/com.doimty.fiona-0.4-4-roothide.deb
+Size: 5208
+MD5sum: 507105c66287c10769dbe2f979e99e46
+SHA1: 0bf20259b945a3afb9f0a59f93980fdc443d49a0
+SHA256: 688283ca27ed13b4975f37f2f7f16bf72d7a17e28886370ba65432ccb85b63d3
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.insulation
+Version: 0.1.43.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 864
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-0.1.43.3-rootless.deb
+Size: 89248
+MD5sum: 97d33de0060481bd4d6b9130f4bfda64
+SHA1: 423d8f2b8c9e7980505ea274b73e2655e430f08f
+SHA256: 3110a49e44831d209c6e10244a5056d9ac375a7792d21f27d171a04ad83186bd
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 864
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-0.1.43.3-roothide.deb
+Size: 87200
+MD5sum: 9113a3a797246f96e8c5e823f273d5df
+SHA1: fef9b277efac8f23112278165b2f4f2d3d1f7c95
+SHA256: 5586731e1a4a7dc85a278897867243415449a41f8a000415e4001abb9d6be033
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.5
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-0.1.43.5-roothide.deb
+Size: 104048
+MD5sum: cc5063cedf0442b16eaf6ff084a2f47c
+SHA1: b81160ae5eab30b60fd7eecb78c740f35ac9e763
+SHA256: 9ea72bf4b86ae3e994b75f2a136c4731c7ff07045fa68b4e67c0bd4d5f553179
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.5
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 920
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-0.1.43.5-rootless.deb
+Size: 107024
+MD5sum: 399d7bfa3e8b92d2be9ff0f0078ea7ce
+SHA1: 70ef157a2079a33e31c9755042248778faa9ac06
+SHA256: e5f9657da1de2fc97dc1895eebf93594ab51a62bb5d6edac1ea58e5ef601b780
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-0.1.43.6-roothide.deb
+Size: 104896
+MD5sum: 28d2b77f522097818e10a8bffbad7c7a
+SHA1: 00468fcd4563721b634da47fd0ff36f5948cf914
+SHA256: 545761e3778d1df9178e68af5d9d31a69636cb3dad36ff884fea37e4202f4c2d
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.6
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 936
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-0.1.43.6-rootless.deb
+Size: 107304
+MD5sum: 4d03124ebb827b198ad464d3e4e3f916
+SHA1: c0a0178e82bac49b4862043cf65315f810ef246b
+SHA256: 4619dce75e99ddd1d7b3de9f632aa158cf5a0479023149bbb442842663d4f600
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-1.0.0-rootless.deb
+Size: 119520
+MD5sum: 037468e9b8389cf1053b01eaf854e31d
+SHA1: d0fe7f73c0ee03bb4328f3c2ecfb0ee17eea5bfc
+SHA256: 38d1c0a58561ae50d74eabcc91329ac478fea38f0210dfbd3429546fbc22a812
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: pool/com.doimty.insulation-1.0.0-roothide.deb
+Size: 116624
+MD5sum: 37f8b8d7e66a17f48e12f30aa71124c5
+SHA1: a4217ca513974bf6094b13506f1a4f8adf4ae279
+SHA256: be396e1a72cb6f37fb1bd3c0c7e7fb759da7950b31b468838ed7ffe67185ca0d
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.nrmanager
+Version: 2.0.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1152
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: pool/com.doimty.nrmanager-2.0.6-roothide.deb
+Size: 181324
+MD5sum: 00336016706d2179f98e2f21f8294b2a
+SHA1: 5b007bb47de98f96c355eb81b2f1f163dce96bfc
+SHA256: 40071a481c6e89037690637e8d36f2cc2860905a00b0a83ffad976803854c9d3
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.nrmanager
+Version: 2.0.6
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1136
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: pool/com.doimty.nrmanager-2.0.6-rootless.deb
+Size: 177048
+MD5sum: e1fb5d34e02f6527dc9f65e1d90cdaee
+SHA1: 866ca88f6bf4e584ea397c6d76214aeb05bf5a6b
+SHA256: dec3ab426563b0168be0dd48a3b387fb621b98d3297b690fa5074152af1331cf
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.nrmanager
+Version: 2.0.9
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: pool/com.doimty.nrmanager-2.0.9-roothide.deb
+Size: 236768
+MD5sum: 9c18b88638e8491d6950713b84ca0f5c
+SHA1: c49b88b0a9ef63b71339e7e7b7dd795ea9b424d4
+SHA256: b02f49f4420e7a8df401a2521bd4dd896b1ca7afa543e7b715c5f38cbc5b61bb
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.nrmanager
+Version: 2.0.9
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: pool/com.doimty.nrmanager-2.0.9-rootless.deb
+Size: 229212
+MD5sum: 3554b955b73af090cdaf825c4d00a932
+SHA1: 90cbe3356b8fb3b2cd849c3de00b553d7a455d97
+SHA256: 14e4cebaf485c6aa2f84b1fae13af0ee794fa141558e80f0cefe585ff53976ca
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.promotion
+Version: 1.0.13
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 108
+Depends: mobilesubstrate
+Filename: pool/com.doimty.promotion-1.0.13-roothide.deb
+Size: 17036
+MD5sum: 0431ca679678ff7ee76fa36668a59e96
+SHA1: 92b9488bcddcb929411e98484b5ffd259f4a371d
+SHA256: 2cc80a70e655b4c51cbefc5fa993013dfa56cceb088aad60bb68c0ecd47ca417
+Section: Tweaks
+Description: 在 iPhone 13 Pro+ 上强制使用全局 120Hz ProMotion。绕过80Hz系统上限，并在通过持久keepalive DisplayLink阻止调整注入的应用程序中保持120Hz。
+Tag: supports::roothide
+Author: doimty
+Icon: https://huayuarc.github.io/icon/120hz.jpg
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.13
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 108
+Depends: mobilesubstrate
+Filename: pool/com.doimty.promotion-1.0.13-rootless.deb
+Size: 17100
+MD5sum: 28c71c780423998c60661046e319d932
+SHA1: d0719bdfa15bac997fd4898a00bf4e6c9d83d589
+SHA256: 91fbf1cd642da31e8ce1a72b9851a5322dfdd303b7962c2b6f10145cade05051
+Section: Tweaks
+Description: 在 iPhone 13 Pro+ 上强制使用全局 120Hz ProMotion。绕过80Hz系统上限，并在通过持久keepalive DisplayLink阻止调整注入的应用程序中保持120Hz。
+Tag: supports::roothide
+Author: doimty
+Icon: https://huayuarc.github.io/icon/120hz.jpg
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.15-1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 112
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: pool/com.doimty.promotion-1.0.15-1-roothide.deb
+Size: 22712
+MD5sum: faa0912a4ffc524229521418b00a4736
+SHA1: f0e697e3f2213a97af12012cbd40767e0101993e
+SHA256: 403227e487b1aede77ef15481b3c9937f54a822dc424ada98564029c62f9a54e
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Tag: supports::roothide
+Author: doimty
+Icon: https://huayuarc.github.io/icon/120hz.jpg
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.15-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 240
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: pool/com.doimty.promotion-1.0.15-1-rootless.deb
+Size: 32436
+MD5sum: fedb7e29aac0c95a762031c9902e147b
+SHA1: d9455a8a76544e7d8916bc856d6a4c9865745032
+SHA256: 8bfc053a947855d3381c13e55f60e18c60c1fcd60a476054dd62cfebc2664505
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Author: doimty
+Icon: https://huayuarc.github.io/icon/120hz.jpg
+Name: ProMotion 120Hz
+
+Package: com.doimty.urlschemeguard
+Version: 0.6.2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1216
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Filename: pool/com.doimty.urlschemeguard-0.6.2-roothide.deb
+Size: 195032
+MD5sum: 383e396ad17b25cbf2c1d75166051dfc
+SHA1: f4081cf96bbedba258d089e0008675f8ba321bc6
+SHA256: eb34700f66b926fe5e9d256536a79490f7ce1af121bca371d43d089f54472e0e
+Section: Tweaks
+Description: Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Tag: purpose::uikit, compatible::ios14
+Author: doimty
+Name: URL Scheme Guard Core
+
+Package: com.doimty.urlschemeguard
+Version: 0.6.3.1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1704
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Filename: pool/com.doimty.urlschemeguard-0.6.3.1-roothide.deb
+Size: 312448
+MD5sum: ede0edfc1bdf7d7aae85546e20725dd5
+SHA1: a31cfd3f12b6976ad219a09c1b8f79c688f064b6
+SHA256: 9d4c60ed9f22bedd87fd254b255078ceb24ed2ae3459498a6ab033aaa1e3f75c
+Section: Tweaks
+Description: 让 App 之间的链接跳转更可控：按Scheme 拦截或转到别处，支持全局与单个App 规则。Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Tag: purpose::uikit, compatible::ios14
+Author: doimty
+Name: URL Scheme Guard Core
+
+Package: com.doimty.vedette
+Version: 1.1.14-9
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1532
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: pool/com.doimty.vedette-1.1.14-9-rootless.deb
+Size: 279068
+MD5sum: b9586ee01de6d9f35b3e2947422d5619
+SHA1: dbc42750831a70752eff75e9e58592d42141c7e1
+SHA256: ba8375d776c3d9af0217a198ad82513c98d74daad6bc8f023a429a66517b1dd0
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: udevs
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.1.14-9
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1532
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: pool/com.doimty.vedette-1.1.14-9-roothide.deb
+Size: 277308
+MD5sum: 51546e3a80c952b627a6cb30083234fb
+SHA1: 286dde6b4ba3ca1d5285022253a63776af236563
+SHA256: 6dcae961821369cb99b4826077fe37199506d2dedc05c085724bed6073f53716
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: udevs
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.1.15-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1688
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: pool/com.doimty.vedette-1.1.15-1-rootless.deb
+Size: 324592
+MD5sum: cb8f49ac5e03221fb51caac188f6ad3f
+SHA1: 6036067aaa68bb095e6958ae38ae6b752b96b0b9
+SHA256: bd58e4c3ad1b5431c1b5b8f4ef33506db2ae28bf140acc5cb8a7e3c29d5afe13
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: udevs
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.1.15-1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1688
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: pool/com.doimty.vedette-1.1.15-1-roothide.deb
+Size: 321916
+MD5sum: ff3a6f8d5e027966fc02c266c8d0bae6
+SHA1: efde499db6e45eaab246357790e0a76d2a29d955
+SHA256: 202161213b1fc31fc73ed1be3c27ff145a69c2d89a36f8eff7faed610466dc43
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: udevs
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1996
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: pool/com.doimty.vedette-1.2.3-rootless.deb
+Size: 402804
+MD5sum: 16e4b16ac7ec58d7522cf4f1b77113c1
+SHA1: 323cdbf6a40225dc8fd07b77507032a1c9e179b0
+SHA256: 04e79fd8159b4eb0ea4626fa1725d112240becba8be94151505f79743f14ffab
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1976
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: pool/com.doimty.vedette-1.2.3-roothide.deb
+Size: 393448
+MD5sum: 3efc3f66cc2e3bffab664949555700b2
+SHA1: 2d96f81f88995f0c9680085f2bb1e0dea633eea5
+SHA256: 4566cf55844e8c035768d8d01eaffec27888223f6c16cea745935aaa964aa11f
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.dumpapp.wechat-rootless
+Version: 2.9.7
+Architecture: iphoneos-arm64
+Maintainer: WeChat
+Installed-Size: 17692
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: pool/com.dumpapp.wechat-rootless-2.9.7-rootless.deb
+Size: 6649476
+MD5sum: e7dd5d9d660eeb621aafe00f695f4f76
+SHA1: 79310cae3b87e1b034538344bdb93348461ea235
+SHA256: 747b94d54abcd136e01cf3c7cd75dcb6ebc2216297e492178bcb51bbc84b6744
+Section: Tweaks
+Description: 锤子助手微信插件
+ 微信增强 Tweak，提供聊天、语音和界面等可配置功能。
+Author: DumpApp
+Icon: https://huayuarc.github.io/icon/WeChat.jpg
+Name: 锤子助手
+
+Package: com.dumpapp.wechat-rootless
+Version: 2.9.7
+Architecture: iphoneos-arm64e
+Maintainer: WeChat
+Installed-Size: 17692
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: pool/com.dumpapp.wechat-rootless-2.9.7-roothide.deb
+Size: 6563740
+MD5sum: 21b81ab7aea3fb72735ca8ea26cc8d19
+SHA1: 3f75dcf5f7b45b37bac4636e058bbffbf7615472
+SHA256: eb9d41f7b256662432a9396fba1dc9e7c95048dd2c94b74431e68c21d227528e
+Section: Tweaks
+Description: 锤子助手微信插件
+ 微信增强 Tweak，提供聊天、语音和界面等可配置功能。
+Author: DumpApp
+Icon: https://huayuarc.github.io/icon/WeChat.jpg
+Name: 锤子助手
+
+Package: com.dvntm.infuseplus
+Version: 2.6
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 972
+Depends: mobilesubstrate
+Filename: pool/com.dvntm.infuseplus-2.6-roothide.deb
+Size: 495044
+MD5sum: a8844cd7c93dad8e17628a2fc2dee907
+SHA1: a01805f0a278987325ce8d941417ec27d9f5ecff
+SHA256: 78f18b3b7a9cc86cc52cf4348d6bec16689019c7295f7077c7980bd0a70f0b51
+Section: Tweaks
+Description: Enhancer for Infuse app
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
+Name: Infuse Plus
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
+
+Package: com.dvntm.infuseplus
+Version: 2.6
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 972
+Depends: mobilesubstrate
+Filename: pool/com.dvntm.infuseplus-2.6-rootless.deb
+Size: 495744
+MD5sum: 3be022dcf5ae7c16acdec9a205d81667
+SHA1: 6e84ae073ff33513cfa0834009dd9cca776a30b3
+SHA256: 80d0a3d618426cf309a699c06253fb8a036438996ecd728333f3b27b20029d50
+Section: Tweaks
+Description: Enhancer for Infuse app
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/InfusePlus/refs/heads/main/Resources/icon.png
+Name: Infuse Plus
+Sileodepiction: https://raw.githubusercontent.com/dayanch96/InfusePlus/main/Resources/depiction.json
+
+Package: com.dvntm.lsnoswipe
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 152
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
+Filename: pool/com.dvntm.lsnoswipe-0.0.1-roothide.deb
+Size: 4032
+MD5sum: adefc0298461f29b809020c764752a63
+SHA1: 6e45e1113454f18bc282b20f38bfd78c20f01186
+SHA256: 0bd2feb8407fd858e4c5a912aa78521cef4cc7b90627acdc1fac5d8cf65ec966
+Section: Tweaks
+Description: Disables swipe to open cam on the lock screen 禁用滑动以在锁定屏幕上打开摄像头
+Author: dvntm
+Icon: https://huayuarc.github.io/icon/lsnoswipe.jpg
+Name: LSNoSwipe 锁屏禁用摄像头
+
+Package: com.dvntm.lsnoswipe
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 12.0)
+Filename: pool/com.dvntm.lsnoswipe-0.0.1-rootless.deb
+Size: 4136
+MD5sum: 72f4f7d00933bf8663f21c702604e3b5
+SHA1: f40701c61f9cae07a8ab8bbaf07d8572eb72eb8e
+SHA256: 952cf6919412438d837f8c29d146bfaeea9f14d456d0d22ce0dc757cdcccd64e
+Section: Tweaks
+Description: Disables swipe to open cam on the lock screen 禁用滑动以在锁定屏幕上打开摄像头
+Author: dvntm
+Icon: https://huayuarc.github.io/icon/lsnoswipe.jpg
+Name: LSNoSwipe 锁屏禁用摄像头
+
+Package: com.dvntm.oledkeyboard
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.dvntm.oledkeyboard-0.0.3-rootless.deb
+Size: 4772
+MD5sum: 551e1daae73f8880e93d4e18fa828b7b
+SHA1: bdde119c8b6c5790bfa2883a5bb18f8c86b2aae6
+SHA256: 4c508596522cd8db6fa7fba4b7080c7f5191b72c8a13ede15872fad0b8634370
+Section: Tweaks
+Description: OLED Dark Mode for iOS System Keyboard 适用于iOS系统键盘的OLED黑暗模式
+Author: dvntm
+Icon: https://huayuarc.github.io/icon/oledkeyboard.jpg
+Name: OledKeyboard
+
+Package: com.dvntm.oledkeyboard
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.dvntm.oledkeyboard-0.0.3-roothide.deb
+Size: 4716
+MD5sum: c700f3b42b4344b1c72e414ebc468bc2
+SHA1: dfafc7c65c142c45364f3dd63d4c604511524e0e
+SHA256: b5e735cc1b6dac52011332e02623457fb72d87fe2d99ad335adda8a786ca15dd
+Section: Tweaks
+Description: OLED Dark Mode for iOS System Keyboard 适用于iOS系统键盘的OLED黑暗模式
+Author: dvntm
+Icon: https://huayuarc.github.io/icon/oledkeyboard.jpg
+Name: OledKeyboard
+
+Package: com.dy778.douyin
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: DY778
+Installed-Size: 1184
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0)
+Conflicts: com.chengguang.douyin
+Replaces: com.chengguang.douyin
+Filename: pool/com.dy778.douyin-1.0-1-roothide.deb
+Size: 359980
+MD5sum: a452c6761f70a05618b906e3085d921f
+SHA1: 5d2b217c30a37396e4da92e21945a90656894597
+SHA256: 3e71ab5e478d409a640353b4ee6c083321e66bca76d96cf6cd0d7198e3f36796
+Section: Tweaks
+Description: DY778 · 消息留存、编辑历史、福袋助手、时间标签与播放增强。已在抖音 39.9.0 测试。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: DY778
+Installed-Size: 1184
+Depends: firmware (>= 14.0)
+Conflicts: com.chengguang.douyin
+Replaces: com.chengguang.douyin
+Filename: pool/com.dy778.douyin-1.0-1-rootless.deb
+Size: 359824
+MD5sum: c22e4eea61382389d925bf24111f46db
+SHA1: 83317300178f31de4045a3f652bf99f75c1c6479
+SHA256: 9c37eb6d0c618ba6a37bb4a2c006382eb5b012a97e891f167ca992015b404738
+Section: Tweaks
+Description: DY778 · 消息留存、编辑历史、福袋助手、时间标签与播放增强。已在抖音 39.9.0 测试。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.0-9
+Architecture: iphoneos-arm64
+Maintainer: DY778
+Installed-Size: 4628
+Depends: firmware (>= 14.0)
+Filename: pool/com.dy778.douyin-1.0-9-rootless.deb
+Size: 1492656
+MD5sum: cbcad07d09654de5bf6ba951008a775a
+SHA1: 72473824de2ab9d8e8ad1de289b919b6ead777c9
+SHA256: bfb73de9cd246c35c4bcca4314b492cac4fccc25d0e22ec94002288bb7f5bb5b
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.0-9
+Architecture: iphoneos-arm64e
+Maintainer: DY778
+Installed-Size: 4628
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0)
+Filename: pool/com.dy778.douyin-1.0-9-roothide.deb
+Size: 1492552
+MD5sum: f0712ebfeee3d2ecfaa73851bdd90611
+SHA1: 6202249f69ccf114d0774e5eeb36c6d0c46decb5
+SHA256: acc33a4e41d81574b1ca8ca07a5532aa6a294eec7136faa4285ad51dc5748d25
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.1-2
+Architecture: iphoneos-arm64e
+Maintainer: DY778
+Installed-Size: 4824
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0)
+Filename: pool/com.dy778.douyin-1.1-2-roothide.deb
+Size: 1556612
+MD5sum: d76569ce572a5f42695e9ca3c0fbf7f5
+SHA1: 845010176bc515bf346f547ee89f75dae71d4823
+SHA256: ac070aee2b3603d12d0818de3df324075f9e9fd29d63c52554cec3294a1b8b93
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.1-2
+Architecture: iphoneos-arm64
+Maintainer: DY778
+Installed-Size: 4824
+Depends: firmware (>= 14.0)
+Filename: pool/com.dy778.douyin-1.1-2-rootless.deb
+Size: 1557004
+MD5sum: 4d280e882734489adb2e046f025ae1a0
+SHA1: 65ccc36f72aad9f29e9293fbedf15cfadf969bd5
+SHA256: 35fd65b37037e30bf32d180cec6929e213f705fa0d95ce82f4e1f5f9b6d48d35
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.1-4
+Architecture: iphoneos-arm64e
+Maintainer: DY778
+Installed-Size: 5932
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0)
+Filename: pool/com.dy778.douyin-1.1-4-roothide.deb
+Size: 1889692
+MD5sum: 3138d8312b5615b2dd6fe0d60d725df1
+SHA1: 8cbf3c565abc414f197c26603adebfd315b8211e
+SHA256: 38c41c28736a41919abb444d7d9d16f1f8e084e88eb6995283bd4fbfc1582ba2
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dy778.douyin
+Version: 1.1-4
+Architecture: iphoneos-arm64
+Maintainer: DY778
+Installed-Size: 5932
+Depends: firmware (>= 14.0)
+Filename: pool/com.dy778.douyin-1.1-4-rootless.deb
+Size: 1888632
+MD5sum: f0ecf6da3e587dc04ae0dd391a3d416f
+SHA1: d52cf537e1de954c654b69de6d69b4c58e41a20d
+SHA256: 038ec9f1bd3e9a6bd0238c1abd74e4fd2af89c867568ef3e6eba02dcc2f9937d
+Section: Tweaks
+Description: DY778 · 消息留存、特别关注、直播信息、直播间工具、星牌查询、操作确认与播放增强。适配抖音 39.9.0。
+Author: DY778
+Icon: https://huayuarc.github.io/icon/douyin.jpg
+Name: DY778
+
+Package: com.dynamicx.tweak
+Version: 1.5.1
+Architecture: iphoneos-arm64e
+Maintainer: 半生年华
+Installed-Size: 2308
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/com.dynamicx.tweak-1.5.1-roothide.deb
+Size: 197556
+MD5sum: 1e9ea08117b108929f976bb4a70879fd
+SHA1: a6c1c1f3f50c5304ad76d24364a11f709a9c347e
+SHA256: 50c67a24f752f627d148e0f6ddf64b32c8e94a2a46f39c6c7238bde31b492ace
+Section: Tweaks
+Description: 万物皆上岛
+Author: 半生年华
+Icon: https://abc07968695-a11y.github.io/Sileo/DynamicX.png
+Name: DynamicX
+
+Package: com.dynamicx.tweak
+Version: 1.5.1
+Architecture: iphoneos-arm64
+Maintainer: 半生年华
+Installed-Size: 2308
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/com.dynamicx.tweak-1.5.1-rootless.deb
+Size: 197300
+MD5sum: 406ff88dead4c8bdf83eb6b43bfea0ef
+SHA1: 6c3f94700346c6697e420794236adeb3fea3d629
+SHA256: 32dc34b5f5f95a19fc65dac038aabd64dd2e86cabd873b1ece0061f6c0efab5f
+Section: Tweaks
+Description: 万物皆上岛
+Author: 半生年华
+Icon: https://abc07968695-a11y.github.io/Sileo/DynamicX.png
+Name: DynamicX
+
+Package: com.eliassfeir.no2theftios15
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: elias
+Installed-Size: 2040
+Depends: ws.hbang.common
+Filename: pool/com.eliassfeir.no2theftios15_1.2_iphoneos-arm64.deb
+Size: 1005892
+MD5sum: 899246ebfa7646f611c5d410ee5c3630
+SHA1: 3c5fd6455e001d79a9383dfdfa6fe9c46152f3ab
+SHA256: c06a86e6e58ce67dd011b835a5849cd25497ca033b29c011d56ace174f2acf73
+Section: Tweaks
+Description: The most complete tweak against pranksters, annoying nosy people and thieves No2Theft 是一款为保护手机而设计的插件，防盗插件。主要作用是在断开充电线或输错密码的时候，触发警报，拍照记录，可以根据预设发送手机位置信息等等。在一定程度上，可以保护 iPhone。
+Author: elias
+Icon: https://huayuarc.github.io/icon/No2Theft.png
+Name: No2Theft
+
+Package: com.eliassfeir.no2theftios16
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: elias
+Installed-Size: 2092
+Depends: ws.hbang.common
+Filename: pool/com.eliassfeir.no2theftios16_1.1_iphoneos-arm64.deb
+Size: 1020620
+MD5sum: da1cb08f3021b5b700b88f761b9f52d8
+SHA1: 98b99d9788279575390922f8d3a6dd188a89a8c9
+SHA256: 58f4d71a22d0c40978c8695c7d56a761f3ae580b4d4c75e43abd39195c48bb8e
+Section: Tweaks
+Description: The most complete tweak against pranksters, annoying nosy people and thieves No2Theft 是一款为保护手机而设计的插件，防盗插件。主要作用是在断开充电线或输错密码的时候，触发警报，拍照记录，可以根据预设发送手机位置信息等等。在一定程度上，可以保护 iPhone。
+Author: elias
+Icon: https://huayuarc.github.io/icon/No2Theft.png
+Name: No2Theft iOS 16
+
+Package: com.eliofeghali.souvenir
+Version: 1.14
+Architecture: iphoneos-arm64
+Maintainer: Elio Feghali
+Installed-Size: 596
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.eliofeghali.souvenir_1.14_iphoneos-arm64.deb
+Size: 95736
+MD5sum: 2f1d1152f385dc3fbbcf5a5a867b0496
+SHA1: e8be71023c192863c6b77e5e0b3cef23a3f6e3fc
+SHA256: 4c9d42b24cd13e614a2ccb4cbc6ff74eaa0381b7ed76c6f29035b76859afb29d
+Section: Tweaks
+Description: Lockscreen customization tweak!
+Author: Elio Feghali
+Icon: https://huayuarc.github.io/icon/huayuarc.jpg
+Name: Souvenir
+
+Package: com.eliofeghali.souvenir
+Version: 1.14
+Architecture: iphoneos-arm64e
+Maintainer: Elio Feghali
+Installed-Size: 596
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.eliofeghali.souvenir_1.14_iphoneos-arm64e.deb
+Size: 92172
+MD5sum: aea7c67d5e7ce523f2f3e893871d03e4
+SHA1: a2ec9a78f650caf3a790e4cb3908ef2357c93bce
+SHA256: 967e9332eefbcacfefe435ac324265917380e3ad22323e9de9770c05e561ef95
+Section: Tweaks
+Description: Lockscreen customization tweak!
+Author: Elio Feghali
+Icon: https://huayuarc.github.io/icon/huayuarc.jpg
+Name: Souvenir
+
+Package: com.eolnmsuk.antidarksword
+Version: 4.9.3
+Architecture: iphoneos-arm64
+Maintainer: EolnMsuk
+Installed-Size: 9148
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: pool/com.eolnmsuk.antidarksword-4.9.3-rootless.deb
+Size: 7162724
+MD5sum: 1cef7a8b1a00d44ce95cfb57f547a75b
+SHA1: 80eabe1ee414093c338b4d26d62dbc12d9034f1c
+SHA256: 705594f622361635648dcaec84099fa7e86117d3b464532f2ab8b6fc8b333a42
+Section: Tweaks
+Description: Security framework to defend against WebKit RCE and iMessage zero-click exploits like Coruna / DarkSword / BLASTPASS. 防御WebKit RCE和iMessage零点击漏洞的安全框架，如Coruna/DarkSword/BLASTPASS。
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/antidarkswordprefs/Resources/sicon.png
+Name: AntiDarkSword
+Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
+
+Package: com.eolnmsuk.antidarksword
+Version: 4.9.3
+Architecture: iphoneos-arm64e
+Maintainer: EolnMsuk
+Installed-Size: 9148
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: pool/com.eolnmsuk.antidarksword-4.9.3-roothide.deb
+Size: 7159160
+MD5sum: f67f5335f3a7b6145c94790b93a7b006
+SHA1: a7682b25f91177c9d54ee17fca78a00d80f96f0f
+SHA256: bf69e3df83feec3d2ee7f5cd2150f5bdf9e9f4ea09d1af527a56045661aa0c91
+Section: Tweaks
+Description: Security framework to defend against WebKit RCE and iMessage zero-click exploits like Coruna / DarkSword / BLASTPASS. 防御WebKit RCE和iMessage零点击漏洞的安全框架，如Coruna/DarkSword/BLASTPASS。
+Author: EolnMsuk
+Icon: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/refs/heads/main/antidarkswordprefs/Resources/sicon.png
+Name: AntiDarkSword
+Sileodepiction: https://raw.githubusercontent.com/EolnMsuk/AntiDarkSword/main/depiction.json
+
+Package: com.ethanarbuckle.objsee-framework
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: Ethan Arbuckle <ethan@objsee.io>
+Installed-Size: 4392
+Depends: firmware (>= 15.0)
+Filename: pool/com.ethanarbuckle.objsee-framework-0.0.3-rootless.deb
+Size: 612932
+MD5sum: 645bf7e89cb16876e7681d33f2951409
+SHA1: c6bd63ecf069adce2c8cfa3168efdc486d9c29c0
+SHA256: 98bc1a46a7257d786397a42a39374f0db703bdc512c99735bbd7cd6b140629a3
+Section: Development
+Description: objc_msgSend tracing framework (大飞修改版)
+ objsee - 运行时 ObjC 方法追踪工具
+ Hook all objc_msgSend calls in any app, trace every method invocation in real time.
+ .
+ 原作者: Ethan Arbuckle | iOS 移植: Lessica | 修改适配: 大飞
+ .
+ 用法示例 / Usage:
+ objsee --help                     查看全部选项
+ objsee -c "UIView" com.apple.springboard  按类名过滤
+ objsee -m "viewDidLoad" com.xxx.app       按方法名过滤
+ objsee -C "__NSCF*" com.xxx.app           排除系统类
+ objsee -T com.xxx.app              TUI 交互模式
+ objsee -A0 com.xxx.app             只显示调用链，不显示参数
+ objsee -A3 com.xxx.app             显示完整参数详�
+ .
+ 功能特性:
+ - 无需注入 tweak，通过 task_for_pid 直接附加目标进程
+ - 支持类名/方法名 glob 通配符过滤，含排除模式 (-C)
+ - TUI 交互模式，支持上下翻页浏览
+ - 多级参数显示 (-A0 ~ -A3)
+ - 彩色输出 + 调用深度缩进，调用链一目了然
+ - 支持 arm64 / arm64e 设备
+ 原项目: https://github.com/Lessica/objsee-ios
+Tag: role::developer
+Author: Ethan Arbuckle, Lessica, 大飞
+Name: objsee
+
+Package: com.ethanarbuckle.objsee-framework
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Ethan Arbuckle <ethan@objsee.io>
+Installed-Size: 4392
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: pool/com.ethanarbuckle.objsee-framework-0.0.3-roothide.deb
+Size: 613076
+MD5sum: 9432f03ca1e0ff713e26c15e014c73da
+SHA1: 5a23f351480cae3daf619beb1559ad91367bff08
+SHA256: 0198d71742377d397cfba4a400d828b8fc24bd507ff04aac1b4edff17ff722b4
+Section: Development
+Description: objc_msgSend tracing framework (大飞修改版)
+ objsee - 运行时 ObjC 方法追踪工具
+ Hook all objc_msgSend calls in any app, trace every method invocation in real time.
+ .
+ 原作者: Ethan Arbuckle | iOS 移植: Lessica | 修改适配: 大飞
+ .
+ 用法示例 / Usage:
+ objsee --help                     查看全部选项
+ objsee -c "UIView" com.apple.springboard  按类名过滤
+ objsee -m "viewDidLoad" com.xxx.app       按方法名过滤
+ objsee -C "__NSCF*" com.xxx.app           排除系统类
+ objsee -T com.xxx.app              TUI 交互模式
+ objsee -A0 com.xxx.app             只显示调用链，不显示参数
+ objsee -A3 com.xxx.app             显示完整参数详�
+ .
+ 功能特性:
+ - 无需注入 tweak，通过 task_for_pid 直接附加目标进程
+ - 支持类名/方法名 glob 通配符过滤，含排除模式 (-C)
+ - TUI 交互模式，支持上下翻页浏览
+ - 多级参数显示 (-A0 ~ -A3)
+ - 彩色输出 + 调用深度缩进，调用链一目了然
+ - 支持 arm64 / arm64e 设备
+ 原项目: https://github.com/Lessica/objsee-ios
+Tag: role::developer
+Author: Ethan Arbuckle, Lessica, 大飞
+Name: objsee
 
 Package: com.opa334.ccsupport
 Version: 1.3.13-2-15+debug
