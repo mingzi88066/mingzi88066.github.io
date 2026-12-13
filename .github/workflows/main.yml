@@ -102,6 +102,8 @@ jobs:
         run: |
           cd mz
           dpkg-scanpackages -m pool /dev/null > Packages
+          # 按包名注入简体中文描述（英文描述中文化，覆盖所有架构变体）
+          python3 inject_desc.py Packages desc-zh-CN.json
           gzip  -9c -n Packages > Packages.gz
           bzip2 -9c Packages > Packages.bz2
           xz    -9c Packages > Packages.xz
