@@ -107,7 +107,7 @@ jobs:
           xz    -9c Packages > Packages.xz
           zstd  -q -19 -c Packages > Packages.zst
 
-          ARCHS=$(dpkg-scanpackages -m pool /dev/null 2>/dev/null | awk -F': ' '/^Architecture:/{print $2}' | sort -u | paste -sd' ' -)
+          ARCHS=$(awk -F': ' '/^Architecture:/{print $2}' Packages | sort -u | paste -sd' ' -)
           [ -z "$ARCHS" ] && ARCHS="iphoneos-arm64 iphoneos-arm64e"
 
           {
