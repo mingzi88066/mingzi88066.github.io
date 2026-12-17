@@ -189,7 +189,7 @@ MD5sum: eb6ef300c84cd6c0b230f59926cf9b9c
 SHA1: de3a951281fcb98ba4a90c64c3cc79f3c308a3da
 SHA256: c1c55165ec836d3f1f4a0212664837b1ee313228d68268ec9234ec28e0998e92
 Section: rootless汉化补丁
-Description: Reddit界面、设置、功能汉化(rootless)简体中文�
+Description: Reddit界面、设置、功能汉化(rootless)简体中文�
 Author: 来了老弟
 Name: Reddit汉化-rootless
 
@@ -540,7 +540,7 @@ MD5sum: 7ba8d187ceff343d980b9b05303cf01c
 SHA1: 7f3ed396d8be4f959d602a43e6a0940e054c8ff2
 SHA256: 30457d63c33491aa932f77c0d360ec8ecc4c23cebe12c0340d649cad7459a3d9
 Section: Tweaks
-Description: Control your text or translate as you wish.
+Description: 随心编辑文本或进行翻译。
 Author: lclrc(SquidForce)
 Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 Name: Hammer It
@@ -904,7 +904,7 @@ SHA1: 535a0204339228b4440e6d1fcc892c7566b3caf9
 SHA256: 8886c22f5c750d967470b167809a694e6a30f0ec583b2a04e15a79ee62dec164
 Section: Tweaks
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
-Description: Support tweak for CC modules!
+Description: 控制中心模块支持插件！
 Tag: purpose::extension
 Author: opa334 <opa334@protonmail.com>
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
@@ -924,7 +924,7 @@ MD5sum: 249e85201a9a2e0cb70ec65d1dc0537b
 SHA1: adf222e5c6d46f29a3cfc0f93980faeb77743781
 SHA256: 70d3ab962deafd77a5cce3621093fe8a52b01483de47937253f98977cb18111e
 Section: Tweaks
-Description: Advanced Tweak Configuration!
+Description: 高级插件配置！
 Author: opa334 <opa334@protonmail.com>
 Depiction: https://opa334.github.io/depic/Choicy/index.html
 Name: Choicy
@@ -983,7 +983,7 @@ MD5sum: 87ca438026073f1bf943cc0e3eafe199
 SHA1: 9ff286cbfd5472544001029c21556b9a3242de0a
 SHA256: 64bf732d69a4ac947b05f774fe41902efaec2a639b154e5fe1be65983d2c0d80
 Section: Applications
-Description: TrollStore for jailbroken iOS
+Description: 由 iosdump 修改的 TrollStore，适用于已越狱 iOS
 Author: opa334
 Name: TrollStore Lite
 
