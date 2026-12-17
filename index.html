@@ -1,42 +1,55 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mingzi Repo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mingzi88066/mingzi88066.github.io</title>
 <style>
-  body{font-family:-apple-system,sans-serif;margin:0;padding:24px;background:#f7f7f9;color:#111}
-  h1{font-size:22px;margin:0 0 4px}
-  p.sub{color:#666;margin:0 0 20px}
-  .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
-  .card h2{font-size:16px;margin:0 0 8px}
-  .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:8px;background:#eef;color:#336;margin-left:6px;vertical-align:middle}
-  code{display:block;word-break:break-all;background:#f2f2f6;border-radius:8px;padding:10px;font-size:13px;margin-top:8px}
-  small{color:#888}
+:root { color-scheme: light; --ink: #1f232b; --page: #f2f2f7; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; padding: 24px; background: var(--page); color: var(--ink);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  font: 17px/22px ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+.card {
+  position: relative; width: min(400px, 100%); padding: 65px 32px 36px;
+  background: #fff; border-radius: 24px; text-align: center;
+}
+.card::before {
+  content: ""; position: absolute; top: 20px; left: 50%; width: 60px; height: 11px;
+  margin-left: -30px; border-radius: 5.5px; background: var(--page);
+}
+.card img.icon { display: block; width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 15px; }
+.card p { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card .title { font-weight: 700; margin-bottom: 3px; }
+.card .dim { opacity: 0.5; }
+.card img.qr { display: block; width: 248px; max-width: 100%; margin: 18px auto 30px; }
+a.open { color: #007aff; text-decoration: underline; }
 </style>
 </head>
 <body>
-<h1>Mingzi Repo</h1>
-<p class="sub">按架构分开的专用源，另有 mz 混合插件备份源。</p>
-
-<div class="card">
-  <h2>mz 混合源<span class="tag">多架构</span></h2>
-  <small>Huayuarc 插件镜像，arm64 / arm64e 等混合，按需自动筛选</small>
-  <code>https://mingzi88066.github.io/mz/</code>
-</div>
-
-<div class="card">
-  <h2>roothide 源<span class="tag">iphoneos-arm64e</span></h2>
-  <small>roothide 引导（arm64e）设备添加这个地址</small>
-  <code>https://mingzi88066.github.io/roothide/</code>
-</div>
-
-<div class="card">
-  <h2>rootless 源<span class="tag">iphoneos-arm64</span></h2>
-  <small>rootless（Dopamine 等 /var/jb）设备添加这个地址</small>
-  <code>https://mingzi88066.github.io/</code>
-</div>
-
-<p><small>包文件分别在 <code style="display:inline;padding:2px 6px">roothide/pool/</code>、<code style="display:inline;padding:2px 6px">pool/</code> 与 <code style="display:inline;padding:2px 6px">mz/pool/</code>，索引由 GitHub Actions 自动生成。</small></p>
+<main class="card">
+<img class="icon" src="CydiaIcon.png" alt="">
+<p class="title" id="title"></p>
+<p class="dim" id="address"></p>
+<img class="qr" id="qr" src="qr.svg" alt="">
+<p class="dim">Scan with Camera to add in Irisin</p>
+<p class="dim" id="owner"></p>
+</main>
+<a class="open" id="open">Open in Irisin…</a>
+<script>
+const repository = "mingzi88066/mingzi88066.github.io";
+const source = new URL(".", location.href).href;
+const [owner, name] = repository.split("/");
+document.getElementById("title").textContent = name || repository;
+document.getElementById("address").textContent = source.replace(/^https?:[/][/]/, "").replace(/[/]+$/, "");
+document.getElementById("owner").textContent = "@" + owner;
+document.getElementById("open").href = "irisin://repository/add?url=" + encodeURIComponent(source);
+for (const image of document.querySelectorAll("img")) {
+  image.addEventListener("error", () => { image.style.display = "none"; });
+}
+</script>
 </body>
 </html>
