@@ -133,6 +133,7 @@
   "xyz.cypwn.python314": "适用于越狱 iOS 的 Python 3.14.3。- 完整解释器，含标准库、SSL/TLS、ctypes、压缩（lzma、bz2、zstd）、curses 与 dbm/gdbm。多版本安全。- 安装 pip：python3.14 -m ensurepip",
   "xyz.cypwn.tethera": "在 iPhone 上启用个人热点。由 trwmd34 破解。",
   "com.doimty.fiona": "锁屏时保持 Wi-Fi 连接；热点无客户端时不自动关闭。无开关，安装即生效。",
+  "com.dachiyu.titletag": "在灵动岛通知的标题上方显示一个标注应用名称的小标签（NiceAperture）。字体大小与标签位置可在「设置」中调整。",
   "com.doimty.promotion": "在 iPhone 13 Pro 及更高机型上强制全局 120Hz ProMotion。绕过 80Hz 系统上限，并通过持久 keepalive 的 DisplayLink，在注入了调整的应用中保持 120Hz。",
   "com.iyaway.swapmem": "自动或手动调整 swap 与冻结策略，并恢复 App 后台保护。适用于 iOS 15-18，支持可选开机自启与 panic 保护。",
   "iya.banana.pickerwheeldock": "叠放、放大、滚筒与转盘，让 iPhone 程序坞动起来。适用于 iOS 15-17 的放大与滚动程序坞，实验性支持 iOS 18 和 26。",
