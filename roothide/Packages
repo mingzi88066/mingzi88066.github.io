@@ -37,13 +37,13 @@ Version: 0.2
 Architecture: iphoneos-arm64e
 Maintainer: alias20
 Installed-Size: 388
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, com.opa334.altlist, preferenceloader
-Filename: pool/alias20.speedy_0.2_iphoneos-arm64e.deb
-Size: 36404
-MD5sum: 4ac04dda3442063297d92d45398ae373
-SHA1: 7440bcdaeab5344e763614a2d77d2a3f77dcadc1
-SHA256: abe0675420c39ba6a5b66bfbfcdf15152e15e08ec525ce0bbfbc47cc5066ebd0
+Filename: pool/Speedy_0.2_iphoneos-arm64e.deb
+Size: 31052
+MD5sum: 885db6f0c06caf13e880aca7b1bdafd4
+SHA1: 1607516db82266edc4109afb8506a0cf4ba43d56
+SHA256: 8e214986f9dcdb133fdfb84422b8f53d067f91bbfc95233eb09c5c0e27e92c27
 Section: Tweaks
 Description: Next generation of FastAnimator
 Author: alias20
@@ -54,13 +54,13 @@ Version: 0.2
 Architecture: iphoneos-arm64e
 Maintainer: alias20
 Installed-Size: 388
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, com.opa334.altlist, preferenceloader
-Filename: pool/Speedy_0.2_iphoneos-arm64e.deb
-Size: 31052
-MD5sum: 885db6f0c06caf13e880aca7b1bdafd4
-SHA1: 1607516db82266edc4109afb8506a0cf4ba43d56
-SHA256: 8e214986f9dcdb133fdfb84422b8f53d067f91bbfc95233eb09c5c0e27e92c27
+Filename: pool/alias20.speedy_0.2_iphoneos-arm64e.deb
+Size: 36404
+MD5sum: 4ac04dda3442063297d92d45398ae373
+SHA1: 7440bcdaeab5344e763614a2d77d2a3f77dcadc1
+SHA256: abe0675420c39ba6a5b66bfbfcdf15152e15e08ec525ce0bbfbc47cc5066ebd0
 Section: Tweaks
 Description: Next generation of FastAnimator
 Author: alias20
@@ -243,25 +243,6 @@ Version: 1.5.5
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 92
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: pool/百度网盘去开屏及文件导出_1.5.5_iphoneos-arm64e.deb
-Size: 11680
-MD5sum: 9464be63704e5d6bf902f78048c022e9
-SHA1: 49a01d35134dfb5c5db80d4b5405f112c6d4d859
-SHA256: 6ff81cb91acb8b22401302d3ebddf2f4010e4b06a5376d0ed60326bff2d467d2
-Section: 软件破解
-Description: 百度网盘去除开屏广告，并增加缓存文件添加导出按钮，免去每次进入路径寻找文件的繁琐方式。感谢网友ylr制作分享！
-Author: ylr
-Icon: https://chinesebuilding.club/pic/cydia.png
-Name: 百度网盘去开屏及文件导出
-Sponsor: 搬运工
-
-Package: byg.iosios.net.baidunetdiskoutput-rootless
-Version: 1.5.5
-Architecture: iphoneos-arm64e
-Maintainer: 搬运工
-Installed-Size: 92
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0)
 Filename: pool/byg.iosios.net.baidunetdiskoutput-rootless_1.5.5_iphoneos-arm64e.deb
@@ -276,23 +257,23 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: 百度网盘去开屏及文件导出
 Sponsor: 搬运工
 
-Package: byg.iosios.net.classickeyboardxs-rootless
-Version: 1.1-9
+Package: byg.iosios.net.baidunetdiskoutput-rootless
+Version: 1.5.5
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
-Installed-Size: 1044
+Installed-Size: 92
 Pre-Depends: rootless-compat (>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: pool/原生键盘高度调整_1.1-9_iphoneos-arm64e.deb
-Size: 277836
-MD5sum: 85c1ac2b358825248d2644ba1eb13e3e
-SHA1: a27d553ba303335775384232cc5b36dea4fb1b8a
-SHA256: 8e50fe434f08dd9ec408c43d9ac0052a75196bae3949147fdb67209f6975850d
-Section: 系统增强
-Description: 自定义X键盘底部高度，地球底部高度等，非常不错的一个插件，键盘低了，用起来很舒服，搬运工源，永久免费，大家多多推荐！
-Author: Netskao
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: pool/百度网盘去开屏及文件导出_1.5.5_iphoneos-arm64e.deb
+Size: 11680
+MD5sum: 9464be63704e5d6bf902f78048c022e9
+SHA1: 49a01d35134dfb5c5db80d4b5405f112c6d4d859
+SHA256: 6ff81cb91acb8b22401302d3ebddf2f4010e4b06a5376d0ed60326bff2d467d2
+Section: 软件破解
+Description: 百度网盘去除开屏广告，并增加缓存文件添加导出按钮，免去每次进入路径寻找文件的繁琐方式。感谢网友ylr制作分享！
+Author: ylr
 Icon: https://chinesebuilding.club/pic/cydia.png
-Name: 原生键盘高度调整
+Name: 百度网盘去开屏及文件导出
 Sponsor: 搬运工
 
 Package: byg.iosios.net.classickeyboardxs-rootless
@@ -307,6 +288,25 @@ Size: 391092
 MD5sum: 380c8b5b9c60c6526abf226376ba391e
 SHA1: a1dc718aab968cc5e2a087be6dcf346908bbb9fe
 SHA256: 5baa00ebc145e42ab722199523d646e2d3e8def0b2f1aacb63aeaf35205b3657
+Section: 系统增强
+Description: 自定义X键盘底部高度，地球底部高度等，非常不错的一个插件，键盘低了，用起来很舒服，搬运工源，永久免费，大家多多推荐！
+Author: Netskao
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 原生键盘高度调整
+Sponsor: 搬运工
+
+Package: byg.iosios.net.classickeyboardxs-rootless
+Version: 1.1-9
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 1044
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/原生键盘高度调整_1.1-9_iphoneos-arm64e.deb
+Size: 277836
+MD5sum: 85c1ac2b358825248d2644ba1eb13e3e
+SHA1: a27d553ba303335775384232cc5b36dea4fb1b8a
+SHA256: 8e50fe434f08dd9ec408c43d9ac0052a75196bae3949147fdb67209f6975850d
 Section: 系统增强
 Description: 自定义X键盘底部高度，地球底部高度等，非常不错的一个插件，键盘低了，用起来很舒服，搬运工源，永久免费，大家多多推荐！
 Author: Netskao
@@ -472,14 +472,14 @@ Package: byg.iosios.net.rootless.cc
 Version: 2.1-1
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless
-Filename: pool/CCLess控制中心多模块_2.1-1_iphoneos-arm64e.deb
-Size: 1225772
-MD5sum: a7fa9ffca18343238ffa1452d8044433
-SHA1: b11e208bc0286991c2b4d1f78bc9eaf4562fdd97
-SHA256: 1614ffaa29e9a28d7b04582347675bc71a79db02c12f75e7e9bbde373947df0d
+Filename: pool/byg.iosios.net.rootless.cc_2.1-1_iphoneos-arm64e.deb
+Size: 2693268
+MD5sum: 2e4e972a157512f2f58c7b877e0cf6af
+SHA1: 698481327f8e121999a19743c13d352c421ce5db
+SHA256: c317fec698a10f8cbe703d99c3ffdb9a15a066b5f2a9af6dd4ece2b0d9149f6d
 Section: 系统增强
 Description: 集合的控制中心模块：定位、注销、设置、VPN等模块来自skypain。一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX等模块来自Netskao。实时CPU使用率模块来自SOPPPra。系统运行时间模块来自MTAC。感谢Skypain、Netskao、SOPPPra、MTAC等各位大佬！！！更新増加配合snapper2控制中心快速截图！无法安装请卸载相同类型插件！
 Author: 妖刀
@@ -491,14 +491,14 @@ Package: byg.iosios.net.rootless.cc
 Version: 2.1-1
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
 Conflicts: com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless
-Filename: pool/byg.iosios.net.rootless.cc_2.1-1_iphoneos-arm64e.deb
-Size: 2693268
-MD5sum: 2e4e972a157512f2f58c7b877e0cf6af
-SHA1: 698481327f8e121999a19743c13d352c421ce5db
-SHA256: c317fec698a10f8cbe703d99c3ffdb9a15a066b5f2a9af6dd4ece2b0d9149f6d
+Filename: pool/CCLess控制中心多模块_2.1-1_iphoneos-arm64e.deb
+Size: 1225772
+MD5sum: a7fa9ffca18343238ffa1452d8044433
+SHA1: b11e208bc0286991c2b4d1f78bc9eaf4562fdd97
+SHA256: 1614ffaa29e9a28d7b04582347675bc71a79db02c12f75e7e9bbde373947df0d
 Section: 系统增强
 Description: 集合的控制中心模块：定位、注销、设置、VPN等模块来自skypain。一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX等模块来自Netskao。实时CPU使用率模块来自SOPPPra。系统运行时间模块来自MTAC。感谢Skypain、Netskao、SOPPPra、MTAC等各位大佬！！！更新増加配合snapper2控制中心快速截图！无法安装请卸载相同类型插件！
 Author: 妖刀
@@ -549,13 +549,13 @@ Version: 0.0.4
 Architecture: iphoneos-arm64e
 Maintainer: 来了老弟
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/Flexlist，Flexing汉化-rootless_0.0.4_iphoneos-arm64e.deb
-Size: 13008
-MD5sum: d3144d4a3d5d4254fdb9a60028798e1c
-SHA1: f8e3b2fc571edd1e69a2ea10b0fe7e5c3304b77f
-SHA256: 7d5fa882e32b34a4c0f639c491f3d7d66ef78ef635b202db145b6c3d0ba4e066
+Filename: pool/cn.llld.flexlist_0.0.4_iphoneos-arm64e.deb
+Size: 16184
+MD5sum: 68e65667f3c9162156d294c507f1a11b
+SHA1: 0a53922abe4f39a85c81cc4a80f2edfba3bbf665
+SHA256: ac53b16944c7f6189cb1de4a45fbad688b167a338b97329d57b461773dfe7b0d
 Section: rootless汉化补丁
 Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
 Author: 来了老弟 h_h_x_t
@@ -566,13 +566,13 @@ Version: 0.0.4
 Architecture: iphoneos-arm64e
 Maintainer: 来了老弟
 Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/cn.llld.flexlist_0.0.4_iphoneos-arm64e.deb
-Size: 16184
-MD5sum: 68e65667f3c9162156d294c507f1a11b
-SHA1: 0a53922abe4f39a85c81cc4a80f2edfba3bbf665
-SHA256: ac53b16944c7f6189cb1de4a45fbad688b167a338b97329d57b461773dfe7b0d
+Filename: pool/Flexlist，Flexing汉化-rootless_0.0.4_iphoneos-arm64e.deb
+Size: 13008
+MD5sum: d3144d4a3d5d4254fdb9a60028798e1c
+SHA1: f8e3b2fc571edd1e69a2ea10b0fe7e5c3304b77f
+SHA256: 7d5fa882e32b34a4c0f639c491f3d7d66ef78ef635b202db145b6c3d0ba4e066
 Section: rootless汉化补丁
 Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
 Author: 来了老弟 h_h_x_t
@@ -732,13 +732,13 @@ Version: 1.6.0-6
 Architecture: iphoneos-arm64e
 Maintainer: Axs
 Installed-Size: 2700
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: pool/com.axs.floating-view_1.6.0-6_iphoneos-arm64e.deb
-Size: 1774526
-MD5sum: dd066535167803443e4f9f2ce2a95f0c
-SHA1: 728efd356780fcf651fab1fd83683de904ce966f
-SHA256: 770b1bd64c2231ea31fb6a55830802eb5dd9483b8143a3ff1332601f388af123
+Filename: pool/Fv分屏破解版_1.6.0-6_iphoneos-arm64e.deb
+Size: 655332
+MD5sum: 9af17e6b68d56f7c4c82af74281215a7
+SHA1: 365deb59630b5f66e58c70eca9c51f0f58bfb285
+SHA256: a7293bc3f37f2e6b3d95d63677463c4e23527217d983135f9b739d741805d49e
 Section: 分屏插件
 Description: 温馨提示:
   * 1、仅供个人备份与学习研究使用。
@@ -756,13 +756,13 @@ Version: 1.6.0-6
 Architecture: iphoneos-arm64e
 Maintainer: Axs
 Installed-Size: 2700
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: pool/Fv分屏破解版_1.6.0-6_iphoneos-arm64e.deb
-Size: 655332
-MD5sum: 9af17e6b68d56f7c4c82af74281215a7
-SHA1: 365deb59630b5f66e58c70eca9c51f0f58bfb285
-SHA256: a7293bc3f37f2e6b3d95d63677463c4e23527217d983135f9b739d741805d49e
+Filename: pool/com.axs.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 1774526
+MD5sum: dd066535167803443e4f9f2ce2a95f0c
+SHA1: 728efd356780fcf651fab1fd83683de904ce966f
+SHA256: 770b1bd64c2231ea31fb6a55830802eb5dd9483b8143a3ff1332601f388af123
 Section: 分屏插件
 Description: 温馨提示:
   * 1、仅供个人备份与学习研究使用。
@@ -866,6 +866,22 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: libCSPreferences
 Sponsor: 搬运工
 
+Package: com.dachiyu.titletag
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: dachiyu
+Installed-Size: 199
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: pool/com.dachiyu.titletag_1.1.0_iphoneos-arm64e.deb
+Size: 27694
+MD5sum: 15a6056b47bc908ddc8c99ffda6698e4
+SHA1: 872e2c7c4ad8d5bad4baec54ece023063e4ddecd
+SHA256: e8a1e021b8af3810d6fa1becc00242aa58646c7e048016733041fdf730ead96c
+Section: Tweaks
+Description: Adds a small label with the app name above the title of the notification inside the Dynamic Island (NiceAperture). Font size and position are adjustable in Settings.
+Author: dachiyu
+Name: TitleTag
+
 Package: com.dao.autoscroll
 Version: 1.0.0
 Architecture: iphoneos-arm64e
@@ -962,13 +978,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 868
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), com.opa334.ccsupport
-Filename: pool/CC All-in-One (Rootless)_1.0.0_iphoneos-arm64e.deb
-Size: 38088
-MD5sum: c6aa3267d59957652da3ef41630d2b0b
-SHA1: af0a504762a7680a1159119861678a2cc7168b66
-SHA256: 83104823b35a10e4c9f9b808ef265e9d1e8f7bda0d9c7edcb873ac969ef2b353
+Filename: pool/com.example.ccall.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 43958
+MD5sum: 117eedf7416cdf6985b100d59962ddd6
+SHA1: 12e61ad497fe20448fc21f0e74c45255cd461291
+SHA256: e379fe437154daf7bada286461b3d24ad3d8ca38682ec0c18a598f8f89b2cea7
 Section: Tweaks
 Description: Rootless CCSupport Control Center bundle: Quantumult X and Shadowrocket launchers, screenshot cleanup, personal hotspot toggle, and 4G/5G network mode switch.
 Author: Local Build
@@ -979,13 +995,13 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 868
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), com.opa334.ccsupport
-Filename: pool/com.example.ccall.roothide_1.0.0_iphoneos-arm64e.deb
-Size: 43958
-MD5sum: 117eedf7416cdf6985b100d59962ddd6
-SHA1: 12e61ad497fe20448fc21f0e74c45255cd461291
-SHA256: e379fe437154daf7bada286461b3d24ad3d8ca38682ec0c18a598f8f89b2cea7
+Filename: pool/CC All-in-One (Rootless)_1.0.0_iphoneos-arm64e.deb
+Size: 38088
+MD5sum: c6aa3267d59957652da3ef41630d2b0b
+SHA1: af0a504762a7680a1159119861678a2cc7168b66
+SHA256: 83104823b35a10e4c9f9b808ef265e9d1e8f7bda0d9c7edcb873ac969ef2b353
 Section: Tweaks
 Description: Rootless CCSupport Control Center bundle: Quantumult X and Shadowrocket launchers, screenshot cleanup, personal hotspot toggle, and 4G/5G network mode switch.
 Author: Local Build
