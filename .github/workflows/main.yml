@@ -6,6 +6,7 @@ on:
       - 'pool/**'
       - 'roothide/pool/**'
       - 'mz/pool/**'
+      - '.github/workflows/main.yml'
   workflow_dispatch:
 
 jobs:
@@ -36,6 +37,8 @@ jobs:
       - name: 生成 rootless 索引（根目录，iphoneos-arm64）
         run: |
           dpkg-scanpackages -m pool /dev/null > Packages
+          # 按包名注入简体中文描述
+          python3 mz/inject_desc.py Packages mz/desc-zh-CN.json
           gzip  -9c -n Packages > Packages.gz
           bzip2 -9c Packages > Packages.bz2
           xz    -9c Packages > Packages.xz
@@ -69,6 +72,8 @@ jobs:
         run: |
           cd roothide
           dpkg-scanpackages -m pool /dev/null > Packages
+          # 按包名注入简体中文描述
+          python3 ../mz/inject_desc.py Packages ../mz/desc-zh-CN.json
           gzip  -9c -n Packages > Packages.gz
           bzip2 -9c Packages > Packages.bz2
           xz    -9c Packages > Packages.xz
