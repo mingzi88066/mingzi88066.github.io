@@ -712,6 +712,23 @@ Icon: https://axs66.github.io/repo/icon/wechat.png
 Name: 微信消息直达
 Sileodepiction: https://axs66.github.io/repo/sileodepiction/wechat-push-msg-page/js.json
 
+Package: com.apelin.dadastaffnoads
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Installed-Size: 72
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: pool/com.apelin.dadastaffnoads_1.0.0_iphoneos-arm64e.deb
+Size: 4970
+MD5sum: f3ca9f7d47b60666b7eccfa3d5850f3c
+SHA1: b4a89480ebd951eee5beec65d84c75bc74b19d0f
+SHA256: 86a8d8d0d34c3ce01d365fb29fd5d898ceb57223f89aacafce186bdf64e661b6
+Section: Tweaks
+Description: 去除京东秒送骑士 (com.dada.staff) 的开屏/弹窗广告
+Author: mingzi88066
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Name: 京东秒送骑士去广告
+
 Package: com.apelin.foldergrid
 Version: 0.1.0
 Architecture: iphoneos-arm64e
