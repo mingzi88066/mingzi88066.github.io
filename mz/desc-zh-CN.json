@@ -137,5 +137,6 @@
   "com.doimty.promotion": "在 iPhone 13 Pro 及更高机型上强制全局 120Hz ProMotion。绕过 80Hz 系统上限，并通过持久 keepalive 的 DisplayLink，在注入了调整的应用中保持 120Hz。",
   "com.iyaway.swapmem": "自动或手动调整 swap 与冻结策略，并恢复 App 后台保护。适用于 iOS 15-18，支持可选开机自启与 panic 保护。",
   "iya.banana.pickerwheeldock": "叠放、放大、滚筒与转盘，让 iPhone 程序坞动起来。适用于 iOS 15-17 的放大与滚动程序坞，实验性支持 iOS 18 和 26。",
-  "moe.waru.jikan": "在锁屏上显示电池充满所需的剩余时间。"
+  "moe.waru.jikan": "在锁屏上显示电池充满所需的剩余时间。",
+  "local.apelin.yiqizuoye-noads": "去除一起作业（com.17zuoye.homework）开屏与首页广告"
 }
