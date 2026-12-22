@@ -2237,6 +2237,23 @@ Author: mingzi88066
 Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
 Name: TTHD VPN Bypass
 
+Package: local.apelin.xxtvolumeactionbutton
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Installed-Size: 182
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: pool/local.apelin.xxtvolumeactionbutton_1.0.0_iphoneos-arm64e.deb
+Size: 26456
+MD5sum: b713dc31e55e2cc6c96b0eae56d09e76
+SHA1: 55947ba22fd3f2e52d8f3f2bdeb05fdd7621015d
+SHA256: 2e1f5b14bbef0f30f2114c7cec170c82f44b1163f22bf77916afe95c74546944
+Section: Tweaks
+Description: 将 XXTouch 快捷键中的按住音量+ 改为操作按钮长按触发
+Author: mingzi88066
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Name: XXT Volume+ Action Button
+
 Package: local.apelin.yiqizuoye-noads
 Version: 0.1.0
 Architecture: iphoneos-arm64e
