@@ -6,7 +6,7 @@ Codename: ios
 Architectures: appletvos-arm64e iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 混合架构插件备份源
-Date: Tue, 22 Dec 2026 17:34:38 +0000
+Date: Wed, 23 Dec 2026 02:01:40 +0000
 MD5Sum:
  27e2fb6e5d8fe3eda57f2c8c1d67d7e8 2340494 Packages
  45cff938a1c53037773b8fc7c4ecb346 799544 Packages.gz
