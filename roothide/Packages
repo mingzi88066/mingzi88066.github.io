@@ -1843,6 +1843,21 @@ Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历�
 Author: nicedock
 Name: NiceDock
 
+Package: com.nicedock.nicedock
+Version: 1.0.17
+Architecture: iphoneos-arm64e
+Maintainer: nicedock
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate
+Filename: pool/com.nicedock.nicedock_1.0.17_iphoneos-arm64e.deb
+Size: 306188
+MD5sum: 6b45e674d6a9f726681eb029354da25d
+SHA1: b3a785b29d002424455029a9a1415ac519b61dd6
+SHA256: 1a9fde3054da35784b4dd3e5d935357d19cee9b82e579d46389e6387910a57bb
+Section: Tweaks
+Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历史 —— NiceLogX 同名功能的 roothide 复刻版
+Author: nicedock
+Name: NiceDock
+
 Package: com.niceios.nicehelper-roothide
 Version: 6.9-9
 Architecture: iphoneos-arm64e
