@@ -108,6 +108,62 @@ Icon: file:///usr/bin/1ferver/xxtouch.png
 Name: XXTouch
 Sponsor: XXTouch Team <https://xxtouch.app>
 
+Package: apt.cydiakk.apppad-rootless
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 172
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.4), firmware (>= 9.0)
+Conflicts: com.yourepo.isaact1012.requirefullarm64e, com.matrix.requirefull
+Filename: pool/apt.cydiakk.apppad-rootless_1.1.3_iphoneos-arm64e.deb
+Size: 6650
+MD5sum: 4ad3fd0da873c312c2cd3a816dbcd6a4
+SHA1: bd85462d113f3736c844baaf7d80375d1d95724d
+SHA256: a8d3d366ef6c28a60a5371c43d6c410501dca57a0a677929ccd82aa4480bd843
+Section: 插件列表
+Description: 在ipad上任意应用强制全屏/强制竖横屏，iPhone应该无效，请自己测试，无效就缷载！
+Author: PoomSmart
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: 平板应用强制全屏/竖横屏
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.arise-Rootless
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, ws.hbang.common (>= 1.11), firmware (>= 13.0)
+Filename: pool/apt.cydiakk.arise-rootless_1.2.3_iphoneos-arm64e.deb
+Size: 845068
+MD5sum: dc88074941294fcff9fea485c3b7b552
+SHA1: d653fa09c783a76039a8fd4c6e8045cf0be99642
+SHA256: e400106d6f07bf06f339eccdf933ad45d7e7cc928098a4fa51d5ae6bdcff4499
+Section: 系统列表
+Description: 锁屏增强，界面显示通知视图等等，自行体验！
+Author: EthanRDoesMC
+Name: Arise锁屏增强
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.audiomix-Rootless
+Version: 0.0.10
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 15488
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.spark.libsparkapplist
+Filename: pool/apt.cydiakk.audiomix-rootless_0.0.10_iphoneos-arm64e.deb
+Size: 38342
+MD5sum: 67cd977f2fbebbbdebaa9fbd59170838
+SHA1: 655f0db1cedb162b4e87e3d8dabb0c9c0888c0b7
+SHA256: a9f720aa4bf16f037df46c8ba416069c3e812c783949e3ad088bbe92b9acfdc2
+Section: 插件列表
+Description: 调整以同时播放两个或多个音频源。不适用于所有应用程序！有时第一个音频仍然会暂停，所以你必须重新启动它。
+Author: KingPuffdaddi
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: AudioMix同时播放
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
 Package: apt.cydiakk.autolockcc.rootless
 Version: 0.2
 Architecture: iphoneos-arm64e
@@ -124,6 +180,82 @@ Section: Fugu15专区
 Description: 控制中心添加自动锁屏控制开/关
 Author: ichitaso
 Name: AutoLockToggle控制中心自动锁定
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.better.bili-rootless
+Version: 2.3.3
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/apt.cydiakk.better.bili-rootless_2.3.3_iphoneos-arm64e.deb
+Size: 18825172
+MD5sum: 7fa5d547b1439422b1170396fca4ac26
+SHA1: 280aa729b8537eab436d8004877956b2a4b4c265
+SHA256: 00ff335fde6f8e4ab449541c65051756f9dcfeeb19d3223cd21523502800524b
+Section: 插件列表
+Description: 更好的哔哩哔哩，支持港澳特别版与原版，功能如下：解锁付费画质，付费缓存，去除广告，精简功能，下载缓存到本地... 包括多款插件注入：哔哩哔哩净化与精简（原版），4KPatch。Thank for Netskao，Lenglengyu，SWING！大家自行测试是否小效，无效就缷载！
+Author: LF
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: BetterBili哔哩哔哩增强
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.bhtwitter-rootless
+Version: 4.4-2
+Architecture: iphoneos-arm64e
+Maintainer: Bandar Alruwaili
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, ws.hbang.common
+Conflicts: com.bandarhl.rootless.bhtwitter
+Filename: pool/apt.cydiakk.bhtwitter-rootless_4.4-2_iphoneos-arm64e.deb
+Size: 18112238
+MD5sum: f83968f558cb8aa117277677a83724ad
+SHA1: e0955b7f9a93e3c791c0c6d347aa19677fbb8e01
+SHA256: c98e3c958a44551a99226cea61b1970f27673ad9037bca206a0d393978fd029a
+Section: 插件列表
+Description: BHTwitter中文修复版，推特的功能性插件，设置就在推特本身设置里。
+Author: Bandar Alruwaili
+Icon: file:///Applications/Cydia.app/Sections/Utilities.png
+Name: BHTwitter推特增强
+Sponsor: Cydiakk中文源™ <http://apt.cydiakk.com/>
+
+Package: apt.cydiakk.bigshotsnapper3plugin-rootless
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: Jonathan Winger-lang
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Conflicts: com.jontelang.snapper, com.jontelang.bigshotsnapper3plugin
+Filename: pool/apt.cydiakk.bigshotsnapper3plugin-rootless_1.1_iphoneos-arm64e.deb
+Size: 25146
+MD5sum: ccac7186389c66cfe10e6c518a08c9c5
+SHA1: 158cadc9adf75bc171d6f52dbeb64762f990aff9
+SHA256: 8bcbc7ff30ed17a96e3a9a742e139bde769e4a9b13cadf4afa6110020405dadd
+Section: 插件列表
+Description: 支持Snapper3调用，安装以后呼出Snapper3会有一个长截图按钮，已汉化提示。也支持通过控制中心添加BigShot模块使用(没提示)。
+Author: Jonathan Winger-lang
+Icon: file:///Applications/Cydia.app/Sections/Utilities.png
+Name: BigShot 长截图
+Sponsor: Cydiakk中文源™ <http://apt.cydiakk.com/>
+
+Package: apt.cydiakk.dumpdecrypter-rootless
+Version: 1.5-1
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 952
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: pool/apt.cydiakk.dumpdecrypter-rootless_1.5-1_iphoneos-arm64e.deb
+Size: 535992
+MD5sum: 9616e320eb458fe95ee983a918d859bd
+SHA1: 2e7ed802761d33c33da2580a2975771af02f6ad7
+SHA256: fd1993d2b1b1581cfa7f18cf2b1d8634df26853c7f7469ce82628e23d1d13d76
+Section: 工具列表
+Description: 提供二进制文件动态解密列表 适用于逆向工程-目前这玩意儿砸壳很复杂，不建议普通用户使用，有不有效也不知道，应群友要求，所以上架
+Author: Netskao
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: DumpDecrypter砸壳工具
 Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
 
 Package: apt.cydiakk.filzacrack-rootless
@@ -143,6 +275,44 @@ Description: ilza破解插件，请自行安装filza文件管理器，本插件�
 Author: Netskao
 Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
 Name: Filza 破解插件
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.gaodehook-rootless
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 900
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/apt.cydiakk.gaodehook-rootless_1.0.4_iphoneos-arm64e.deb
+Size: 439048
+MD5sum: e092a43087381aa268a4c5cfe705e001
+SHA1: 34f8105aeef7d1c18c76855153bdd768d20066c8
+SHA256: 5ce1995e95ea34f2cc8db0546d1e5282d3fbff31aa0f1144e1fa2f1880f3bdfa
+Section: 插件列表
+Description: 自用 功能默认开启 | 去除启动广告 首页一些无用的悬浮 移除底部消息-打车 | 移除扫一扫按钮 | 如果需要某功能 可以长按底栏1秒出菜单自行关闭。
+Author: x✨
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: 高德地图优化
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.ghallownetwork-rootless
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 152
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/apt.cydiakk.ghallownetwork-rootless_0.0.1_iphoneos-arm64e.deb
+Size: 10786
+MD5sum: 58e8debd870894ea7f70d019de4845cc
+SHA1: 4ca3dbeef4c2a84c9202c7b01c2d2c713b79d8e6
+SHA256: 56bd0921dadf9934bb7966b213a9e41d722914d1c9793b45d915dcb3549015ce
+Section: 系统列表
+Description: 众所周知，国行手机安装完APP，第一次运行时，会弹出是否允许使用网络，安装这个插件会自动允许使用网络。
+Author: lenglengyu
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: Allow Network自动允许网络
 Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
 
 Package: apt.cydiakk.leftpan.rootless
@@ -180,6 +350,44 @@ Description: 微信助手-老猫微信辅助，密友独立版，Rootless版
 Author: Mao
 Name: 微信助手-老猫密友
 Sponsor: admin@25mao.com
+
+Package: apt.cydiakk.qsyy-rootless
+Version: 2.2.0-10
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 5408
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, com.opa334.altlist
+Filename: pool/apt.cydiakk.qsyy-rootless_2.2.0-10_iphoneos-arm64e.deb
+Size: 4731790
+MD5sum: b0c9b6aee78283fcbf25187660afec14
+SHA1: 438db92adc1e628877cd8ae4c8dfd5929a5ae4f8
+SHA256: 8911755eb2372926e327da3c2f06702779675f25566f825bb64903f32f35f58c
+Section: 工具列表
+Description: 这一款翻译英文插件的插件，老弟出品，必属精品！使用方法：长按设置中任意'插件标题'弹出设置，功能：翻译插件语言，实时生效，用于汉化或者别的语言翻译，配合截图识字，发AI翻译效率更高，翻译普通插件几分钟，大型插件也用不了多久,节省汉化插件包，可多个融为一体！还有修改通话时间，通话记录，修改联系人，隐藏设备实际信息，靓仔装逼等功能，自己慢慢挖掘！
+Author: 来了老弟
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: 悬浮翻译汉化工具
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.respringassistant.rootless
+Version: 1.7
+Architecture: iphoneos-arm64e
+Maintainer: Tinyapps.cn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.1.1)
+Filename: pool/apt.cydiakk.respringassistant.rootless_1.7_iphoneos-arm64e.deb
+Size: 333196
+MD5sum: c33e590d484c7c26ee915f7a3d06434e
+SHA1: ad1a56bb0724e46658600c94375bf27eac5fb8d3
+SHA256: 7a95b7433b7a4c5d8a1a201a8a170a0b3574307e5714c4a1409329e9ff45516c
+Section: Fugu15专区
+Priority: optional
+Description: [快速注销+联网修复]Restart your SpringBoard&Refresh App Icons& Fix network[for iOS 5.1.1-16.4] for Rootless 支持无根越狱 快速重启SpringBoard，注销设备；一键刷新桌面的应用图标；修复越狱后无法联网问题
+Author: Tinyapps.cn
+Icon: file:///Applications/Cydia.app/Sections/System.png
+Name: Respring 快速注销+联网修复 - Rootless
+Sponsor: Cydiakk中文源™ <http://apt.cydiakk.com/>
 
 Package: apt.cydiakk.shuffle.rootless
 Version: 1.6.2
@@ -220,6 +428,25 @@ Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
 Name: StoreSwitcher账号切换
 Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
 
+Package: apt.cydiakk.sugarcane-Rootless
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 172
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate,firmware (>= 13.0)
+Filename: pool/apt.cydiakk.sugarcane-rootless_1.3.1_iphoneos-arm64e.deb
+Size: 11154
+MD5sum: 7c3ee0f70b797d3b012f6b8e469adc3e
+SHA1: 72d035876932a5a586107cf834375c7aa341d67c
+SHA256: f8e6ebef9ea059d868274e41fceeb95bf91c20ed9a47f3ce7bc4f4fca120d7f2
+Section: 插件列表
+Description: SugarCane 是一款控制中心亮度和音量添加百分比显示的插件。
+Author: iOS Creatix, kasiimh1, p2kdev
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: SugarCane音量-亮度显示百分比
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
 Package: apt.cydiakk.tweaktool-Rootless
 Version: 2.0.0-beta
 Architecture: iphoneos-arm64e
@@ -237,6 +464,62 @@ Author: 预言小猫
 Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
 Name: TweakTool插件备份
 Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: apt.cydiakk.twitter-rootless
+Version: 1.1-2
+Architecture: iphoneos-arm64e
+Maintainer: Cydiakk中文源™ <admin@cydiakk.com>
+Installed-Size: 72
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/apt.cydiakk.twitter-rootless_1.1-2_iphoneos-arm64e.deb
+Size: 3862
+MD5sum: 5a42464cc95b9b017a5dc89eb1dd00d2
+SHA1: 69f4ed196a7bc5eed34d4de811b01ec5821cfa2f
+SHA256: 857c461cd9c3421ba4f291602e9549b6dc8e94afd8ab1aaa43df6b761d1bd5a4
+Section: 插件列表
+Description: Twitter从数据流中删除广告。仅在10.64.1版本上测试！
+Author: Netskso
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: Twitter推特去广告
+Sponsor: Cydiakk中文源™ <https://apt.cydiakk.com/>
+
+Package: byg.iosios.net.autofillfix
+Version: 0.1
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/byg.iosios.net.autofillfix_0.1_iphoneos-arm64e.deb
+Size: 4624
+MD5sum: affbdcb5f2a8e137650176b09d567c34
+SHA1: a552a62eed596b45f2af39001b84d249c7f81597
+SHA256: 0a385ab64e555baad358d40576a00d84ae4f623ddc256e9deef486d6764dc934
+Section: 杂七杂八
+Description: Fix for autofill not working after restarting backboard or sbreload修复越狱后，某些软件，短信验证码不自动填充问题，应该是有作用的，有需要的用户可以尝试一下，无效请缷载！
+Author: P2KDev
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: Auto短信验证码自动填充-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.backgrounderaction15autostate
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 384
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: byg.iosios.net.backgrounderaction15, com.opa334.altlist
+Filename: pool/byg.iosios.net.backgrounderaction15autostate_1.0.3_iphoneos-arm64e.deb
+Size: 31138
+MD5sum: b7dc36e0a362898332b14b1513332f1c
+SHA1: 7aa5124bd5b4e6a69433a299d3e79c11fc9d5385
+SHA256: 991e09d8d5394e55763bd842ad7634c59860dc917143456579824391b8cbe95e
+Section: 系统增强
+Description: Save Action state for BackgrounderAction15 CC Toggle一款自动真后台插件，配合搬运工源里的真后台插件，实现打开某个APP自动设置真后台效果，无需复杂的操作！非常好用！请缷载其它源的真后台插件再进行安装！
+Author: 0xkuj
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: AutoState自动真后台-Rootless
+Sponsor: 搬运工
 
 Package: byg.iosios.net.baidunetdiskoutput-rootless
 Version: 1.5.5
@@ -274,6 +557,43 @@ Description: 百度网盘去除开屏广告，并增加缓存文件添加导出�
 Author: ylr
 Icon: https://chinesebuilding.club/pic/cydia.png
 Name: 百度网盘去开屏及文件导出
+Sponsor: 搬运工
+
+Package: byg.iosios.net.catvnc
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/byg.iosios.net.catvnc_1.2.0_iphoneos-arm64e.deb
+Size: 3792810
+MD5sum: f5ce20efa7bfbb0bc957910462e6c8a9
+SHA1: fbd709ddb49849d2f7a46b5e2e277fc01cedb213
+SHA256: e15878eb4bdb8381859913bfd2fc694efd999e5bff164db9e84d8d77d0b7578d
+Section: 系统增强
+Description: CatVNC是iOS平台上的VNC服务器，不需要使用的时候关闭插件；可以使用电脑上的VNC客户端（如UltraVNC）连接到iOS设备，从而远程控制iOS设备。具体怎么用我也不知道，有需要的小伙们自己研究，搬运工源仅上架备份！
+Author: 0x530c
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: CatVNC远程控制-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.chinaunicom.rootless
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/byg.iosios.net.chinaunicom.rootless_0.0.1_iphoneos-arm64e.deb
+Size: 4292
+MD5sum: ced9963dd9ef0817823df17faf4aa2d3
+SHA1: f98e1d98d453cd2e97cc6a0bd20f87616296b778
+SHA256: 6e2862a21b615958c87537065d63934baf5cbb3a63b4578fd7758ba507a22dfc
+Section: 自研插件
+Description: 中国联通APP，去除启动广告！此插件由搬运工源iOSign免费首发，如需转载，请备注出处，谢谢。byg.iosios.net。
+Author: iOSign
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 中国联通-Rootless
 Sponsor: 搬运工
 
 Package: byg.iosios.net.classickeyboardxs-rootless
@@ -314,6 +634,27 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: 原生键盘高度调整
 Sponsor: 搬运工
 
+Package: byg.iosios.net.crane-rootless
+Version: 1.3.14-6
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 3120
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>=11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.5), com.opa334.libsandy, com.opa334.libundirect (>=1.1.4) | firmware (<<14.0)
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
+Filename: pool/byg.iosios.net.crane-rootless_1.3.14-6_iphoneos-arm64e.deb
+Size: 1463546
+MD5sum: 7959401bd9c74390d1bd943168fc28ea
+SHA1: 8d35fa25295ee0f6cc8a18bb212eec45dda96979
+SHA256: eb8a233657d6a3d02e4fdc7edaea5ebf890d18710180794086f461b0ca4f11ac
+Section: 软件破解
+Description: Crane allows you to create multiple containers per application! Multiple containers for your applications! 本插件为正版授权，下载即可使用！功能：为应用程序提供多个容器，软件及账号多开神器。已修复，并且支持消息推送，一切正常！如果有问题不能使用，并且经济条件好的，可以购买正版支持作者！有问题进群反馈，搬运工源全网首发！
+Tag: Cydia
+Author: opa334
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: Crane软件多开神器正版-Rootless
+Sponsor: 搬运工
+
 Package: byg.iosios.net.dyyy
 Version: 2.3-0
 Architecture: iphoneos-arm64e
@@ -350,6 +691,43 @@ Description: 插件功能如下：设置顶栏透明 、设置全局透明度�
 Author: huami&vita
 Icon: https://chinesebuilding.club/pic/cydia.png
 Name: 抖音DYYY
+Sponsor: 搬运工
+
+Package: byg.iosios.net.fakesignalbar
+Version: 0.1-7
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 404
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: pool/byg.iosios.net.fakesignalbar_0.1-7_iphoneos-arm64e.deb
+Size: 37342
+MD5sum: bb0ebe95ea1af64c8e9174d1c725abb4
+SHA1: db1e069c3a90fbd6874130316168616ec9045816
+SHA256: 4ecbffa700b9e41be4988ec3eccc0998e2945ad486659e583dad1f701826a8b2
+Section: 杂七杂八
+Description: 自定义运营商名称、信号强度、蜂窝连接等等！搬运工源群友思念变成海基于开源汉化编译。喜欢装b的小伙伴们可以试试啦！效果看截图！
+Author: alias20 & SINI
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: FakeSignalBar伪装信号
+Sponsor: 搬运工
+
+Package: byg.iosios.net.hideserialnumber
+Version: 0.0.4
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 12.2), mobilesubstrate, preferenceloader
+Filename: pool/byg.iosios.net.hideserialnumber_0.0.4_iphoneos-arm64e.deb
+Size: 71874
+MD5sum: 65838516a78f786fd77c9f24843f69d5
+SHA1: 2ba7613499fbab802566b492a71bfe6769b71746
+SHA256: fea1c1101463dec4657a484d99cf07b70bdbbbd4475955f375018e1664189071
+Section: 杂七杂八
+Description: Hide Serial Number in Settings About page.在“设置关于”页面中隐藏/伪装序列号等相关信息。搬运工源，搬你所想！
+Author: ichitaso
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: HideSerialNumber隐藏序列号-Rootless
 Sponsor: 搬运工
 
 Package: byg.iosios.net.icleanerpro
@@ -430,6 +808,24 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: iCleaner Pro 破解插件-Rootless
 Sponsor: 搬运工
 
+Package: byg.iosios.net.ikeywi4
+Version: 4.2.1
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: preferenceloader, mobilesubstrate, firmware (>= 11.0), com.opa334.altlist
+Filename: pool/byg.iosios.net.ikeywi4_4.2.1_iphoneos-arm64e.deb
+Size: 323834
+MD5sum: ee6e66bb5f10b30621004c700eee7900
+SHA1: 97547d9df7e95656a1975646129911e9f2f53d9d
+SHA256: 65b0d1a133f9efcfcfb0adae507aad7926427d525978b3e5281ff5373e43186b
+Section: 杂七杂八
+Description: Adding a customizable row of keyboard键盘拓展，详情见插件截图。原价1.99刀，现免费使用！感谢Cypwn！搬运工源，搬你所想！
+Author: Hiraku
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: iKeywi 4键盘拓展
+Sponsor: 搬运工
+
 Package: byg.iosios.net.immortalizer
 Version: 2.0.1.1
 Architecture: iphoneos-arm64e
@@ -466,6 +862,102 @@ Description: Foreground your tweaks even if they are in the background!本插件
 Author: sergy
 Icon: https://chinesebuilding.club/pic/cydia.png
 Name: Immortalizer真后台-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.jdnoad
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: byg.iosios.net.advertisement
+Filename: pool/byg.iosios.net.jdnoad_1.2.1_iphoneos-arm64e.deb
+Size: 5320
+MD5sum: 22b10feedbe182a03155bf21a498723a
+SHA1: 4c773a09f480ad440b73ea9b71dc11792432178a
+SHA256: ef8d6c3bea8c85adf302a7ee0ad06beb38ed77fef837c55bf5d971bc0cddc111
+Section: 自研插件
+Description: 去除启动广告、去除个人主页底部推荐、精简搜索栏、屏蔽升级弹窗！本插件有搬运工源iOSign免费首发，且已包含在广告终结者插件，不想安装广告终结者的可以单独安装此插件！
+Author: IOSign
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 京东 去广告-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.monitor
+Version: 1.6.2-105
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 1900
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.shadow.fuckthermal
+Filename: pool/byg.iosios.net.monitor_1.6.2-105_iphoneos-arm64e.deb
+Size: 187660
+MD5sum: 413dfdc28d9d83719d074884163a0dcc
+SHA1: 00088eda0aedb11ecb205ec14379dd06a8b1f772
+SHA256: 0c6e3b02968ef15ad6c676cddc82edd4bb85c9aa1e5466ff39b4fc2c9fe2135b
+Section: 杂七杂八
+Description: 温控插件 — 注入 thermalmonitord 阻止高温降频/降亮度。双防护层：IOKit 层拦截传感器读写 + Darwin 通知广播；ObjC 层钩住 ThermalManager/ThermalControl 决策树、控制力度计算、热压力升级。所有钩子有独立开关，75°C 安全阀自动放行紧急保护。支持软化模式（减半不归零）和热配置表修改（+5°C 阈值）。
+Author: Huayuarc
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: CPU去温控
+Sponsor: 搬运工
+
+Package: byg.iosios.net.pullclearnc
+Version: 1.1-8
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: pool/byg.iosios.net.pullclearnc_1.1-8_iphoneos-arm64e.deb
+Size: 9188
+MD5sum: 5eb5dc7576f974a6a7cce5f2ad766f84
+SHA1: 532f7268680d4a998e1818cf4dc7782c1c2dcec7
+SHA256: a0f43a360cd15656fd4cd8cf3af0137e6bfa6ed1af63508b5526a4aeb91600a7
+Section: 系统增强
+Description: Notifications page quick drop down to clean up all notifications通知栏快速下拉即可清理通知，并显示清理成功几条。
+Author: Netskao
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: PullClear下拉清理通知-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.recordanywhere
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/byg.iosios.net.recordanywhere_1.1.0_iphoneos-arm64e.deb
+Size: 6352
+MD5sum: 03288e86381687f75318aa7f6f7e3410
+SHA1: d0bd730f97691727ef7d4b4fe3f76a44a378c72f
+SHA256: 13fb7f19ec6554566b4614c61497c0bb1093b79bf5bb5862d70a2513128771dc
+Section: 系统增强
+Description: 使手机在锁屏状态也可以继续录屏。修复支持Dopamine，感谢原作者提供的思路。
+Author: Muirey03 & lclrc
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 锁屏录屏-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.rootless.bhtwitter
+Version: 5.8
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/byg.iosios.net.rootless.bhtwitter_5.8_iphoneos-arm64e.deb
+Size: 21823988
+MD5sum: da226df194e36605856f9fea86829ca6
+SHA1: 26b63c17c6721f3db02aad26543c945d59ddc2ea
+SHA256: 4490567955c93f2c3b05317afaf2be6b646d73f6bf7b7ba9710981fb64acae1d
+Section: 软件破解
+Description: Awesome tweak for Twitter去广告，视频下载，自定义设置，插件设置位于推特设置顶部！一款综合性能比较强的插件，有需要的小伙伴可以下载试试！
+Author: Bandar Alruwaili
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: BHTwitter推特优化
 Sponsor: 搬运工
 
 Package: byg.iosios.net.rootless.cc
@@ -506,6 +998,24 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: CCLess控制中心多模块
 Sponsor: 搬运工
 
+Package: byg.iosios.net.stormsniffercrack-rootless
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/byg.iosios.net.stormsniffercrack-rootless_1.2_iphoneos-arm64e.deb
+Size: 6424
+MD5sum: a85507b51321738b0e55a204fa69883f
+SHA1: 68b39c561cdbf9ed5b456728ade4bc660586d042
+SHA256: 376ed23c9d312de973bc9872553a675d1113d9a2fa51b3aa3ed46f7a34b447df
+Section: 软件破解
+Description: StormSniffer抓包软件解锁全功能，更新支持App Store最新2.1.4版本！搬运工源，搬你所想！
+Author: payne
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: StormSniffer抓包软件破解-Rootless
+Sponsor: 搬运工
+
 Package: byg.iosios.net.youkunoad.rootless
 Version: 0.0.2
 Architecture: iphoneos-arm64e
@@ -544,6 +1054,46 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: 优酷 去广告-Rootless
 Sponsor: 搬运工
 
+Package: byg.iosios.net.youtubereborn
+Version: 4.1.5
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 24784
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Conflicts: net.sarahh12099.youtubereborn, com.twickd.sarahh12099.youtube-reborn, com.yourepo.jpet26.youtubetools1, com.justinpetkovic.youtubetools, com.johnzaro.perfectyoutube, com.ichitaso.youtubepatcher, com.yourepo.ikghd.youtubekiller, com.yourepo.ikghd.youtubekillers, com.sinfool.youtopia, com.google.ios.ytadblock, prasa.youtubeplus, com.unlimapps.ytpp, com.twickd.laki.raspberry, com.laki.raspberry, com.twickd.lazar.raspberry, 0xcc.woodfairy.noytads, weeb.lillie.enhancerforyoutubepremium, weeb.lillie.youtubepremiu
+Replaces: net.sarahh12099.youtubereborn, com.twickd.sarahh12099.youtube-reborn, weeb.lillie.enhancerforyoutubepremium
+Provides: net.sarahh12099.youtubereborn, com.twickd.sarahh12099.youtube-reborn, weeb.lillie.enhancerforyoutubepremium
+Filename: pool/byg.iosios.net.youtubereborn_4.1.5_iphoneos-arm64e.deb
+Size: 24550564
+MD5sum: 401c84fa9decb78a0f121de5673075ce
+SHA1: aa5d8d4f884e75fa4f2057050fd1d736acf9edd2
+SHA256: 9db524c03d406470af809de41fea464e745d6ed46cef9771036ee0e5f9c7927b
+Section: 软件破解
+Description: YouTube Reborn 中文版，根据开源，刀刀直接编译的中文版。油管高级自定义插件，可去广告、下载、画中画、改布局等。非常的好用，需要的小伙伴们赶紧下载啦！
+Author: Lillie
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: YouTube 增强-Rootless
+Sponsor: 搬运工
+
+Package: byg.iosios.net.zhuxiao
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/byg.iosios.net.zhuxiao_0.0.3_iphoneos-arm64e.deb
+Size: 4886
+MD5sum: 8f74b9cef920b5dc049eebfac29e354e
+SHA1: f0d150a567a9875bb2302359a55d6d3b414af4eb
+SHA256: b157023e62ee85ce3b3d857d4f6393cf4e0fd85b6dcf9a9d55ed50972b0c17bd
+Section: 杂七杂八
+Description: 在注销前是解锁状态的情况下，注销后自动跳过人脸或指纹识别到桌面。并不保证一定有效，无效请卸载！
+Author: Brend0n
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 注销不锁屏-Rootless
+Sponsor: 搬运工
+
 Package: cn.llld.flexlist
 Version: 0.0.4
 Architecture: iphoneos-arm64e
@@ -577,6 +1127,41 @@ Section: rootless汉化补丁
 Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
 Author: 来了老弟 h_h_x_t
 Name: Flexlist，Flexing汉化-rootless
+
+Package: cn.llld.jxydt
+Version: 0.6
+Architecture: iphoneos-arm64e
+Maintainer: 来了老弟
+Installed-Size: 204
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/cn.llld.jxydt_0.6_iphoneos-arm64e.deb
+Size: 27520
+MD5sum: 4e97acb1728ded2df2b7184e4cbd6419
+SHA1: 562abd98b3d0fae3c8963ddfc43dd370284d7f86
+SHA256: 4094b57aec00253ead17b64da7f596479878c8e2bcfa3abc5286c4b94feb901c
+Section: rootless应用插件
+Description: 可注入可越狱使用，祝各位拿证到手。默认去除开屏广告和动画(关梯子使用)，长按首页(底部功能栏)，或任何页面（答题）或（背题）或 (考前直播) 或(直播刷题) 弹出更多功能设置。 调试一点通版本15.4.1
+Author: 来了老弟
+Name: 驾校一点通绿化-rootless
+
+Package: cn.llld.qsyy
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: 来了老弟
+Installed-Size: 572
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/cn.llld.qsyy_1.3_iphoneos-arm64e.deb
+Size: 126546
+MD5sum: 5c89429158b3cc054002554dc97d6dc5
+SHA1: 8f90d3e18e08c04e40f87e8815d48a142d839306
+SHA256: b91415d7475faebb21d825cb980c09f239f14911872a22fa1b0b7bb1ab99d633
+Section: rootless插件
+Description: A floating window tool that supports batch text replacement, this version adds reddit and iCleaner Pro, as well as phone, support Text replacement in settings, support phone modification of contact, modification of time, modification of call record etc.,More uses waiting for you to discover, it is strongly recommended to upgrade.***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，隐藏设备实际信息，靓仔装逼等。之前代码是垃圾，一切以最新版为准，，，勿改包，不弹窗。240403:以新增多款应用，有需要自己汉化巨魔的也可玩，提示：装了非真皮120或全局篡改插件的设备，不要装此插件，这只是应用类插件，不会影响到系统全局或桌面。
+Author: 来了老弟
+Icon: file:///var/jb/Library/PreferenceBundles/fyllldprefs.bundle/icons-llld/fyxf.png
+Name: FT悬浮替换翻译汉化
 
 Package: cn.llld.qsyy
 Version: 2.3.1-3
@@ -692,6 +1277,77 @@ Author: zqbb <zqbbzz@gmail.com>
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.jailfools.png
 Name: JailFools
 Sileodepiction: https://apt.002599.xyz/web/cn.zqbb.jailfools
+
+Package: com.34306.shimastyle
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Little 34306
+Installed-Size: 404
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: pool/com.34306.shimastyle_1.0.0_iphoneos-arm64e.deb
+Size: 39728
+MD5sum: f13ea957c57e17ba2d73a9862c02a2f7
+SHA1: fc459fc829683fa529df7f32484d9d9902a850c6
+SHA256: 9221f0b3edd6089ee202c2a26aac7a412593002037f9239a73689996f44ffa98
+Section: Tweaks
+Description: Force all notifications to Dynamic Island with custom background support. Supports iOS 16-26.
+Author: 34306
+Name: ShimaStyle
+
+Package: com.82flex.panoramicview
+Version: 0.22.7
+Architecture: iphoneos-arm64e
+Maintainer: 82Flex
+Installed-Size: 1948
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 16.1), mobilesubstrate, preferenceloader
+Filename: pool/com.82flex.panoramicview_0.22.7_iphoneos-arm64e.deb
+Size: 497106
+MD5sum: 788fec7a2ae460b78bf05f1adfcc6a62
+SHA1: ec058b86903dea3490f307d5641764b6c8c85daf
+SHA256: ded8d6f9399019b1ecb3a6557ca42403c18df27a0ccc2ed9ded0e358494b240b
+Section: Tweaks
+Description: Two apps, full size, one swipe apart.
+Author: 82Flex
+Name: PanoramicView
+
+Package: com.Axs.ios26
+Version: 0.4.3
+Architecture: iphoneos-arm64e
+Maintainer: Axs
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), firmware (< 18.0)
+Filename: pool/com.axs.ios26_0.4.3_iphoneos-arm64e.deb
+Size: 16546
+MD5sum: d7e97bc39e1dea8e21d3400a0eb889ea
+SHA1: 844abf7aaf037056ba291639f678b70e923fbdfd
+SHA256: e05fdbd4c279e6d478cb770a872e3ac28a9b9410d9d1992691856bfe239309f5
+Section: Tweaks
+Description: 一款模仿iOS26样式的控制中心插件，安装注销生效。
+Author: therealhoodboy
+Icon: https://axs66.github.io/repo/icon/visionos.png
+Name: iOS26控制中心
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/ios26/js.json
+
+Package: com.Axs.visionos
+Version: 3.5.1
+Architecture: iphoneos-arm64e
+Maintainer: 百度主题源
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: com.spark.snowboard.masks
+Filename: pool/com.axs.visionos_3.5.1_iphoneos-arm64e.deb
+Size: 20128036
+MD5sum: c03fdbfbba4f656e3aae26bf56e5dd7d
+SHA1: 66e663a3ebf20cf053f1e9d75075a9e79c00160d
+SHA256: 358715af6f6ea122854d8fae712b1805c5a513c7664e3b9520d599211625e7c3
+Section: Tweaks
+Description: VisionOS一款模仿iOS26风格的主题！让你无需升级iOS26即可体验新系统的液态玻璃风格。
+Author: Billie
+Icon: https://axs66.github.io/repo/icon/visionos.png
+Name: Visionos 仿iOS26主题
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/visionos/js.json
+Sponsor: 百度主题源
 
 Package: com.Axs.wechat-push-msg-page
 Version: 0.0.1
@@ -866,6 +1522,23 @@ Author: BVN
 Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
 Name: NiceIOS VIP
 
+Package: com.charlieleung.liquidify
+Version: 1.3.7-4+dao88.1
+Architecture: iphoneos-arm64e
+Maintainer: 一刀
+Installed-Size: 40597
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.charlieleung.liquidify_1.3.7-4+dao88.1_iphoneos-arm64e.deb
+Size: 31163200
+MD5sum: 36b826da13a09dda8ecb26fc2cd806e6
+SHA1: bd2127af26c9aa27058a6648749dbd4cd1ce0e45
+SHA256: 9368226173c62721eeb228d55d95bfd62ce7453998855fa56cfb19546e725446
+Section: Tweaks
+Description: 液态玻璃
+Author: 一刀
+Name: 88液态玻璃插件 1.3.7-4
+
 Package: com.crctdd.autocopyverify
 Version: 0.0.5
 Architecture: iphoneos-arm64e
@@ -920,6 +1593,26 @@ Author: CreatureSurvive
 Icon: https://chinesebuilding.club/pic/cydia.png
 Name: libCSPreferences
 Sponsor: 搬运工
+
+Package: com.creaturecoding.libcspreferences
+Version: 1.5.8
+Architecture: iphoneos-arm64e
+Maintainer: CreatureSurvive <support@creaturecoding.com>
+Installed-Size: 2332
+Pre-Depends: rootless-compat(>= 0.9), firmware (>= 8.0), com.ex.libsubstitute | mobilesubstrate
+Filename: pool/com.creaturecoding.libcspreferences_1.5.8_iphoneos-arm64e.deb
+Size: 977006
+MD5sum: 133f6770c19cbff359639dd366614aa7
+SHA1: 034b23a2c0eacbce7b957470a11b02d93c5f235b
+SHA256: d55ac10ae6df8321ba963128ace26b10be52cebe07280bf3af68577985e17dc5
+Section: System
+Homepage: https://creaturecoding.com/
+Description: A Preference Library that doesn't suck!
+Tag: compatible_min::iOS9
+Author: CreatureSurvive <support@creaturecoding.com>
+Depiction: https://creaturecoding.com/?page=depiction&id=libcspreferences
+Name: libCSPreferences
+Sileodepiction: https://creaturecoding.com/sileo/depiction/?package_id=libcspreferences
 
 Package: com.dachiyu.titletag
 Version: 1.1.0
@@ -1078,6 +1771,23 @@ Description: AppTools for iOS15-17 Roothide
 Author: aReo
 Name: AppTools15-17(Roothide)
 
+Package: com.flex2areo.apptools15rootless
+Version: 2.8.0
+Architecture: iphoneos-arm64e
+Maintainer: aReo
+Installed-Size: 4184
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.flex2areo.apptools15rootless_2.8.0_iphoneos-arm64e.deb
+Size: 3551096
+MD5sum: 9e34381f0dff45de541556ef8924a632
+SHA1: 6d6e550058ff09e67d738aedb09df80843bbb38a
+SHA256: 280a226dc18ff6afd42fc6257ae93a871c01d7733965cbd6a1d1ec2a1608071e
+Section: Tweaks
+Description: MacXK破解，不要拿你的无知去评价一个你认知以外的人。不盘你不代表盘不了，有没有可能是不屑一顾？
+Author: aReo
+Name: AppTools15-17(Rootless)
+
 Package: com.ft.navtranslate.pro
 Version: 2.3.0
 Architecture: iphoneos-arm64e
@@ -1175,6 +1885,126 @@ Description: Custom gesture actions for the iPhone Action Button
 Author: huami
 Name: ActionGesture
 
+Package: com.hw.gh
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 🄷🅆
+Installed-Size: 588
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.hw.gh_0.0.1_iphoneos-arm64e.deb
+Size: 120820
+MD5sum: acf991b67a5c5531f7b34415fd7d628c
+SHA1: dbd909a0f8a6844371c70c29351a368c854edc9f
+SHA256: a229363dd357ba9cf301ea5610103f7516432f5a8a7259d098814634cb97460b
+Section: Tweaks
+Description: TG：@HelloWorld_1024
+Author: 🄷🅆
+Name: 🄷🅆 GH
+
+Package: com.hw.jh
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: 🄷🅆
+Installed-Size: 364
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.hw.jh_0.0.1_iphoneos-arm64e.deb
+Size: 76948
+MD5sum: 60fe46b00b4244b78630c2cf1cb3c7ac
+SHA1: 158e902f7ea178fd081b994240519ca43229bb0d
+SHA256: 6f632d26bfc9e0783597d641e202ff806cc02ce7e667cd0f270cf98119945c35
+Section: Tweaks
+Description: TG：@HelloWorld_1024
+Author: 🄷🅆
+Name: 🄷🅆 JH
+
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 136
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: pool/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 4340
+MD5sum: 4e60214957d43118ac747fe4698e1e2a
+SHA1: 101b068e7ec6c96b9a2600d781605d5a252631d1
+SHA256: 9b9c7217b2fa4370f9fa36bf8b5f9436cc61e8f9d1f0a619962c1fda928b26e7
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64e.deb
+Size: 3944
+MD5sum: f88e2244c80b4518c9a69426bda80afe
+SHA1: 41e994ec3e0098558277d74947d47b502fae0022
+SHA256: edc4e7a683f44b30ea813f80c0bf71ed1f25527e634e6e4fd7cf67666ca8ad25
+Section: Tweaks
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 4864
+MD5sum: 151dfe8a2cc907d09a9f6b4b4d7580ad
+SHA1: 2bf1cb750befde0f7632b219dcbb21524d38008f
+SHA256: ab9b7f3bd2536fd643621b484a92c5f1e72e77f546d16d97e16f03f03fc0bda1
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+
+Package: com.iosrxwy.fanqiehehe
+Version: 0.1-1
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: pool/com.iosrxwy.fanqiehehe_0.1-1_iphoneos-arm64e.deb
+Size: 66776
+MD5sum: c4dce47abd36bfb43ff51bcf1548cfe3
+SHA1: 89f59a3d99d34176190c1c9a94c08a1976f5b96f
+SHA256: 94f53dfb3206d0127c09268e2cb45c62c057848ee4a2e336c7b0a9b81c859667
+Section: 软件破解
+Description: 一款破解短剧的插件，貌似支持解锁红果短剧（测试的是6.4.1）、番茄小说、番茄畅听等，感谢iOS宝藏开发！精神小伙们可以试试！非常的不错，爱看短剧的福利！应该只能介绍上写的这三款。一个搬运工源就够了，其它莫名其妙的源都没啥用，搬运来搬运去，还不如搬运工源！插件开发者也可以向搬运工源投稿，免费上架，不收取任何费用！
+Author: iosrxwy
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 短剧破解-Rootless
+Sponsor: 搬运工
+
+Package: com.jd4iphone
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: M哥
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.jd4iphone_1.3_iphoneos-arm64e.deb
+Size: 7322
+MD5sum: be7cbd32877d7340d5cad685be5a5ec5
+SHA1: e2cab5b00cdddd98ab9f8c41cd770b450e3e1ed8
+SHA256: b36a5078a27b687826dab4bcc88c8049442abf2e9802bcb1d0bcbaf6dcb71c93
+Section: Tweaks
+Description: 京东去广告+精简
+Author: M哥
+Name: 京东（去广告+精简）
+
 Package: com.jontelang.snapper3
 Version: 1.2.1
 Architecture: iphoneos-arm64e
@@ -1211,6 +2041,44 @@ Description: Pin screenshots on the screen.
 Author: Jonathan Winger-lang
 Name: Snapper 3
 
+Package: com.joshua.volumeflex
+Version: 0.0.6
+Architecture: iphoneos-arm64e
+Maintainer: Joshua Wheeler
+Installed-Size: 400
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), libvolumeflex
+Filename: pool/com.joshua.volumeflex_0.0.6_iphoneos-arm64e.deb
+Size: 34588
+MD5sum: e7e21f682eaf28415aa9cd2e39513c91
+SHA1: f3f8a0fa284b2df03a71b7732ca7214d562b0164
+SHA256: 4cec2b9f4bd908f1cbf8c1c86f3196e1e577ce49d62bd46e90631e1fc7f1bfbf
+Section: Tweaks
+Description: The world dosen't need another FLEX loader but people with fat fingers do.
+Author: Joshua Wheeler
+Name: VolumeFLEX
+
+Package: com.kingpuffdaddi.wifiqr
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 388
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0)
+Filename: pool/com.kingpuffdaddi.wifiqr_1.1.1_iphoneos-arm64e.deb
+Size: 33472
+MD5sum: 9fdeeb6caa6e18819d9bd69750d4ec44
+SHA1: f135d2b36f938a5ac4e88334b4ac1ff3a7926006
+SHA256: 57cd8861858b912e718cb81853f2655c943c6dbcaf6e7d1c2f596ad2ae9296a2
+Section: Tweaks
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wifiqrDp
+Description: Generate a QR code for WiFi networks directly from the settings
+Tag: purpose::extension
+Author: KingPuffdaddi <kingpuffdaddi@icloud.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=wifiqrDp
+Dev: kingpuffdaddi
+Name: WiFiQR
+
 Package: com.lclrc.hammerit
 Version: 1.7.0
 Architecture: iphoneos-arm64e
@@ -1246,6 +2114,25 @@ Description: 随心编辑文本或进行翻译。
 Author: lclrc(SquidForce)
 Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 Name: Hammer It
+
+Package: com.lenglengyu.adguardpro-rootless
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: lenglengyu <lenglengyu@126.com>
+Installed-Size: 928
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.lenglengyu.adguardpro-rootless_0.0.2_iphoneos-arm64e.deb
+Size: 297848
+MD5sum: e34a555e6cd795c2a4aabd25953c301e
+SHA1: d227793dde5823f77239834cb08c06f2b7abeebe
+SHA256: 0a82b5b57626b7e17bf64db4a471a1e0f0d1e11c64e6a933f5f4a60b55f03637
+Section: Tweaks
+Description: 解锁会员权限。
+Author: lenglengyu
+Depiction: https://repo.lenglengyu.top/packageInfo/adguardpro.html
+Name: AdGuard广告拦截-Rootless【高级版】
+Sileodepiction: https://repo.lenglengyu.top/packageInfo/adguardprosileo
 
 Package: com.lenglengyu.kugougnb-rootless
 Version: 0.0.6
@@ -1405,6 +2292,74 @@ Description: Rootless CCSupport Control Center module that switches the primary 
 Author: Local Build
 Name: 4G5G切换
 
+Package: com.mingzi.antiblackout
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Installed-Size: 88
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.mingzi.antiblackout_1.0.1_iphoneos-arm64e.deb
+Size: 6778
+MD5sum: 60e563adf14167bce4ecda56816f0ac2
+SHA1: 3767b333b93f4fc87e38b15f39924dd0fd92fc66
+SHA256: 2b9ffd03944e34f3c6ed6a414913592dd4038fa9d429ac469093af443af49fa8
+Section: Tweaks
+Description: 屏蔽“外接显示器 / 屏幕捕获”检测，修复 iOS 17 越狱设备接 HDMI 后打开美团、MelonX 等 App 黑屏的问题。
+Author: mingzi88066
+Name: AntiBlackout
+
+Package: com.mingzi.dingtalkpad
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Installed-Size: 184
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/com.mingzi.dingtalkpad_1.0.1_iphoneos-arm64e.deb
+Size: 7864
+MD5sum: ab6be80e5ce0187694fa45efbd2430e1
+SHA1: 44081e29c3384e2f1e83a7d5378cc3c6d22e77bc
+SHA256: 029aa783b300b9a5701108597687863253148834db781dd7947a939148446580
+Section: Tweaks
+Description: 让钉钉把本机识别为 iPad（平板），从而实现手机与平板/双机同时在线。
+Author: mingzi88066
+Name: DingTalkPadSpoof
+
+Package: com.mingzi.hdmifix
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi
+Installed-Size: 92
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Filename: pool/com.mingzi.hdmifix_1.2.0_iphoneos-arm64e.deb
+Size: 16196
+MD5sum: 160a7efeb39dd83ea074c9795b929c86
+SHA1: 10842e530fb28de417313596cc60d85fe04a83f3
+SHA256: 591897a64a903e7971abc9524098738e528d24d5e1be16b832144110f77f726f
+Section: Tweaks
+Description: 修复连接 HDMI / 外接显示屏后部分 App 黑屏：伪装"未被捕获"、隐藏外接屏，并在 UIKit 创建 external scene 前拦截（MeloNX 这类）；自带注入自检
+Author: mingzi
+Name: HDMIFix
+
+Package: com.mingzi.launchart
+Version: 0.3.1
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Installed-Size: 100
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: pool/com.mingzi.launchart_0.3.1_iphoneos-arm64e.deb
+Size: 15484
+MD5sum: 2f2205750166f0636415033a832ab5eb
+SHA1: 83852c2da7e658da3b0da03940571c9785fe7497
+SHA256: 77cb4dbcda4841b9f37cf5509b5cef91b5434ad5b1ac45add78939f33681e3f3
+Section: Tweaks
+Description: 取消 App 启动图：直接改写 SplashBoard 启动快照文件，不依赖插件注入，装完即生效
+Author: mingzi88066
+Name: LaunchArt
+
 Package: com.mingzi.launchart
 Version: 0.3.2
 Architecture: iphoneos-arm64e
@@ -1452,6 +2407,51 @@ Author: mingzi88066
 Name: 自动允许通知
 
 Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.0_iphoneos-arm64e.deb
+Size: 5000
+MD5sum: 2c48fd974d6711a4ff941b7c23b9fae8
+SHA1: d6f02637cbd0bac08465747d613e39a39d4f95c4
+SHA256: 24e7a406c7be8ae407298e879fce2a0a67e1f78e8bdb729eed2b7445618c05fa
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置多账号自动切换本地代理。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.1_iphoneos-arm64e.deb
+Size: 5652
+MD5sum: 5f913b98be21d51bd262592f543bf078
+SHA1: 5ccd8d03bea24b697d60e898dbaf272052c19295
+SHA256: 8847d2ea011121444c8ca96ca1dbbfcc3225d5428c8df501b105101fd0406ea0
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置多账号自动切换本地代理。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.2_iphoneos-arm64e.deb
+Size: 5772
+MD5sum: 8f5cd78fe2abac755edb4096cd59d34c
+SHA1: a02f274d5a60460fd7ace3d3a26dda445c1ff0b5
+SHA256: 3ae4969e7c74e9c1a3cffcf28692b5db38c730317accd45ac45d141fe6484fe0
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：优先使用 accounts.txt 第一行填写的 key，额度用尽(429)时自动按顺序切换到备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
 Version: 1.0.3
 Architecture: iphoneos-arm64e
 Maintainer: mingzi88066
@@ -1462,9 +2462,9 @@ MD5sum: 284cfbac029f1aa9f865f141e0b37357
 SHA1: 8d9d0efb06d6d2e0e87a9abbbf9b0bdfbb6fa75b
 SHA256: b579cef3a6226098fb478edcc73a18b460f291969498ba64aa706091238df0bb
 Section: Applications
-Name: Apelin 本地 API 一键配置
-Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：优先使用 accounts.txt 第一行填写的 key，额度用尽(429)时自动按顺序切换到备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
 Author: mingzi88066
+Name: Apelin 本地 API 一键配置
 
 Package: com.mingzi88066.driveadblock
 Version: 1.0.0
@@ -1780,6 +2780,40 @@ Description: An awesome MobileSubstrate tweak!
 Author: mz
 Name: jdyl
 
+Package: com.mz.kgyl
+Version: 0.0.1-1+debug
+Architecture: iphoneos-arm64e
+Maintainer: mz
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.kgyl_0.0.1-1+debug_iphoneos-arm64e.deb
+Size: 5274
+MD5sum: 11697e34abf020839ddedfbe62cd3692
+SHA1: ecab82b50537d015424391af4abc69542db64a32
+SHA256: d046220866beb95e329cced2297847755df4c76a0b24823a601beed64ad4011d
+Section: Tweaks
+Description: 酷狗不降音量
+Author: mz
+Name: kgyl
+
+Package: com.mz.wb
+Version: 0.0.1-37+debug
+Architecture: iphoneos-arm64e
+Maintainer: mz
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.wb_0.0.1-37+debug_iphoneos-arm64e.deb
+Size: 4404
+MD5sum: 2716194117e75d8f41d36bc27a6118c7
+SHA1: f16823bc26710592ded9389f28602ecb062586c9
+SHA256: 517e110175c04b333e7329bcf5be44d42269860a7c87d6c5a4a88aaa78f79a52
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: mz
+Name: wb
+
 Package: com.mz.wb
 Version: 0.0.5
 Architecture: iphoneos-arm64e
@@ -1809,6 +2843,23 @@ Section: Tweaks
 Description: 删除菜单文本编辑
 Author: mz
 Name: wb-test
+
+Package: com.mz.xfkey
+Version: 0.0.1-39+debug
+Architecture: iphoneos-arm64e
+Maintainer: mz
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.xfkey_0.0.1-39+debug_iphoneos-arm64e.deb
+Size: 5352
+MD5sum: a61b59a631162fa966481caa57ea0ced
+SHA1: fb94101674d4232e4b4c36ed44bcc444033eb683
+SHA256: 8eeb7b080e6ff658a0a0e18cdc91f74c74cb2ec8cef982acfe79ce98bfd673d9
+Section: Tweaks
+Description: 修复键盘偏移
+Author: mz
+Name: xfkey
 
 Package: com.mz.xfkey
 Version: 0.0.1-45+debug
@@ -1843,6 +2894,23 @@ Section: Tweaks
 Description: 修复键盘偏移
 Author: mz
 Name: xfkey
+
+Package: com.mz.zmzm
+Version: 0.0.1-129+debug
+Architecture: iphoneos-arm64e
+Maintainer: mz
+Installed-Size: 168
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.mz.zmzm_0.0.1-129+debug_iphoneos-arm64e.deb
+Size: 3896
+MD5sum: 76a3df74d17559b86449de03f1386f7a
+SHA1: 15e4be6db4f5867695d15d4bdbbcbbef8f9aa5fc
+SHA256: b749d63cfefdf1c77b31331ec90c13a287712e05a5b07d8e74c783f9d92219ac
+Section: Tweaks
+Description: 键盘增强修复
+Author: mz
+Name: zmzm
 
 Package: com.ngkhoi.26home
 Version: 1.3.14-launch-flicker-fix-zh
@@ -1890,6 +2958,23 @@ Section: Tweaks
 Description: 键盘 Dock 栏多功能快捷键 / 常用语分组 / 剪贴板历史 —— NiceLogX 同名功能的 roothide 复刻版
 Author: nicedock
 Name: NiceDock
+
+Package: com.niceios.aperturerelive
+Version: 0.1.1
+Architecture: iphoneos-arm64e
+Maintainer: relive
+Installed-Size: 308
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: pool/com.niceios.aperturerelive_0.1.1_iphoneos-arm64e.deb
+Size: 39322
+MD5sum: 0855fd917653c78db15b6356c191f546
+SHA1: 78602f7a1176cbfffe619c442e0c65b84471e684
+SHA256: ee6bc9f01e1521f10eaab6388837475f646173cd91b929d1ddea0d85b2fe9e66
+Section: Tweaks
+Description: 复刻 Nice真灵动岛核心功能: 通知上岛/充电视图/媒体岛/粒子特效 (Roothide iOS17)
+Author: relive
+Name: ApertureRelive (Nice真灵动岛复刻版)
 
 Package: com.niceios.nicehelper-roothide
 Version: 6.9-9
@@ -2140,6 +3225,42 @@ Tag: role::developer
 Author: roothide
 Name: PatchLoader
 
+Package: com.s2fix.ios17compat
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aaaa
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: pool/com.s2fix.ios17compat_1.0.0_iphoneos-arm64e.deb
+Size: 18450
+MD5sum: eb2672ddb929734e7c32b3c3edfd83ef
+SHA1: 4637d7a115798ed09d66ba032018d5d7dce36bb2
+SHA256: 2db380e56fd63a2a90a743effe65498f6a5dac304483a96c948e08bdb96a86e0
+Section: System
+Description: 修复 iOS 16/17 上"用 iOS 18+ SDK 构建"的 App 启动即崩（dyld: Library not loaded: /usr/lib/swift/libswift_errno.dylib）。装完自动扫描所有 App，把主二进制的 Swift 分库依赖原地改到包内，并放入兼容垫片。对含 iOS 26 独占 API（Metal 4 等）的 App 会明确报告无法修复。
+Author: aaaa
+Name: iOS17 Compat
+
+Package: com.schlub51.textmenuplus
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: schlub51
+Installed-Size: 292
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: pool/com.schlub51.textmenuplus_1.1.0_iphoneos-arm64e.deb
+Size: 52714
+MD5sum: 972c7d5b1422d4c1f4857349b23b0408
+SHA1: c014084c1655bb64b31a0421f336932f6297ba15
+SHA256: de2d03df9b0805ee9d3b1dccf4910a43023aa287acc020d9b4755a787057d7a7
+Section: Tweaks
+Description: Compact vertical edit menu for iOS 16 rootless.
+Author: schlub51
+Depiction: https://schlub51.github.io/repo/depictions/textmenuplus/depiction.html
+Icon: https://schlub51.github.io/repo/depictions/textmenuplus/icon.png
+Name: TextMenuPlus
+Sileodepiction: https://schlub51.github.io/repo/depictions/textmenuplus/sileo.json
+
 Package: com.sharehotspotvpn.tweak
 Version: 1.4.10
 Architecture: iphoneos-arm64e
@@ -2196,6 +3317,22 @@ Depiction: https://shiftcmdk.github.io/repo/depictions/?p=com.shiftcmdk.permafle
 Name: PermaFlex
 
 Package: com.shortcutdock.cc
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), com.opa334.ccsupport
+Filename: pool/com.shortcutdock.cc_1.0.0_iphoneos-arm64e.deb
+Size: 45286
+MD5sum: 307d722dcf1d50def8a521bd3870947d
+SHA1: fa30f640c0850ae6cc6f9845c40518bd7b791dc7
+SHA256: ee248c660c50416f50acc8a0abd1dc7d55df2f1b1f0eeff8862d8756c4593d8f
+Section: Tweaks
+Description: Control Center module that opens a panel listing every Shortcut and runs the one you tap. Rootless / roothide, CCSupport-based.
+Author: mingzi88066
+Name: Shortcut Dock CC
+
+Package: com.shortcutdock.cc
 Version: 1.3.26
 Architecture: iphoneos-arm64e
 Maintainer: mingzi88066
@@ -2224,6 +3361,78 @@ Section: Tweaks
 Description: Control Center module that runs the Shortcut you pick, one tap. roothide / rootless, CCSupport.
 Author: mingzi88066
 Name: 快捷指令面板 Plus
+
+Package: com.sini.weifeng
+Version: 7.0.3
+Architecture: iphoneos-arm64e
+Maintainer: 小果子
+Installed-Size: 884
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/com.sini.weifeng_7.0.3_iphoneos-arm64e.deb
+Size: 372856
+MD5sum: 2f010c72a9e607c2aa1968c77f989760
+SHA1: 94f812b0cbbff23fa1af4fdd590dfc1c2c3ae829
+SHA256: 7dfe68c494ffa2cafac9f59e3f9fd24159fefa886375b7283ad33c8d59cd78e3
+Section: Tweaks
+Description: 去除你能看到的所有广告，基于威锋7.0开发！通杀威锋7.0.1及之后的版本！FuckYourAds！去他妈的广告!还你干净体验！开启会员功能!点亮会员头像!更新支持7.0.3
+Author: 小果子
+Icon: https://sini921.github.io/repo/sileodepiction/icon/weifeng.png
+Name: 威锋FuckVIP-Ads
+
+Package: com.spark.libsparkapplist
+Version: 1.1.0~rootless
+Architecture: iphoneos-arm64e
+Maintainer: Spark
+Installed-Size: 408
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: pool/com.spark.libsparkapplist_1.1.0~rootless_iphoneos-arm64e.deb
+Size: 33380
+MD5sum: ba767559dd117882b6f6a73b804326fd
+SHA1: 54fec10e18b1606dbd673a39e3a332b181f20d6d
+SHA256: d128cd75b1c8910105ee47f7418250929bdfffe7552ab3909deb2b4615837aec
+Section: System
+Description: AppList alternative
+Tag: role::developer
+Author: Spark
+Name: libSparkAppList
+
+Package: com.spark.snowboard
+Version: 1.5.37-Beta4-rootless
+Architecture: iphoneos-arm64e
+Maintainer: Spark
+Installed-Size: 3268
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: pool/com.spark.snowboard_1.5.37-Beta4-rootless_iphoneos-arm64e.deb
+Size: 2590350
+MD5sum: 0dc465bc8150210cf41f587b7caf5b8a
+SHA1: 1839a6acc7cba345e5cffb56290af31e460715d0
+SHA256: d0ccd5a16ab64ea76300bf1771965ac83f08fdf9418854144681a335ec5c56b4
+Section: Tweaks
+Description: Snowboard theming engine
+Author: Spark & Dennis D. Bednarz
+Name: SnowBoard
+
+Package: com.spark.snowboard.masks
+Version: 1.2.2-Beta2-rootless
+Architecture: iphoneos-arm64e
+Maintainer: Spark
+Installed-Size: 340
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
+Filename: pool/com.spark.snowboard.masks_1.2.2-Beta2-rootless_iphoneos-arm64e.deb
+Size: 25516
+MD5sum: 60f9002db39cdbcc7925c0143d921c5d
+SHA1: 28ca23d7bfb0c6591a74c3d2ebe97462031d078d
+SHA256: f88817496422eda9b05168e045b06f7f5eca3bafd5933fd8214546574cc881e4
+Section: SnowBoard Extensions
+Description: Icon masks for SnowBoard
+Author: Spark
+Name: SnowBoard Icon Masks Extension
 
 Package: com.tigisoftware.filza64bit
 Version: 4.0.1-4~roothide
@@ -2369,6 +3578,22 @@ Tag: role::developer
 Author: Theos Team <theos@kabiroberai.com>
 Name: Orion (iOS 14-17)
 
+Package: io.s2arm.swiftruntime.shim
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: aaaa
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: pool/io.s2arm.swiftruntime.shim_1.0.0_iphoneos-arm64e.deb
+Size: 9556
+MD5sum: 691dec062fa4b376a7e4cb1cb65a060c
+SHA1: 7fde24ded5765cf17809209cfae0c5badc7818a7
+SHA256: c90a005d7de13fa6f0be9cfa69865b7cdecfe70b24c9c00db4c56ba9f56920fe
+Section: System
+Description: 为 iOS 17 提供 /usr/lib/swift/libswift_errno|math|stdio.dylib 兼容垫片，修复用 iOS 18 SDK 构建的 App 启动即 SIGABRT（Library missing）的问题。
+Author: aaaa
+Name: Swift18 Runtime Shim
+
 Package: libflex
 Version: 4.7.1
 Architecture: iphoneos-arm64e
@@ -2486,6 +3711,67 @@ Section: Tweaks
 Description: 为 RootHide iOS 上 HotspotVPN 的热点客户端下发 Cloudflare、Google 或自定义 IPv4 DNS（简体中文版）。
 Author: Local build
 Name: HotspotVPN DNS
+
+Package: me.lau.atria
+Version: 1.4.2-cn2
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Installed-Size: 920
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, ws.hbang.alderis (>= 1.1)
+Conflicts: com.irepo.boxy4, me.kritanta.homepluspro
+Filename: pool/me.lau.atria_1.4.2-cn2_iphoneos-arm64e.deb
+Size: 273800
+MD5sum: 8f1f8066a715ff1676dbc697723b4fe5
+SHA1: 8e63fea7d5cd4a8d31dd1467e283b1200cfd5a9f
+SHA256: ebc61f3074d8d1dbc5edeefa7a1d857d238382f64eed2f46d731b30ce00c9bc3
+Section: Tweaks
+Description: Atria 简体中文汉化版（基于 s-gdn 的 iOS 17 修复分支）。
+ 桌面布局编辑器：行列数、图标缩放、间距、内边距、程序坞、页面标签、背景模糊等。
+ .
+ 已完整汉化：设置面板、编辑器快捷菜单、引导页、弹窗提示。
+ 基于 s-gdn/Atria-iOS17 构建，适配 Dopamine 3 rootless 越狱。
+ 仅确认支持 iOS 17.1.1 - 17.3.1，iOS 18 及以上会进入安全模式。
+ .
+ 原作者 ren7995，iOS 17 修复与维护 s-gdn，汉化 mingzi88066。
+Author: ren7995, s-gdn
+Name: Atria 中文版
+
+Package: netskao.blblnoads
+Version: 1.1-2
+Architecture: iphoneos-arm64e
+Maintainer: Nets
+Installed-Size: 328
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: pool/netskao.blblnoads_1.1-2_iphoneos-arm64e.deb
+Size: 101988
+MD5sum: 9a8c3d0f630a0bf410eb3bc2ed17dab7
+SHA1: 41e07baaba50156da07ed27260f3ccdf1f5b448d
+SHA256: 904af4bd6d6d53ce440044a588246a08e1388880be41eaa5b9af1ca868c00b3a
+Section: Tweaks
+Description: 哔哩哔哩去除启动广告, 去除青少年提示, 去除AppStore评分提示, 去除底部动态\发布\会员购按钮, 去除瀑布流中插入广告, 去除视频详情页面推荐视频中的创作推广, 去除评论区顶部会员推广, 我的页面推广等, 仅支持7.48.0及以上版本
+Author: Netskao
+Icon: https://huayuarc.github.io/icon/huayuarc.jpg
+Name: 哔哩哔哩 NoAds
+
+Package: netskao.twitternoads
+Version: 1.4-5
+Architecture: iphoneos-arm64e
+Maintainer: Nets
+Installed-Size: 440
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: pool/netskao.twitternoads_1.4-5_iphoneos-arm64e.deb
+Size: 140106
+MD5sum: 26eb2d59d1b5a875c0033fdb1e0bd793
+SHA1: 7efb7dc6ca97a9fe895b2b2f86bcfbce00a98dd1
+SHA256: 9c398c8f5e365c820711928544e4dcb4c3059ac8cf7557473802d41c4a0481e1
+Section: Tweaks
+Description: Twitter去除信息流中广告，去除搜索页面趋势信息流中广告，去除左侧中的广告选项和专业版选项，去除首页顶部视频和空间，禁用推特自定义字体，禁用链接跳转检查，修改搜索历史记录仅显示5条为显示所有，增加喜欢或撤销喜欢推文二次确定，增加瀑布流按钮保存视频或图片至相册，仅支持9.39及以上版本
+Author: Netskao
+Icon: https://huayuarc.github.io/icon/huayuarc.jpg
+Name: Twitter NoAds
 
 Package: org.coolstar.libhooker
 Version: 1.6.9-22+roothide
@@ -2653,6 +3939,25 @@ Dev: nowesr1
 Icon: file:///var/jb/Library/PreferenceBundles/PhotosPlusPrefs.bundle/icon@2x.png
 Name: PhotosPlus
 Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: weifengqad
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 152
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: pool/weifengqad_1.0_iphoneos-arm64e.deb
+Size: 5668
+MD5sum: d21cc7027db6a24fab71da1b4ef5efef
+SHA1: bf976361ef5fbe97b30915fe5f287075f0ebcc72
+SHA256: 43f9377ebc1d0f0656b1ce93a9d4b37a37ba26e05455946f577b470a615f06dd
+Section: 软件破解
+Description: 威锋7.0新版去除广告，还你一个干净的论坛！
+Author: z
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 威锋7.0去广告-Rootless
+Sponsor: 搬运工
 
 Package: wiki.qaq.devicehubenabler
 Version: 0.1.0
