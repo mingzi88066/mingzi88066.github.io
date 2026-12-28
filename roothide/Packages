@@ -1452,19 +1452,19 @@ Author: mingzi88066
 Name: 自动允许通知
 
 Package: com.mingzi88066.apelinlocalapi
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64e
 Maintainer: mingzi88066
 Depends: firmware (>= 16.0)
-Filename: pool/com.mingzi88066.apelinlocalapi_1.0.0_iphoneos-arm64e.deb
-Size: 5000
-MD5sum: 2c48fd974d6711a4ff941b7c23b9fae8
-SHA1: d6f02637cbd0bac08465747d613e39a39d4f95c4
-SHA256: 24e7a406c7be8ae407298e879fce2a0a67e1f78e8bdb729eed2b7445618c05fa
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.1_iphoneos-arm64e.deb
+Size: 5652
+MD5sum: 5f913b98be21d51bd262592f543bf078
+SHA1: 5ccd8d03bea24b697d60e898dbaf272052c19295
+SHA256: 8847d2ea011121444c8ca96ca1dbbfcc3225d5428c8df501b105101fd0406ea0
 Section: Applications
-Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置多账号自动切换本地代理。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
-Author: mingzi88066
 Name: Apelin 本地 API 一键配置
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置多账号轮询分摊额度本地代理（429/401/403 自动冷却切换）。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
 
 Package: com.mingzi88066.driveadblock
 Version: 1.0.0
