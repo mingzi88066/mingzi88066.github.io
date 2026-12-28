@@ -446,6 +446,21 @@ Description: AppTools for iOS15-17 Rootless
 Author: aReo
 Name: AppTools15-17(Rootless)
 
+Package: com.ft.navtranslate.pro
+Version: 2.9.1
+Architecture: iphoneos-arm64
+Maintainer: mingzi88066
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: pool/com.ft.navtranslate.pro_2.9.1_iphoneos-arm64.deb
+Size: 82112
+MD5sum: e1f25353196dd97fb059dedf41120085
+SHA1: 19e2f7e2a73054112aec55469a4d5ad3c81d7712
+SHA256: 315a846c7d0440290360c34f5d0885d2a37c18d94d3d82e56a5cce393309f77c
+Section: Tweaks
+Description: 长按文字复制即弹出翻译悬浮窗：可复制原文、复制译文、朗读、一键浏览器搜索、一键地图导航、一键打开 Filza。支持无根/隐根（roothide）环境。
+Author: mingzi88066
+Name: FT 翻译导航 Pro
+
 Package: com.hk.rootless.cc
 Version: 2.0.5.5
 Architecture: iphoneos-arm64

@@ -1834,6 +1834,21 @@ Description: 长按文字复制即弹出翻译悬浮窗：可复制原文、复�
 Author: mingzi88066
 Name: FT 翻译导航 Pro
 
+Package: com.ft.navtranslate.pro
+Version: 2.9.1
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Filename: pool/com.ft.navtranslate.pro_2.9.1_iphoneos-arm64e.deb
+Size: 58328
+MD5sum: 5c500a3b3af2e3ef1ce285379f08b2da
+SHA1: 884a10ec74776017fede0fb4b0eb157e7e5962a9
+SHA256: 1f5302e19936a69074687159fdbaed5fb923f71dc93f15a7f8166b71f5cbf0a5
+Section: Tweaks
+Description: 长按文字复制即弹出翻译悬浮窗：可复制原文、复制译文、朗读、一键浏览器搜索、一键地图导航、一键打开 Filza。支持无根/隐根（roothide）环境。
+Author: mingzi88066
+Name: FT 翻译导航 Pro
+
 Package: com.go.mango
 Version: 0.0.4-1
 Architecture: iphoneos-arm64e
