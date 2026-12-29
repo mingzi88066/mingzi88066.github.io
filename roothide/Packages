@@ -4033,3 +4033,14 @@ Author: Lakr233 <git@qaq.wiki>
 Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
 Name: DeviceHubEnabler
 
+Package: com.mingzi88066.wbnetlog
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Installed-Size: 69
+Maintainer: mingzi88066
+Description: WorkBuddy network logger for activity research
+Filename: pool/com.mingzi88066.wbnetlog_1.0.1_iphoneos-arm64e.deb
+Size: 5432
+MD5sum: c2e92d37bc5710ce2a17a0800fb14c06
+SHA1: 3ac1e4e322aa5710c660c3ad36cd64080598ae29
+SHA256: d7e430b3132f502ffb16faaa5297c7893f370f0cdb5384f5180898f639ca7367
