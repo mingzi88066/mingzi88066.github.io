@@ -2467,15 +2467,15 @@ Author: mingzi88066
 Name: Apelin 本地 API 一键配置
 
 Package: com.mingzi88066.apelinlocalapi
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: mingzi88066
 Depends: firmware (>= 16.0)
-Filename: pool/com.mingzi88066.apelinlocalapi_1.0.4_iphoneos-arm64e.deb
-Size: 7964
-MD5sum: e2bd807cd7ec9050c9eb57ccbc5a0356
-SHA1: e6c762ba6cd0939e83b652f5d24c75c1b669abff
-SHA256: dab6e1dded1bc2ff9d4f343a9b6475c2ba8a4ac276fdfd47a3866382fa71cfd6
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.5_iphoneos-arm64e.deb
+Size: 7984
+MD5sum: 7a3294c923fa92973b307684376721b9
+SHA1: 3aa5ed7ec5f93fd67caab4d8c86f8f55ef54e779
+SHA256: 246cdb56f608d923ebf1beecb34250937e0a35401e824c0e6da755017a6fbc90
 Section: Applications
 Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
 Author: mingzi88066
