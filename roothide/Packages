@@ -2711,15 +2711,15 @@ Description: WorkBuddy 每日一键任务（多账号：签到、旅行、成长
 Name: WorkBuddy 签到
 
 Package: com.mingzi88066.workbuddysignin
-Version: 1.1.10
+Version: 1.1.11
 Architecture: iphoneos-arm64e
 Maintainer: mingzi88066
 Depends: firmware (>= 16.0), uikittools
-Filename: pool/com.mingzi88066.workbuddysignin_1.1.10_iphoneos-arm64e.deb
-Size: 145644
-MD5sum: f229b2d28fe04842c7c615dd46a26585
-SHA1: fe14d8724eb9124d55bda5de37a2584705dc75e5
-SHA256: cb01a74c6665b4162caa783770eaf77dd3a34d9ee0711e3b2762ec1d12b7988a
+Filename: pool/com.mingzi88066.workbuddysignin_1.1.11_iphoneos-arm64e.deb
+Size: 146816
+MD5sum: d74b7429acdc4641ba52e067b2dd5978
+SHA1: c8f28ae276700e38ff519c5456d3510aec26b2b4
+SHA256: c5e66be01d4113def5da66feaf4a73de37d6ef5cc907106caf8785cee2a5b34d
 Section: Applications
 Description: WorkBuddy 每日一键任务（多账号：签到、旅行、成长任务、领奖与连登兑换、一键复制 API 密钥、一键修复 Apelin 本地代理、一键领取 2026 年度回顾活动并抽奖）
 Name: WorkBuddy 签到
