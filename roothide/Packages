@@ -3,23 +3,6 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: aJBbo
 Installed-Size: 644
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: pool/abdullah.nslogviewer_1.0.0_iphoneos-arm64e.deb
-Size: 145934
-MD5sum: a73caad6178024f1a82ef928845daac0
-SHA1: cd454e304c9cbe6c864493ad222f9075c03d664b
-SHA256: a039d6e2ce66769e454606e08f823b67672c0361ec4d387ea304e648b2f817b4
-Section: Tweaks
-Description: In-app NSLog console — a floating button that opens a clean, searchable log viewer inside any app you choose.
-Author: aJBbo
-Name: NSLogViewer
-
-Package: abdullah.nslogviewer
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: aJBbo
-Installed-Size: 644
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: pool/NSLogViewer_1.0.0_iphoneos-arm64e.deb
@@ -32,22 +15,22 @@ Description: In-app NSLog console — a floating button that opens a clean, sear
 Author: aJBbo
 Name: NSLogViewer
 
-Package: alias20.speedy
-Version: 0.2
+Package: abdullah.nslogviewer
+Version: 1.0.0
 Architecture: iphoneos-arm64e
-Maintainer: alias20
-Installed-Size: 388
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate, com.opa334.altlist, preferenceloader
-Filename: pool/Speedy_0.2_iphoneos-arm64e.deb
-Size: 31052
-MD5sum: 885db6f0c06caf13e880aca7b1bdafd4
-SHA1: 1607516db82266edc4109afb8506a0cf4ba43d56
-SHA256: 8e214986f9dcdb133fdfb84422b8f53d067f91bbfc95233eb09c5c0e27e92c27
+Maintainer: aJBbo
+Installed-Size: 644
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: pool/abdullah.nslogviewer_1.0.0_iphoneos-arm64e.deb
+Size: 145934
+MD5sum: a73caad6178024f1a82ef928845daac0
+SHA1: cd454e304c9cbe6c864493ad222f9075c03d664b
+SHA256: a039d6e2ce66769e454606e08f823b67672c0361ec4d387ea304e648b2f817b4
 Section: Tweaks
-Description: Next generation of FastAnimator
-Author: alias20
-Name: Speedy
+Description: In-app NSLog console — a floating button that opens a clean, searchable log viewer inside any app you choose.
+Author: aJBbo
+Name: NSLogViewer
 
 Package: alias20.speedy
 Version: 0.2
@@ -61,6 +44,23 @@ Size: 36404
 MD5sum: 4ac04dda3442063297d92d45398ae373
 SHA1: 7440bcdaeab5344e763614a2d77d2a3f77dcadc1
 SHA256: abe0675420c39ba6a5b66bfbfcdf15152e15e08ec525ce0bbfbc47cc5066ebd0
+Section: Tweaks
+Description: Next generation of FastAnimator
+Author: alias20
+Name: Speedy
+
+Package: alias20.speedy
+Version: 0.2
+Architecture: iphoneos-arm64e
+Maintainer: alias20
+Installed-Size: 388
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, com.opa334.altlist, preferenceloader
+Filename: pool/Speedy_0.2_iphoneos-arm64e.deb
+Size: 31052
+MD5sum: 885db6f0c06caf13e880aca7b1bdafd4
+SHA1: 1607516db82266edc4109afb8506a0cf4ba43d56
+SHA256: 8e214986f9dcdb133fdfb84422b8f53d067f91bbfc95233eb09c5c0e27e92c27
 Section: Tweaks
 Description: Next generation of FastAnimator
 Author: alias20
@@ -526,13 +526,13 @@ Version: 1.5.5
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 92
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: pool/byg.iosios.net.baidunetdiskoutput-rootless_1.5.5_iphoneos-arm64e.deb
-Size: 14156
-MD5sum: a76b075b64c3751d87dcdf514e19d9ee
-SHA1: bd55b54a8e3af783d8f636b5ccf60e9bb8e2c7a7
-SHA256: 956d985b46aadac76e5ddb809c3f80dd862e994867aa2ce8427d9e49e841abc4
+Filename: pool/百度网盘去开屏及文件导出_1.5.5_iphoneos-arm64e.deb
+Size: 11680
+MD5sum: 9464be63704e5d6bf902f78048c022e9
+SHA1: 49a01d35134dfb5c5db80d4b5405f112c6d4d859
+SHA256: 6ff81cb91acb8b22401302d3ebddf2f4010e4b06a5376d0ed60326bff2d467d2
 Section: 软件破解
 Description: 百度网盘去除开屏广告，并增加缓存文件添加导出按钮，免去每次进入路径寻找文件的繁琐方式。感谢网友ylr制作分享！
 Author: ylr
@@ -545,13 +545,13 @@ Version: 1.5.5
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 92
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: pool/百度网盘去开屏及文件导出_1.5.5_iphoneos-arm64e.deb
-Size: 11680
-MD5sum: 9464be63704e5d6bf902f78048c022e9
-SHA1: 49a01d35134dfb5c5db80d4b5405f112c6d4d859
-SHA256: 6ff81cb91acb8b22401302d3ebddf2f4010e4b06a5376d0ed60326bff2d467d2
+Filename: pool/byg.iosios.net.baidunetdiskoutput-rootless_1.5.5_iphoneos-arm64e.deb
+Size: 14156
+MD5sum: a76b075b64c3751d87dcdf514e19d9ee
+SHA1: bd55b54a8e3af783d8f636b5ccf60e9bb8e2c7a7
+SHA256: 956d985b46aadac76e5ddb809c3f80dd862e994867aa2ce8427d9e49e841abc4
 Section: 软件破解
 Description: 百度网盘去除开屏广告，并增加缓存文件添加导出按钮，免去每次进入路径寻找文件的繁琐方式。感谢网友ylr制作分享！
 Author: ylr
@@ -734,15 +734,15 @@ Package: byg.iosios.net.icleanerpro
 Version: 7.10.0
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 4.0), findutils, apt | apt7
 Conflicts: org.altervista.exilecom.icleaner
 Replaces: org.altervista.exilecom.icleaner
-Filename: pool/byg.iosios.net.icleanerpro_7.10.0_iphoneos-arm64e.deb
-Size: 2759130
-MD5sum: 0877e6b54b163b8f912e18d5d69890d6
-SHA1: fc6819e74cfdedc0d615fd3eb95af29b1ab26e1a
-SHA256: 4e51c113e3157c145c16be1a9b1bd847dd8ec12cf1ac93e1af7ecf296c7d94aa
+Filename: pool/iCleaner Pro小扫把清理垃圾工具-Rootless_7.10.0_iphoneos-arm64e.deb
+Size: 1107704
+MD5sum: caca8b6a6768c9cd0a0651267cdb7035
+SHA1: f33de0e1d2a42c71bc86046d4e3117ea362f6e0f
+SHA256: 2310fd76016204d50ab1779704e2c0cbab3ac6c1b6a79f17dc81ceff814d883d
 Section: 系统增强
 Description: The first real iOS system cleanup and management utility iOS最强的垃圾清理工具，此为官方破解版，全功能破解！有经济能力的，请支持一下大神！有问题群里反馈！
 Author: Ivano Bilenchi
@@ -754,15 +754,15 @@ Package: byg.iosios.net.icleanerpro
 Version: 7.10.0
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 4.0), findutils, apt | apt7
 Conflicts: org.altervista.exilecom.icleaner
 Replaces: org.altervista.exilecom.icleaner
-Filename: pool/iCleaner Pro小扫把清理垃圾工具-Rootless_7.10.0_iphoneos-arm64e.deb
-Size: 1107704
-MD5sum: caca8b6a6768c9cd0a0651267cdb7035
-SHA1: f33de0e1d2a42c71bc86046d4e3117ea362f6e0f
-SHA256: 2310fd76016204d50ab1779704e2c0cbab3ac6c1b6a79f17dc81ceff814d883d
+Filename: pool/byg.iosios.net.icleanerpro_7.10.0_iphoneos-arm64e.deb
+Size: 2759130
+MD5sum: 0877e6b54b163b8f912e18d5d69890d6
+SHA1: fc6819e74cfdedc0d615fd3eb95af29b1ab26e1a
+SHA256: 4e51c113e3157c145c16be1a9b1bd847dd8ec12cf1ac93e1af7ecf296c7d94aa
 Section: 系统增强
 Description: The first real iOS system cleanup and management utility iOS最强的垃圾清理工具，此为官方破解版，全功能破解！有经济能力的，请支持一下大神！有问题群里反馈！
 Author: Ivano Bilenchi
@@ -1021,13 +1021,13 @@ Version: 0.0.2
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/byg.iosios.net.youkunoad.rootless_0.0.2_iphoneos-arm64e.deb
-Size: 5256
-MD5sum: 16c27c10eb9ad0bcc75d0834c5e4ee24
-SHA1: a0e47917078f19ead0805c81f15f16e4631b0f05
-SHA256: 7b94209463d7d0b43859ea00c4b5284648b35c85ee9b3544efdf663a19c54a8a
+Filename: pool/优酷 去广告-Rootless_0.0.2_iphoneos-arm64e.deb
+Size: 4808
+MD5sum: ee9b5d76c836a7bdb902a9cbcc7fe129
+SHA1: f99605ac21f6e166eb7372f9e3b1549fb8c909e2
+SHA256: 9871ece058d2212b21c2ab76f116c8d3c7f6c967f2c9b7a630254d8810f7f68e
 Section: 自研插件
 Description: 去除广告、屏蔽青少年弹窗，首页中间的广告流可在优酷APP-设置-其它设置自行关闭！
 Author: iosign
@@ -1040,13 +1040,13 @@ Version: 0.0.2
 Architecture: iphoneos-arm64e
 Maintainer: 搬运工
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/优酷 去广告-Rootless_0.0.2_iphoneos-arm64e.deb
-Size: 4808
-MD5sum: ee9b5d76c836a7bdb902a9cbcc7fe129
-SHA1: f99605ac21f6e166eb7372f9e3b1549fb8c909e2
-SHA256: 9871ece058d2212b21c2ab76f116c8d3c7f6c967f2c9b7a630254d8810f7f68e
+Filename: pool/byg.iosios.net.youkunoad.rootless_0.0.2_iphoneos-arm64e.deb
+Size: 5256
+MD5sum: 16c27c10eb9ad0bcc75d0834c5e4ee24
+SHA1: a0e47917078f19ead0805c81f15f16e4631b0f05
+SHA256: 7b94209463d7d0b43859ea00c4b5284648b35c85ee9b3544efdf663a19c54a8a
 Section: 自研插件
 Description: 去除广告、屏蔽青少年弹窗，首页中间的广告流可在优酷APP-设置-其它设置自行关闭！
 Author: iosign
@@ -1099,13 +1099,13 @@ Version: 0.0.4
 Architecture: iphoneos-arm64e
 Maintainer: 来了老弟
 Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/cn.llld.flexlist_0.0.4_iphoneos-arm64e.deb
-Size: 16184
-MD5sum: 68e65667f3c9162156d294c507f1a11b
-SHA1: 0a53922abe4f39a85c81cc4a80f2edfba3bbf665
-SHA256: ac53b16944c7f6189cb1de4a45fbad688b167a338b97329d57b461773dfe7b0d
+Filename: pool/Flexlist，Flexing汉化-rootless_0.0.4_iphoneos-arm64e.deb
+Size: 13008
+MD5sum: d3144d4a3d5d4254fdb9a60028798e1c
+SHA1: f8e3b2fc571edd1e69a2ea10b0fe7e5c3304b77f
+SHA256: 7d5fa882e32b34a4c0f639c491f3d7d66ef78ef635b202db145b6c3d0ba4e066
 Section: rootless汉化补丁
 Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
 Author: 来了老弟 h_h_x_t
@@ -1116,13 +1116,13 @@ Version: 0.0.4
 Architecture: iphoneos-arm64e
 Maintainer: 来了老弟
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/Flexlist，Flexing汉化-rootless_0.0.4_iphoneos-arm64e.deb
-Size: 13008
-MD5sum: d3144d4a3d5d4254fdb9a60028798e1c
-SHA1: f8e3b2fc571edd1e69a2ea10b0fe7e5c3304b77f
-SHA256: 7d5fa882e32b34a4c0f639c491f3d7d66ef78ef635b202db145b6c3d0ba4e066
+Filename: pool/cn.llld.flexlist_0.0.4_iphoneos-arm64e.deb
+Size: 16184
+MD5sum: 68e65667f3c9162156d294c507f1a11b
+SHA1: 0a53922abe4f39a85c81cc4a80f2edfba3bbf665
+SHA256: ac53b16944c7f6189cb1de4a45fbad688b167a338b97329d57b461773dfe7b0d
 Section: rootless汉化补丁
 Description: Flexlist，Flexing,Flexible,Flexall等调试工具--(rootless)简体中文包，(231130解决搜狗输入法不能删除的问题)，默认对全局应用生效，不需要的应用请仅允许或者仅禁止此汉化包的注入
 Author: 来了老弟 h_h_x_t
@@ -1443,13 +1443,13 @@ Version: 1.6.0-6
 Architecture: iphoneos-arm64e
 Maintainer: Axs
 Installed-Size: 2700
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: pool/Fv分屏破解版_1.6.0-6_iphoneos-arm64e.deb
-Size: 655332
-MD5sum: 9af17e6b68d56f7c4c82af74281215a7
-SHA1: 365deb59630b5f66e58c70eca9c51f0f58bfb285
-SHA256: a7293bc3f37f2e6b3d95d63677463c4e23527217d983135f9b739d741805d49e
+Filename: pool/com.axs.floating-view_1.6.0-6_iphoneos-arm64e.deb
+Size: 1774526
+MD5sum: dd066535167803443e4f9f2ce2a95f0c
+SHA1: 728efd356780fcf651fab1fd83683de904ce966f
+SHA256: 770b1bd64c2231ea31fb6a55830802eb5dd9483b8143a3ff1332601f388af123
 Section: 分屏插件
 Description: 温馨提示:
   * 1、仅供个人备份与学习研究使用。
@@ -1467,13 +1467,13 @@ Version: 1.6.0-6
 Architecture: iphoneos-arm64e
 Maintainer: Axs
 Installed-Size: 2700
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: pool/com.axs.floating-view_1.6.0-6_iphoneos-arm64e.deb
-Size: 1774526
-MD5sum: dd066535167803443e4f9f2ce2a95f0c
-SHA1: 728efd356780fcf651fab1fd83683de904ce966f
-SHA256: 770b1bd64c2231ea31fb6a55830802eb5dd9483b8143a3ff1332601f388af123
+Filename: pool/Fv分屏破解版_1.6.0-6_iphoneos-arm64e.deb
+Size: 655332
+MD5sum: 9af17e6b68d56f7c4c82af74281215a7
+SHA1: 365deb59630b5f66e58c70eca9c51f0f58bfb285
+SHA256: a7293bc3f37f2e6b3d95d63677463c4e23527217d983135f9b739d741805d49e
 Section: 分屏插件
 Description: 温馨提示:
   * 1、仅供个人备份与学习研究使用。
@@ -1634,23 +1634,6 @@ Package: com.dao.autoscroll
 Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: pxcex
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Conflicts: com.pxcex.autoscroll, com.axs.autoscroll, xyz.cypwn.autoscroll15, byg.iosios.net.autoscroll, com.autoscroll.jb
-Filename: pool/com.dao.autoscroll_1.0.0_iphoneos-arm64e.deb
-Size: 7240
-MD5sum: 604500ab649ff5821148492ecb1c3c5a
-SHA1: 8ab2701495f217985de142e81533d1dadfa38d1b
-SHA256: 6d981e794aa287902579d3cb09a3b0c23bbc6ea8b46f09dd04044d80117e89b5
-Section: 嗨-工具
-Description: 防止手指疲劳，跟随手指自动滚动页面，直到再次触摸屏幕停止滚动，无设置。
-Author: pxcex
-Name: AutoScroll 自动滚动(rootless)
-
-Package: com.dao.autoscroll
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: pxcex
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate
 Conflicts: com.pxcex.autoscroll, com.axs.autoscroll, xyz.cypwn.autoscroll15, byg.iosios.net.autoscroll, com.autoscroll.jb
@@ -1664,25 +1647,22 @@ Description: 防止手指疲劳，跟随手指自动滚动页面，直到再次�
 Author: pxcex
 Name: AutoScroll 自动滚动(rootless)
 
-Package: com.dave1482.powerapp
-Version: 7.0
+Package: com.dao.autoscroll
+Version: 1.0.0
 Architecture: iphoneos-arm64e
-Maintainer: Teddible (aka Dave1482) <dave1482@dave1482.com>
-Installed-Size: 1024
-Pre-Depends: rootless-compat (>= 0.9), firmware (>= 8.0), system-cmds, shell-cmds, coreutils
-Conflicts: com.dave1482.powerappbeta
-Filename: pool/PowerApp_7.0_iphoneos-arm64e.deb
-Size: 514456
-MD5sum: 933cbaa842cdfe27d06b5ff4dc683443
-SHA1: f64fd1273f8bfb206f882e40d43171406b2a19d5
-SHA256: 0fb7fdadcab374a3fdfbc1e875d423675cc2ad81bf900f0394c414d03a7b1643
-Section: Utilities
-Description: Reboot, Shutdown, Respring, go into Safemode
-Tag: purpose::uikit, compatible::ios15, compatible::ios16, compatible::ios17, compatible::ios18, compatible_min::ios8.0
-Author: Teddible (aka Dave1482) <dave1482@dave1482.com>
-Depiction: https://chariz.com/get/powerapp
-Icon: https://img.chariz.cloud/icon/powerapp/icon@3x.png
-Name: PowerApp
+Maintainer: pxcex
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.pxcex.autoscroll, com.axs.autoscroll, xyz.cypwn.autoscroll15, byg.iosios.net.autoscroll, com.autoscroll.jb
+Filename: pool/com.dao.autoscroll_1.0.0_iphoneos-arm64e.deb
+Size: 7240
+MD5sum: 604500ab649ff5821148492ecb1c3c5a
+SHA1: 8ab2701495f217985de142e81533d1dadfa38d1b
+SHA256: 6d981e794aa287902579d3cb09a3b0c23bbc6ea8b46f09dd04044d80117e89b5
+Section: 嗨-工具
+Description: 防止手指疲劳，跟随手指自动滚动页面，直到再次触摸屏幕停止滚动，无设置。
+Author: pxcex
+Name: AutoScroll 自动滚动(rootless)
 
 Package: com.dave1482.powerapp
 Version: 7.0
@@ -1696,6 +1676,26 @@ Size: 533324
 MD5sum: dd04f5a58f5a6f8e39ef28c47d81fb7c
 SHA1: 2c05218614824182e51fa9a8efae2076f8057deb
 SHA256: ede9cd5786c6df88ed0ddc772b4998ca59050648660efa6d8df45d2535c6c256
+Section: Utilities
+Description: Reboot, Shutdown, Respring, go into Safemode
+Tag: purpose::uikit, compatible::ios15, compatible::ios16, compatible::ios17, compatible::ios18, compatible_min::ios8.0
+Author: Teddible (aka Dave1482) <dave1482@dave1482.com>
+Depiction: https://chariz.com/get/powerapp
+Icon: https://img.chariz.cloud/icon/powerapp/icon@3x.png
+Name: PowerApp
+
+Package: com.dave1482.powerapp
+Version: 7.0
+Architecture: iphoneos-arm64e
+Maintainer: Teddible (aka Dave1482) <dave1482@dave1482.com>
+Installed-Size: 1024
+Pre-Depends: rootless-compat (>= 0.9), firmware (>= 8.0), system-cmds, shell-cmds, coreutils
+Conflicts: com.dave1482.powerappbeta
+Filename: pool/PowerApp_7.0_iphoneos-arm64e.deb
+Size: 514456
+MD5sum: 933cbaa842cdfe27d06b5ff4dc683443
+SHA1: f64fd1273f8bfb206f882e40d43171406b2a19d5
+SHA256: 0fb7fdadcab374a3fdfbc1e875d423675cc2ad81bf900f0394c414d03a7b1643
 Section: Utilities
 Description: Reboot, Shutdown, Respring, go into Safemode
 Tag: purpose::uikit, compatible::ios15, compatible::ios16, compatible::ios17, compatible::ios18, compatible_min::ios8.0
@@ -2025,14 +2025,14 @@ Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: Jonathan Winger-lang
 Installed-Size: 4148
-Pre-Depends: rootless-compat (>= 0.9)
-Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
 Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: pool/Snapper 3_1.2.1_iphoneos-arm64e.deb
-Size: 1041896
-MD5sum: d2fd20776bd78dc720bbdaec8b1b9b3f
-SHA1: 1943d9d8a1c0373f0e8a371d2f818f14e1af8049
-SHA256: d48f5282670ef71c901809240c092b009300c848b2ab66b7fa4c3c5504f63f9b
+Filename: pool/com.jontelang.snapper3_1.2.1_iphoneos-arm64e.deb
+Size: 2269524
+MD5sum: 4c8cc060edc9d8b78f3371b97b5f0b97
+SHA1: bc32a9aca40ecc57d4273003f222e79568325809
+SHA256: 3a9128e4366c35020180ca95ec6b239d7b63c997341f693c9de7da0be85fd6a2
 Section: Tweaks
 Description: Pin screenshots on the screen.
 Author: Jonathan Winger-lang
@@ -2043,14 +2043,14 @@ Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: Jonathan Winger-lang
 Installed-Size: 4148
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader
 Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: pool/com.jontelang.snapper3_1.2.1_iphoneos-arm64e.deb
-Size: 2269524
-MD5sum: 4c8cc060edc9d8b78f3371b97b5f0b97
-SHA1: bc32a9aca40ecc57d4273003f222e79568325809
-SHA256: 3a9128e4366c35020180ca95ec6b239d7b63c997341f693c9de7da0be85fd6a2
+Filename: pool/Snapper 3_1.2.1_iphoneos-arm64e.deb
+Size: 1041896
+MD5sum: d2fd20776bd78dc720bbdaec8b1b9b3f
+SHA1: 1943d9d8a1c0373f0e8a371d2f818f14e1af8049
+SHA256: d48f5282670ef71c901809240c092b009300c848b2ab66b7fa4c3c5504f63f9b
 Section: Tweaks
 Description: Pin screenshots on the screen.
 Author: Jonathan Winger-lang
@@ -2099,13 +2099,13 @@ Version: 1.7.0
 Architecture: iphoneos-arm64e
 Maintainer: lclrc(SquidForce)
 Installed-Size: 3808
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
-Filename: pool/com.lclrc.hammerit_1.7.0_iphoneos-arm64e.deb
-Size: 2767636
-MD5sum: 22659081592429bd253a73e8a1cd1415
-SHA1: 92b19ca0048891877d4a90937b9c26102d4ca234
-SHA256: fa3eae1e504ee7dc1bfcd2683ab22bd0c4077841e76e5e458dd45372033f3d48
+Filename: pool/Hammer It_1.7.0_iphoneos-arm64e.deb
+Size: 987688
+MD5sum: 46a40734ef846570a59f5e0b16b755de
+SHA1: b07daca6106f2ded6915e488f916b9f19df54383
+SHA256: 7675b9e3a5d6cb788ac49f6eb7c813d3821898360e9fd69c0133106010099183
 Section: Tweaks
 Description: 随心编辑文本或进行翻译。
 Author: lclrc(SquidForce)
@@ -2117,13 +2117,13 @@ Version: 1.7.0
 Architecture: iphoneos-arm64e
 Maintainer: lclrc(SquidForce)
 Installed-Size: 3808
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.opa334.ccsupport, com.opa334.libsandy, firmware (>= 14.0)
-Filename: pool/Hammer It_1.7.0_iphoneos-arm64e.deb
-Size: 987688
-MD5sum: 46a40734ef846570a59f5e0b16b755de
-SHA1: b07daca6106f2ded6915e488f916b9f19df54383
-SHA256: 7675b9e3a5d6cb788ac49f6eb7c813d3821898360e9fd69c0133106010099183
+Filename: pool/com.lclrc.hammerit_1.7.0_iphoneos-arm64e.deb
+Size: 2767636
+MD5sum: 22659081592429bd253a73e8a1cd1415
+SHA1: 92b19ca0048891877d4a90937b9c26102d4ca234
+SHA256: fa3eae1e504ee7dc1bfcd2683ab22bd0c4077841e76e5e458dd45372033f3d48
 Section: Tweaks
 Description: 随心编辑文本或进行翻译。
 Author: lclrc(SquidForce)
@@ -2261,13 +2261,13 @@ Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 168
-Pre-Depends: rootless-compat (>= 0.9)
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 15.0), ellekit
-Filename: pool/Dada Staff Button Bar Move_1.0.2_iphoneos-arm64e.deb
-Size: 6104
-MD5sum: dc34d97e15966eb8718585c1976645d2
-SHA1: 1215713b7657125e75492ca0d6ad3f94f39204ea
-SHA256: dc687683b51693fc312475c19912f5807b165f5ce8b879de30eb338282acd1fe
+Filename: pool/com.local.dadastaffbuttonbarmove.roothide_1.0.2_iphoneos-arm64e.deb
+Size: 6814
+MD5sum: cc9acc43ba5c858f2c6580afddfcc196
+SHA1: 644ca12afbf04052bf99f6d5688c1dfb12e5c7f7
+SHA256: 3359b535f27b57e5d5feab536e2cf32ba62f151ca7d4a13a7a58a3eab7ce6db8
 Section: Tweaks
 Description: 在com.dada.staff中将匹配的_UIButtonBarStackView向下移动10点。支持两套几何尺寸的按钮栏。（无根rootless）
 Author: Local Build
@@ -2278,13 +2278,13 @@ Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: Local Build
 Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
+Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), ellekit
-Filename: pool/com.local.dadastaffbuttonbarmove.roothide_1.0.2_iphoneos-arm64e.deb
-Size: 6814
-MD5sum: cc9acc43ba5c858f2c6580afddfcc196
-SHA1: 644ca12afbf04052bf99f6d5688c1dfb12e5c7f7
-SHA256: 3359b535f27b57e5d5feab536e2cf32ba62f151ca7d4a13a7a58a3eab7ce6db8
+Filename: pool/Dada Staff Button Bar Move_1.0.2_iphoneos-arm64e.deb
+Size: 6104
+MD5sum: dc34d97e15966eb8718585c1976645d2
+SHA1: 1215713b7657125e75492ca0d6ad3f94f39204ea
+SHA256: dc687683b51693fc312475c19912f5807b165f5ce8b879de30eb338282acd1fe
 Section: Tweaks
 Description: 在com.dada.staff中将匹配的_UIButtonBarStackView向下移动10点。支持两套几何尺寸的按钮栏。（无根rootless）
 Author: Local Build
@@ -2422,6 +2422,36 @@ Author: mingzi88066
 Name: 自动允许通知
 
 Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.0_iphoneos-arm64e.deb
+Size: 5000
+MD5sum: 2c48fd974d6711a4ff941b7c23b9fae8
+SHA1: d6f02637cbd0bac08465747d613e39a39d4f95c4
+SHA256: 24e7a406c7be8ae407298e879fce2a0a67e1f78e8bdb729eed2b7445618c05fa
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置多账号自动切换本地代理。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.1_iphoneos-arm64e.deb
+Size: 5652
+MD5sum: 5f913b98be21d51bd262592f543bf078
+SHA1: 5ccd8d03bea24b697d60e898dbaf272052c19295
+SHA256: 8847d2ea011121444c8ca96ca1dbbfcc3225d5428c8df501b105101fd0406ea0
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置多账号自动切换本地代理。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
 Version: 1.0.10
 Architecture: iphoneos-arm64e
 Maintainer: mingzi88066
@@ -2432,7 +2462,127 @@ MD5sum: 7981189ecbcdfe78ad6c06c3f02212af
 SHA1: af38ff870663fd6eaaa8ade269c176379432c108
 SHA256: 3c693e7ffdb877e8fe62c941f1025d7b78c2bdf445a9e774cd9ad41ec4f05753
 Section: Applications
-Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某账号手机号或密钥，该请求只消耗对应账号（按 JWT sub 匹配；填入的新 token 会自动采纳并回写）。上游请求完全模仿官方 App 头并按账号限速，以降低触发服务端风控吊销会话的概率；绝不调用 refreshToken（轮换制，官方 App 唯一主人），401 时自动从官方 App 网络日志/MMKV 同步最新活 token。安装后编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt 即可增删账号，无需重启。
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.2_iphoneos-arm64e.deb
+Size: 5772
+MD5sum: 8f5cd78fe2abac755edb4096cd59d34c
+SHA1: a02f274d5a60460fd7ace3d3a26dda445c1ff0b5
+SHA256: 3ae4969e7c74e9c1a3cffcf28692b5db38c730317accd45ac45d141fe6484fe0
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：优先使用 accounts.txt 第一行填写的 key，额度用尽(429)时自动按顺序切换到备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.3_iphoneos-arm64e.deb
+Size: 14752
+MD5sum: 284cfbac029f1aa9f865f141e0b37357
+SHA1: 8d9d0efb06d6d2e0e87a9abbbf9b0bdfbb6fa75b
+SHA256: b579cef3a6226098fb478edcc73a18b460f291969498ba64aa706091238df0bb
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.4_iphoneos-arm64e.deb
+Size: 7964
+MD5sum: e2bd807cd7ec9050c9eb57ccbc5a0356
+SHA1: e6c762ba6cd0939e83b652f5d24c75c1b669abff
+SHA256: dab6e1dded1bc2ff9d4f343a9b6475c2ba8a4ac276fdfd47a3866382fa71cfd6
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.5_iphoneos-arm64e.deb
+Size: 7984
+MD5sum: 7a3294c923fa92973b307684376721b9
+SHA1: 3aa5ed7ec5f93fd67caab4d8c86f8f55ef54e779
+SHA256: 246cdb56f608d923ebf1beecb34250937e0a35401e824c0e6da755017a6fbc90
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.6
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.6_iphoneos-arm64e.deb
+Size: 8156
+MD5sum: b76733bd605dd7b3bad24a307a20303c
+SHA1: d8886e9b898db8381e20866a16c43a05431f5437
+SHA256: 4e739f502be5131a029994b9c0c8ed1f3bafa4eb14cecb5232bc18cea41332fe
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.7_iphoneos-arm64e.deb
+Size: 24524
+MD5sum: d57fb601d2d3f314cf8157c8ed093af3
+SHA1: d26ecb3a06b6ff09cec2a85d3260e8681ecfd1da
+SHA256: e01975107c1b12e5171c20697650fe7b86bd20e60fd28f3e279a7e24b151fbe0
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.8_iphoneos-arm64e.deb
+Size: 26156
+MD5sum: 3541fa086cc34e3e8bdc11334f888d53
+SHA1: 05174ec1dc27b4c27cc30f63db0a0632604c8ccb
+SHA256: c8ac0caf0afdec315a0d98d900b14c0d5d31ba9f327ac1a6db2309d4e9ee590e
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
+Author: mingzi88066
+Name: Apelin 本地 API 一键配置
+
+Package: com.mingzi88066.apelinlocalapi
+Version: 1.0.9
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0)
+Filename: pool/com.mingzi88066.apelinlocalapi_1.0.9_iphoneos-arm64e.deb
+Size: 24876
+MD5sum: df085fc732112fa7309f4caf62e72b70
+SHA1: c86e2c0c2591add2a5cadddc42d799f66d52e582
+SHA256: b3940014191a0b03bef62051902ea0eec1470c6f6d005fb0de08ece0ebf965cd
+Section: Applications
+Description: 一键配置 Apelin 自定义服务商连接 127.0.0.1:8765，内置本地代理：在 Apelin 的 API 密钥栏填入某个账号的密钥（完整 token，或 accounts.txt 行尾 # 后标注的别名/手机号）时，该请求只消耗对应账号；密钥留空或填任意占位时优先使用 accounts.txt 第一个账号，额度用尽(429)时自动顺序切换备用账号。安装后只需编辑 /var/mobile/Documents/ApelinLocalAPI/accounts.txt（每行一个 API 密钥），无需重启代理。
 Author: mingzi88066
 Name: Apelin 本地 API 一键配置
 
@@ -2675,6 +2825,34 @@ Size: 145644
 MD5sum: f229b2d28fe04842c7c615dd46a26585
 SHA1: fe14d8724eb9124d55bda5de37a2584705dc75e5
 SHA256: cb01a74c6665b4162caa783770eaf77dd3a34d9ee0711e3b2762ec1d12b7988a
+Section: Applications
+Description: WorkBuddy 每日一键任务（多账号：签到、旅行、成长任务、领奖与连登兑换、一键复制 API 密钥、一键修复 Apelin 本地代理、一键领取 2026 年度回顾活动并抽奖）
+Name: WorkBuddy 签到
+
+Package: com.mingzi88066.workbuddysignin
+Version: 1.1.11
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0), uikittools
+Filename: pool/com.mingzi88066.workbuddysignin_1.1.11_iphoneos-arm64e.deb
+Size: 146816
+MD5sum: d74b7429acdc4641ba52e067b2dd5978
+SHA1: c8f28ae276700e38ff519c5456d3510aec26b2b4
+SHA256: c5e66be01d4113def5da66feaf4a73de37d6ef5cc907106caf8785cee2a5b34d
+Section: Applications
+Description: WorkBuddy 每日一键任务（多账号：签到、旅行、成长任务、领奖与连登兑换、一键复制 API 密钥、一键修复 Apelin 本地代理、一键领取 2026 年度回顾活动并抽奖）
+Name: WorkBuddy 签到
+
+Package: com.mingzi88066.workbuddysignin
+Version: 1.1.12
+Architecture: iphoneos-arm64e
+Maintainer: mingzi88066
+Depends: firmware (>= 16.0), uikittools
+Filename: pool/com.mingzi88066.workbuddysignin_1.1.12_iphoneos-arm64e.deb
+Size: 145500
+MD5sum: a4d3f863570054407acd2bfa53954349
+SHA1: 90b6ee5c70c484c1da572fd28ae8817727bff843
+SHA256: 127e4cd0fec98b80fa1f8fe9660aaddb45e202248b659fb8c09e082a9a6c056c
 Section: Applications
 Description: WorkBuddy 每日一键任务（多账号：签到、旅行、成长任务、领奖与连登兑换、一键复制 API 密钥、一键修复 Apelin 本地代理、一键领取 2026 年度回顾活动并抽奖）
 Name: WorkBuddy 签到
@@ -3694,6 +3872,23 @@ Author: Tanner Bennett <tannerbennett@me.com>
 Depiction: https://nscake.github.io/package.html?package=libflex
 Name: libFLEX
 Sileodepiction: https://nscake.github.io/depictions/libflex.sileo.json
+
+Package: local.apelin.lime
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: Lime
+Installed-Size: 259
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: pool/local.apelin.lime_0.0.2_iphoneos-arm64e.deb
+Size: 43852
+MD5sum: 8a987bacc61407dd223fef9f8db8e6e3
+SHA1: 6ffa6fa48c0e68638588bb06c287113315e0186c
+SHA256: e899e793b52cbcf93fec0da9b616d8805a36b387b421196691058e6b88e379b1
+Section: Tweaks
+Description: iOS 17 真灵动岛通知上岛：头像、应用名、标题、正文与手势。
+Author: Lime
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Name: Lime
 
 Package: local.apelin.tthd-vpn-bypass
 Version: 1.0.0
